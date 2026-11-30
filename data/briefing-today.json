@@ -1,22 +1,31 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "multi": [
     {
-      "fullName": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "descriptionKo": "에이전틱 스킬 프레임워크·개발 방법론",
+      "fullName": "google-labs-code/stitch-skills",
+      "description": "",
+      "descriptionKo": "stitch-skills",
       "sources": [
         "github",
-        "gittrend"
+        "trendshift"
       ]
     },
     {
-      "fullName": "mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "descriptionKo": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "fullName": "XiaoYouChR/Ghost-Downloader-3",
+      "description": "",
+      "descriptionKo": "Ghost-Downloader-3",
       "sources": [
         "github",
-        "gittrend"
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "zhouxiaoka/autoclip",
+      "description": "",
+      "descriptionKo": "autoclip",
+      "sources": [
+        "github",
+        "trendshift"
       ]
     },
     {
@@ -29,18 +38,72 @@
       ]
     },
     {
-      "fullName": "Reukix/Reloc",
-      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-      "descriptionKo": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "fullName": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "descriptionKo": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "descriptionKo": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "fullName": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "CloakHQ/CloakBrowser",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "descriptionKo": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "clipy-recorder/clipy",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "descriptionKo": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "n0de-sudo/Perfect-Rules",
+      "description": "V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。",
+      "descriptionKo": "V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "huaotem-bot/GeZi-downloader",
+      "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+      "descriptionKo": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "descriptionKo": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "descriptionKo": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -49,62 +112,94 @@
   ],
   "morning": [
     {
-      "id": "m-2026-11-29-e-0",
-      "project": "obra/superpowers",
+      "id": "m-2026-11-30-e-0",
+      "project": "stablyai/orca",
       "level": "easy",
-      "english": "superpowers is a trending open-source tool that helps developers build better workflows.",
-      "korean": "superpowers은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (에이전틱 스킬 프레임워크·개발 방법론).",
-      "url": "https://github.com/obra/superpowers",
+      "english": "Orca lets you run coding agents on desktop and remote runtime.",
+      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
+      "url": "https://github.com/stablyai/orca",
       "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
+        "agents",
+        "runtime",
+        "remote"
       ],
       "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtime": "런타임 (프로그램 실행 환경)",
+        "remote": "원격의"
       },
       "checkQuestion": {
-        "q": "superpowers은(는) 어떤 프로젝트인가요?",
+        "q": "Orca로 무엇을 실행할 수 있나요?",
         "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
+          "코딩 에이전트",
+          "3D 게임 엔진"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-11-29-m-1",
-      "project": "obra/superpowers",
+      "id": "m-2026-11-30-m-1",
+      "project": "stablyai/orca",
       "level": "mid",
-      "english": "An agentic skills framework & software development methodology that works.",
-      "korean": "에이전틱 스킬 프레임워크·개발 방법론",
-      "url": "https://github.com/obra/superpowers",
+      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
+      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
+      "url": "https://github.com/stablyai/orca",
       "recycledWords": [
-        "framework",
+        "agents",
+        "runtimes",
+        "remote",
+        "fleet"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtimes": "런타임 환경들",
+        "remote": "원격의",
+        "fleet": "무리, 여러 대"
+      },
+      "checkQuestion": {
+        "q": "Orca가 지원하는 런타임 환경은?",
+        "options": [
+          "데스크톱, 모바일, 원격 런타임",
+          "오직 리눅스 서버만 지원"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-11-30-e-2",
+      "project": "google-labs-code/stitch-skills",
+      "level": "easy",
+      "english": "stitch-skills is a trending open-source tool that helps developers build better workflows.",
+      "korean": "stitch-skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (stitch-skills).",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source",
         "skills"
       ],
       "gloss": {
-        "framework": "프레임워크 (개발 뼈대·기본 구조)",
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의",
         "skills": "스킬들"
       },
       "checkQuestion": {
-        "q": "superpowers의 설명으로 올바른 것은?",
+        "q": "stitch-skills은(는) 어떤 프로젝트인가요?",
         "options": [
-          "에이전틱 스킬 프레임워크·개발 방법론",
-          "전혀 다른 프로젝트"
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-11-29-e-2",
-      "project": "mjmirza/app-store-compliance",
+      "id": "m-2026-11-30-e-3",
+      "project": "XiaoYouChR/Ghost-Downloader-3",
       "level": "easy",
-      "english": "app-store-compliance is a trending open-source tool that helps developers build better workflows.",
-      "korean": "app-store-compliance은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.).",
-      "url": "https://github.com/mjmirza/app-store-compliance",
+      "english": "Ghost-Downloader-3 is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Ghost-Downloader-3은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Ghost-Downloader-3).",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "recycledWords": [
         "workflows",
         "build",
@@ -116,7 +211,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "app-store-compliance은(는) 어떤 프로젝트인가요?",
+        "q": "Ghost-Downloader-3은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -125,30 +220,12 @@
       }
     },
     {
-      "id": "m-2026-11-29-m-3",
-      "project": "mjmirza/app-store-compliance",
-      "level": "mid",
-      "english": "Avoid common App Store and Google Play rejections.",
-      "korean": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "app-store-compliance의 설명으로 올바른 것은?",
-        "options": [
-          "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-11-29-e-4",
-      "project": "trustno1-coder/VIctory-NVIDIA",
+      "id": "m-2026-11-30-e-4",
+      "project": "zhouxiaoka/autoclip",
       "level": "easy",
-      "english": "VIctory-NVIDIA is a trending open-source tool that helps developers build better workflows.",
-      "korean": "VIctory-NVIDIA은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.).",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "english": "autoclip is a trending open-source tool that helps developers build better workflows.",
+      "korean": "autoclip은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (autoclip).",
+      "url": "https://github.com/zhouxiaoka/autoclip",
       "recycledWords": [
         "workflows",
         "build",
@@ -160,7 +237,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "VIctory-NVIDIA은(는) 어떤 프로젝트인가요?",
+        "q": "autoclip은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -169,7 +246,7 @@
       }
     },
     {
-      "id": "m-2026-11-29-m-5",
+      "id": "m-2026-11-30-m-5",
       "project": "trustno1-coder/VIctory-NVIDIA",
       "level": "mid",
       "english": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks.",
@@ -187,44 +264,42 @@
       }
     },
     {
-      "id": "m-2026-11-29-e-6",
-      "project": "Reukix/Reloc",
-      "level": "easy",
-      "english": "Reloc is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Reloc은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)).",
-      "url": "https://github.com/Reukix/Reloc",
+      "id": "m-2026-11-30-m-6",
+      "project": "google-gemini/demolab",
+      "level": "mid",
+      "english": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "korean": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "url": "https://github.com/google-gemini/demolab",
       "recycledWords": [
-        "workflows",
         "build",
-        "open-source"
+        "skills"
       ],
       "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
         "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
+        "skills": "스킬들"
       },
       "checkQuestion": {
-        "q": "Reloc은(는) 어떤 프로젝트인가요?",
+        "q": "demolab의 설명으로 올바른 것은?",
         "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
+          "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-11-29-m-7",
-      "project": "Reukix/Reloc",
+      "id": "m-2026-11-30-m-7",
+      "project": "CloakHQ/CloakBrowser",
       "level": "mid",
-      "english": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-      "korean": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-      "url": "https://github.com/Reukix/Reloc",
+      "english": "Stealth Chromium that passes every bot detection test.",
+      "korean": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "url": "https://github.com/CloakHQ/CloakBrowser",
       "recycledWords": [],
       "gloss": {},
       "checkQuestion": {
-        "q": "Reloc의 설명으로 올바른 것은?",
+        "q": "CloakBrowser의 설명으로 올바른 것은?",
         "options": [
-          "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+          "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -238,29 +313,49 @@
   },
   "recycledVocab": [
     {
-      "word": "workflows",
-      "count": 4,
-      "ko": "워크플로들 (작업 절차들)"
-    },
-    {
       "word": "build",
       "count": 4,
       "ko": "만들다, 구축하다"
     },
     {
+      "word": "workflows",
+      "count": 3,
+      "ko": "워크플로들 (작업 절차들)"
+    },
+    {
       "word": "open-source",
-      "count": 4,
+      "count": 3,
       "ko": "오픈소스의"
     },
     {
-      "word": "framework",
-      "count": 1,
-      "ko": "프레임워크 (개발 뼈대·기본 구조)"
+      "word": "agents",
+      "count": 2,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
+    },
+    {
+      "word": "remote",
+      "count": 2,
+      "ko": "원격의"
     },
     {
       "word": "skills",
-      "count": 1,
+      "count": 2,
       "ko": "스킬들"
+    },
+    {
+      "word": "runtime",
+      "count": 1,
+      "ko": "런타임 (프로그램 실행 환경)"
+    },
+    {
+      "word": "runtimes",
+      "count": 1,
+      "ko": "런타임 환경들"
+    },
+    {
+      "word": "fleet",
+      "count": 1,
+      "ko": "무리, 여러 대"
     }
   ],
   "counts": {
@@ -268,7 +363,7 @@
     "gittrend": 20,
     "trendshift": 29,
     "starhistory": 0,
-    "unique": 59,
-    "multi": 5
+    "unique": 52,
+    "multi": 12
   }
 }
