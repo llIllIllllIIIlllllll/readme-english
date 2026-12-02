@@ -1,14 +1,134 @@
 {
-  "date": "2026-12-01",
-  "multi": [],
+  "date": "2026-12-03",
+  "multi": [
+    {
+      "fullName": "XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "descriptionKo": "The only downloader you need. 下载器的集大成者。",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "descriptionKo": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "descriptionKo": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "QuixiAI/nvdriver",
+      "description": "A high-performance, cross-platform driver for NVIDIA GPUs, written in Rust. It supports a wide range of NVIDIA hardware, including the latest RTX 4000 series, and provides low-level control over GPU features like overclocking, temperature monitoring, and fan speed adjustment.",
+      "descriptionKo": "A high-performance, cross-platform driver for NVIDIA GPUs, written in Rust. It supports a wide range of NVIDIA hardware, including the latest RTX 4000 series, and provides low-level control over GPU features like overclocking, temperature monitoring, and fan speed adjustment.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "lobomfz/VIctory-xmem",
+      "description": "A high-performance Rust library for quantum calibration experiment analysis, offering efficient data processing and visualization for superconducting qubit tune-up.",
+      "descriptionKo": "A high-performance Rust library for quantum calibration experiment analysis, offering efficient data processing and visualization for superconducting qubit tune-up.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "0kzh/glisse",
+      "description": "iOS 26 Liquid Glass for the web",
+      "descriptionKo": "iOS 26 Liquid Glass for the web",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    }
+  ],
   "morning": [
     {
-      "id": "m-2026-12-01-e-0",
-      "project": "obra/superpowers",
+      "id": "m-2026-12-03-e-0",
+      "project": "stablyai/orca",
       "level": "easy",
-      "english": "superpowers is a trending open-source tool that helps developers build better workflows.",
-      "korean": "superpowers은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (에이전틱 스킬 프레임워크·개발 방법론).",
-      "url": "https://github.com/obra/superpowers",
+      "english": "Orca lets you run coding agents on desktop and remote runtime.",
+      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
+      "url": "https://github.com/stablyai/orca",
+      "recycledWords": [
+        "agents",
+        "runtime",
+        "remote"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtime": "런타임 (프로그램 실행 환경)",
+        "remote": "원격의"
+      },
+      "checkQuestion": {
+        "q": "Orca로 무엇을 실행할 수 있나요?",
+        "options": [
+          "코딩 에이전트",
+          "3D 게임 엔진"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-03-m-1",
+      "project": "stablyai/orca",
+      "level": "mid",
+      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
+      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
+      "url": "https://github.com/stablyai/orca",
+      "recycledWords": [
+        "agents",
+        "runtimes",
+        "remote",
+        "fleet"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtimes": "런타임 환경들",
+        "remote": "원격의",
+        "fleet": "무리, 여러 대"
+      },
+      "checkQuestion": {
+        "q": "Orca가 지원하는 런타임 환경은?",
+        "options": [
+          "데스크톱, 모바일, 원격 런타임",
+          "오직 리눅스 서버만 지원"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-03-e-2",
+      "project": "XiaoYouChR/Ghost-Downloader-3",
+      "level": "easy",
+      "english": "Ghost-Downloader-3 is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Ghost-Downloader-3은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (The only downloader you need. 下载器的集大成者。).",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "recycledWords": [
         "workflows",
         "build",
@@ -20,7 +140,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "superpowers은(는) 어떤 프로젝트인가요?",
+        "q": "Ghost-Downloader-3은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -29,12 +149,30 @@
       }
     },
     {
-      "id": "m-2026-12-01-e-1",
-      "project": "HKUDS/CLI-Anything",
+      "id": "m-2026-12-03-m-3",
+      "project": "XiaoYouChR/Ghost-Downloader-3",
+      "level": "mid",
+      "english": "The only downloader you need.",
+      "korean": "The only downloader you need. 下载器的集大成者。",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "Ghost-Downloader-3의 설명으로 올바른 것은?",
+        "options": [
+          "The only downloader you need. 下载器的集大成者。",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-03-e-4",
+      "project": "zhouxiaoka/autoclip",
       "level": "easy",
-      "english": "CLI-Anything is a trending open-source tool that helps developers build better workflows.",
-      "korean": "CLI-Anything은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (모든 소프트웨어를 에이전트 네이티브 CLI로).",
-      "url": "https://github.com/HKUDS/CLI-Anything",
+      "english": "autoclip is a trending open-source tool that helps developers build better workflows.",
+      "korean": "autoclip은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。).",
+      "url": "https://github.com/zhouxiaoka/autoclip",
       "recycledWords": [
         "workflows",
         "build",
@@ -46,7 +184,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "CLI-Anything은(는) 어떤 프로젝트인가요?",
+        "q": "autoclip은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -55,12 +193,34 @@
       }
     },
     {
-      "id": "m-2026-12-01-e-2",
-      "project": "jingyaogong/minimind",
+      "id": "m-2026-12-03-m-5",
+      "project": "zhouxiaoka/autoclip",
+      "level": "mid",
+      "english": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions.",
+      "korean": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "recycledWords": [
+        "open-source"
+      ],
+      "gloss": {
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "autoclip의 설명으로 올바른 것은?",
+        "options": [
+          "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-03-e-6",
+      "project": "cathrynlavery/diagram-design",
       "level": "easy",
-      "english": "minimind is a trending open-source tool that helps developers build better workflows.",
-      "korean": "minimind은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (소형 LLM을 빠르게 학습하는 프로젝트).",
-      "url": "https://github.com/jingyaogong/minimind",
+      "english": "diagram-design is a trending open-source tool that helps developers build better workflows.",
+      "korean": "diagram-design은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.).",
+      "url": "https://github.com/cathrynlavery/diagram-design",
       "recycledWords": [
         "workflows",
         "build",
@@ -72,7 +232,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "minimind은(는) 어떤 프로젝트인가요?",
+        "q": "diagram-design은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -81,27 +241,19 @@
       }
     },
     {
-      "id": "m-2026-12-01-e-3",
-      "project": "cursor/plugins",
-      "level": "easy",
-      "english": "plugins is a trending open-source tool that helps developers build better workflows.",
-      "korean": "plugins은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Cursor 플러그인 스펙 및 공식 플러그인).",
-      "url": "https://github.com/cursor/plugins",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
+      "id": "m-2026-12-03-m-7",
+      "project": "cathrynlavery/diagram-design",
+      "level": "mid",
+      "english": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi.",
+      "korean": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "recycledWords": [],
+      "gloss": {},
       "checkQuestion": {
-        "q": "plugins은(는) 어떤 프로젝트인가요?",
+        "q": "diagram-design의 설명으로 올바른 것은?",
         "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
+          "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
@@ -114,27 +266,52 @@
   },
   "recycledVocab": [
     {
-      "word": "workflows",
+      "word": "open-source",
       "count": 4,
+      "ko": "오픈소스의"
+    },
+    {
+      "word": "workflows",
+      "count": 3,
       "ko": "워크플로들 (작업 절차들)"
     },
     {
       "word": "build",
-      "count": 4,
+      "count": 3,
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "open-source",
-      "count": 4,
-      "ko": "오픈소스의"
+      "word": "agents",
+      "count": 2,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
+    },
+    {
+      "word": "remote",
+      "count": 2,
+      "ko": "원격의"
+    },
+    {
+      "word": "runtime",
+      "count": 1,
+      "ko": "런타임 (프로그램 실행 환경)"
+    },
+    {
+      "word": "runtimes",
+      "count": 1,
+      "ko": "런타임 환경들"
+    },
+    {
+      "word": "fleet",
+      "count": 1,
+      "ko": "무리, 여러 대"
     }
   ],
   "counts": {
     "github": 15,
     "gittrend": 20,
-    "trendshift": 29,
+    "trendshift": 25,
     "starhistory": 0,
-    "unique": 64,
-    "multi": 0
+    "unique": 51,
+    "multi": 7
   }
 }
