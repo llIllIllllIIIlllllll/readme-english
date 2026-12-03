@@ -1,6 +1,26 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "multi": [
+    {
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "descriptionKo": "에이전틱 스킬 프레임워크·개발 방법론",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "descriptionKo": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
     {
       "fullName": "XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
@@ -17,26 +37,7 @@
       "descriptionKo": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "sources": [
         "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "descriptionKo": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "sources": [
-        "github",
         "gittrend"
-      ]
-    },
-    {
-      "fullName": "QuixiAI/nvdriver",
-      "description": "A high-performance, cross-platform driver for NVIDIA GPUs, written in Rust. It supports a wide range of NVIDIA hardware, including the latest RTX 4000 series, and provides low-level control over GPU features like overclocking, temperature monitoring, and fan speed adjustment.",
-      "descriptionKo": "A high-performance, cross-platform driver for NVIDIA GPUs, written in Rust. It supports a wide range of NVIDIA hardware, including the latest RTX 4000 series, and provides low-level control over GPU features like overclocking, temperature monitoring, and fan speed adjustment.",
-      "sources": [
-        "gittrend",
-        "trendshift"
       ]
     },
     {
@@ -49,18 +50,36 @@
       ]
     },
     {
-      "fullName": "lobomfz/VIctory-xmem",
-      "description": "A high-performance Rust library for quantum calibration experiment analysis, offering efficient data processing and visualization for superconducting qubit tune-up.",
-      "descriptionKo": "A high-performance Rust library for quantum calibration experiment analysis, offering efficient data processing and visualization for superconducting qubit tune-up.",
+      "fullName": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "descriptionKo": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "0kzh/glisse",
-      "description": "iOS 26 Liquid Glass for the web",
-      "descriptionKo": "iOS 26 Liquid Glass for the web",
+      "fullName": "Nutlope/hallmark",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "descriptionKo": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "descriptionKo": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "dickwu/apple-design-skill",
+      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "descriptionKo": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -69,7 +88,7 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-03-e-0",
+      "id": "m-2026-12-04-e-0",
       "project": "stablyai/orca",
       "level": "easy",
       "english": "Orca lets you run coding agents on desktop and remote runtime.",
@@ -95,7 +114,7 @@
       }
     },
     {
-      "id": "m-2026-12-03-m-1",
+      "id": "m-2026-12-04-m-1",
       "project": "stablyai/orca",
       "level": "mid",
       "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
@@ -123,7 +142,105 @@
       }
     },
     {
-      "id": "m-2026-12-03-e-2",
+      "id": "m-2026-12-04-e-2",
+      "project": "obra/superpowers",
+      "level": "easy",
+      "english": "superpowers is a trending open-source tool that helps developers build better workflows.",
+      "korean": "superpowers은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (에이전틱 스킬 프레임워크·개발 방법론).",
+      "url": "https://github.com/obra/superpowers",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "superpowers은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-04-m-3",
+      "project": "obra/superpowers",
+      "level": "mid",
+      "english": "An agentic skills framework & software development methodology that works.",
+      "korean": "에이전틱 스킬 프레임워크·개발 방법론",
+      "url": "https://github.com/obra/superpowers",
+      "recycledWords": [
+        "framework",
+        "skills"
+      ],
+      "gloss": {
+        "framework": "프레임워크 (개발 뼈대·기본 구조)",
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "superpowers의 설명으로 올바른 것은?",
+        "options": [
+          "에이전틱 스킬 프레임워크·개발 방법론",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-04-e-4",
+      "project": "firecrawl/firecrawl",
+      "level": "easy",
+      "english": "firecrawl is a trending open-source tool that helps developers build better workflows.",
+      "korean": "firecrawl은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.).",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "firecrawl은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-04-m-5",
+      "project": "firecrawl/firecrawl",
+      "level": "mid",
+      "english": "Firecrawl is the knowledge infrastructure to make your agents smarter.",
+      "korean": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "recycledWords": [
+        "agents"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)"
+      },
+      "checkQuestion": {
+        "q": "firecrawl의 설명으로 올바른 것은?",
+        "options": [
+          "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-04-e-6",
       "project": "XiaoYouChR/Ghost-Downloader-3",
       "level": "easy",
       "english": "Ghost-Downloader-3 is a trending open-source tool that helps developers build better workflows.",
@@ -149,7 +266,7 @@
       }
     },
     {
-      "id": "m-2026-12-03-m-3",
+      "id": "m-2026-12-04-m-7",
       "project": "XiaoYouChR/Ghost-Downloader-3",
       "level": "mid",
       "english": "The only downloader you need.",
@@ -165,98 +282,6 @@
         ],
         "answer": 0
       }
-    },
-    {
-      "id": "m-2026-12-03-e-4",
-      "project": "zhouxiaoka/autoclip",
-      "level": "easy",
-      "english": "autoclip is a trending open-source tool that helps developers build better workflows.",
-      "korean": "autoclip은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。).",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "autoclip은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-03-m-5",
-      "project": "zhouxiaoka/autoclip",
-      "level": "mid",
-      "english": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions.",
-      "korean": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "recycledWords": [
-        "open-source"
-      ],
-      "gloss": {
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "autoclip의 설명으로 올바른 것은?",
-        "options": [
-          "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-03-e-6",
-      "project": "cathrynlavery/diagram-design",
-      "level": "easy",
-      "english": "diagram-design is a trending open-source tool that helps developers build better workflows.",
-      "korean": "diagram-design은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.).",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "diagram-design은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-03-m-7",
-      "project": "cathrynlavery/diagram-design",
-      "level": "mid",
-      "english": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi.",
-      "korean": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "diagram-design의 설명으로 올바른 것은?",
-        "options": [
-          "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
     }
   ],
   "passage": {
@@ -266,9 +291,9 @@
   },
   "recycledVocab": [
     {
-      "word": "open-source",
-      "count": 4,
-      "ko": "오픈소스의"
+      "word": "agents",
+      "count": 3,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
     },
     {
       "word": "workflows",
@@ -281,9 +306,9 @@
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "agents",
-      "count": 2,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
+      "word": "open-source",
+      "count": 3,
+      "ko": "오픈소스의"
     },
     {
       "word": "remote",
@@ -304,6 +329,16 @@
       "word": "fleet",
       "count": 1,
       "ko": "무리, 여러 대"
+    },
+    {
+      "word": "framework",
+      "count": 1,
+      "ko": "프레임워크 (개발 뼈대·기본 구조)"
+    },
+    {
+      "word": "skills",
+      "count": 1,
+      "ko": "스킬들"
     }
   ],
   "counts": {
@@ -311,7 +346,7 @@
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 51,
-    "multi": 7
+    "unique": 48,
+    "multi": 9
   }
 }
