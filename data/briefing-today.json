@@ -2,16 +2,6 @@
   "date": "2026-12-04",
   "multi": [
     {
-      "fullName": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "descriptionKo": "에이전틱 스킬 프레임워크·개발 방법론",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
       "fullName": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "descriptionKo": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -22,22 +12,30 @@
       ]
     },
     {
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "descriptionKo": "에이전틱 스킬 프레임워크·개발 방법론",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
       "fullName": "XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
       "descriptionKo": "The only downloader you need. 下载器的集大成者。",
       "sources": [
         "github",
-        "gittrend",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
-      "fullName": "zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "descriptionKo": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "fullName": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "descriptionKo": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "sources": [
-        "github",
-        "gittrend"
+        "gittrend",
+        "trendshift"
       ]
     },
     {
@@ -50,9 +48,18 @@
       ]
     },
     {
-      "fullName": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "descriptionKo": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "fullName": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "descriptionKo": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "microsoft/FreeHand",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "descriptionKo": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -62,24 +69,6 @@
       "fullName": "Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "descriptionKo": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "baidu/Unlimited-SVG",
-      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-      "descriptionKo": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "dickwu/apple-design-skill",
-      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
-      "descriptionKo": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -143,56 +132,6 @@
     },
     {
       "id": "m-2026-12-04-e-2",
-      "project": "obra/superpowers",
-      "level": "easy",
-      "english": "superpowers is a trending open-source tool that helps developers build better workflows.",
-      "korean": "superpowers은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (에이전틱 스킬 프레임워크·개발 방법론).",
-      "url": "https://github.com/obra/superpowers",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "superpowers은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-04-m-3",
-      "project": "obra/superpowers",
-      "level": "mid",
-      "english": "An agentic skills framework & software development methodology that works.",
-      "korean": "에이전틱 스킬 프레임워크·개발 방법론",
-      "url": "https://github.com/obra/superpowers",
-      "recycledWords": [
-        "framework",
-        "skills"
-      ],
-      "gloss": {
-        "framework": "프레임워크 (개발 뼈대·기본 구조)",
-        "skills": "스킬들"
-      },
-      "checkQuestion": {
-        "q": "superpowers의 설명으로 올바른 것은?",
-        "options": [
-          "에이전틱 스킬 프레임워크·개발 방법론",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-04-e-4",
       "project": "firecrawl/firecrawl",
       "level": "easy",
       "english": "firecrawl is a trending open-source tool that helps developers build better workflows.",
@@ -218,7 +157,7 @@
       }
     },
     {
-      "id": "m-2026-12-04-m-5",
+      "id": "m-2026-12-04-m-3",
       "project": "firecrawl/firecrawl",
       "level": "mid",
       "english": "Firecrawl is the knowledge infrastructure to make your agents smarter.",
@@ -234,6 +173,56 @@
         "q": "firecrawl의 설명으로 올바른 것은?",
         "options": [
           "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-04-e-4",
+      "project": "obra/superpowers",
+      "level": "easy",
+      "english": "superpowers is a trending open-source tool that helps developers build better workflows.",
+      "korean": "superpowers은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (에이전틱 스킬 프레임워크·개발 방법론).",
+      "url": "https://github.com/obra/superpowers",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "superpowers은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-04-m-5",
+      "project": "obra/superpowers",
+      "level": "mid",
+      "english": "An agentic skills framework & software development methodology that works.",
+      "korean": "에이전틱 스킬 프레임워크·개발 방법론",
+      "url": "https://github.com/obra/superpowers",
+      "recycledWords": [
+        "framework",
+        "skills"
+      ],
+      "gloss": {
+        "framework": "프레임워크 (개발 뼈대·기본 구조)",
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "superpowers의 설명으로 올바른 것은?",
+        "options": [
+          "에이전틱 스킬 프레임워크·개발 방법론",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -346,7 +335,7 @@
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 48,
-    "multi": 9
+    "unique": 51,
+    "multi": 8
   }
 }
