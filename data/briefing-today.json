@@ -1,32 +1,31 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "multi": [
     {
-      "fullName": "firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "descriptionKo": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "fullName": "thesysdev/openui",
+      "description": "",
+      "descriptionKo": "openui",
       "sources": [
         "github",
-        "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "descriptionKo": "에이전틱 스킬 프레임워크·개발 방법론",
+      "fullName": "Infisical/infisical",
+      "description": "",
+      "descriptionKo": "infisical",
       "sources": [
         "github",
-        "gittrend"
+        "trendshift"
       ]
     },
     {
-      "fullName": "XiaoYouChR/Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "descriptionKo": "The only downloader you need. 下载器的集大成者。",
+      "fullName": "TauricResearch/TradingAgents",
+      "description": "",
+      "descriptionKo": "TradingAgents",
       "sources": [
         "github",
-        "gittrend"
+        "trendshift"
       ]
     },
     {
@@ -48,27 +47,45 @@
       ]
     },
     {
-      "fullName": "mxhm11cr/WSM",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "descriptionKo": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "fullName": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "descriptionKo": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "microsoft/FreeHand",
-      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
-      "descriptionKo": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "fullName": "dickwu/apple-design-skill",
+      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "descriptionKo": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "descriptionKo": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "descriptionKo": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "VUILabsAI/Luna-Translator",
+      "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+      "descriptionKo": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -77,7 +94,7 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-04-e-0",
+      "id": "m-2026-12-05-e-0",
       "project": "stablyai/orca",
       "level": "easy",
       "english": "Orca lets you run coding agents on desktop and remote runtime.",
@@ -103,7 +120,7 @@
       }
     },
     {
-      "id": "m-2026-12-04-m-1",
+      "id": "m-2026-12-05-m-1",
       "project": "stablyai/orca",
       "level": "mid",
       "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
@@ -131,12 +148,12 @@
       }
     },
     {
-      "id": "m-2026-12-04-e-2",
-      "project": "firecrawl/firecrawl",
+      "id": "m-2026-12-05-e-2",
+      "project": "thesysdev/openui",
       "level": "easy",
-      "english": "firecrawl is a trending open-source tool that helps developers build better workflows.",
-      "korean": "firecrawl은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.).",
-      "url": "https://github.com/firecrawl/firecrawl",
+      "english": "openui is a trending open-source tool that helps developers build better workflows.",
+      "korean": "openui은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (openui).",
+      "url": "https://github.com/thesysdev/openui",
       "recycledWords": [
         "workflows",
         "build",
@@ -148,7 +165,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "firecrawl은(는) 어떤 프로젝트인가요?",
+        "q": "openui은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -157,12 +174,64 @@
       }
     },
     {
-      "id": "m-2026-12-04-m-3",
-      "project": "firecrawl/firecrawl",
+      "id": "m-2026-12-05-e-3",
+      "project": "Infisical/infisical",
+      "level": "easy",
+      "english": "infisical is a trending open-source tool that helps developers build better workflows.",
+      "korean": "infisical은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (infisical).",
+      "url": "https://github.com/Infisical/infisical",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "infisical은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-05-e-4",
+      "project": "TauricResearch/TradingAgents",
+      "level": "easy",
+      "english": "TradingAgents is a trending open-source tool that helps developers build better workflows.",
+      "korean": "TradingAgents은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (TradingAgents).",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "TradingAgents은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-05-m-5",
+      "project": "wrong-nebula/forma",
       "level": "mid",
-      "english": "Firecrawl is the knowledge infrastructure to make your agents smarter.",
-      "korean": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "url": "https://github.com/firecrawl/firecrawl",
+      "english": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "korean": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/forma",
       "recycledWords": [
         "agents"
       ],
@@ -170,103 +239,45 @@
         "agents": "에이전트들 (자율 AI 프로그램들)"
       },
       "checkQuestion": {
-        "q": "firecrawl의 설명으로 올바른 것은?",
+        "q": "forma의 설명으로 올바른 것은?",
         "options": [
-          "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-04-e-4",
-      "project": "obra/superpowers",
-      "level": "easy",
-      "english": "superpowers is a trending open-source tool that helps developers build better workflows.",
-      "korean": "superpowers은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (에이전틱 스킬 프레임워크·개발 방법론).",
-      "url": "https://github.com/obra/superpowers",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "superpowers은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-04-m-5",
-      "project": "obra/superpowers",
+      "id": "m-2026-12-05-m-6",
+      "project": "VoltAgent/awesome-design-md",
       "level": "mid",
-      "english": "An agentic skills framework & software development methodology that works.",
-      "korean": "에이전틱 스킬 프레임워크·개발 방법론",
-      "url": "https://github.com/obra/superpowers",
-      "recycledWords": [
-        "framework",
-        "skills"
-      ],
-      "gloss": {
-        "framework": "프레임워크 (개발 뼈대·기본 구조)",
-        "skills": "스킬들"
-      },
-      "checkQuestion": {
-        "q": "superpowers의 설명으로 올바른 것은?",
-        "options": [
-          "에이전틱 스킬 프레임워크·개발 방법론",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-04-e-6",
-      "project": "XiaoYouChR/Ghost-Downloader-3",
-      "level": "easy",
-      "english": "Ghost-Downloader-3 is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Ghost-Downloader-3은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (The only downloader you need. 下载器的集大成者。).",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "Ghost-Downloader-3은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-04-m-7",
-      "project": "XiaoYouChR/Ghost-Downloader-3",
-      "level": "mid",
-      "english": "The only downloader you need.",
-      "korean": "The only downloader you need. 下载器的集大成者。",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "english": "A collection of DESIGN.md files analysis by popular brand design systems.",
+      "korean": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
       "recycledWords": [],
       "gloss": {},
       "checkQuestion": {
-        "q": "Ghost-Downloader-3의 설명으로 올바른 것은?",
+        "q": "awesome-design-md의 설명으로 올바른 것은?",
         "options": [
-          "The only downloader you need. 下载器的集大成者。",
+          "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-05-m-7",
+      "project": "dickwu/apple-design-skill",
+      "level": "mid",
+      "english": "Cross-platform UI/UX design reviewer based on Apple HIG.",
+      "korean": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "url": "https://github.com/dickwu/apple-design-skill",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "apple-design-skill의 설명으로 올바른 것은?",
+        "options": [
+          "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -318,24 +329,14 @@
       "word": "fleet",
       "count": 1,
       "ko": "무리, 여러 대"
-    },
-    {
-      "word": "framework",
-      "count": 1,
-      "ko": "프레임워크 (개발 뼈대·기본 구조)"
-    },
-    {
-      "word": "skills",
-      "count": 1,
-      "ko": "스킬들"
     }
   ],
   "counts": {
-    "github": 15,
+    "github": 10,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 51,
-    "multi": 8
+    "unique": 45,
+    "multi": 10
   }
 }
