@@ -1,6 +1,34 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "multi": [
+    {
+      "fullName": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "descriptionKo": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "descriptionKo": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
     {
       "fullName": "thesysdev/openui",
       "description": "",
@@ -11,18 +39,9 @@
       ]
     },
     {
-      "fullName": "Infisical/infisical",
+      "fullName": "Alishahryar1/free-claude-code",
       "description": "",
-      "descriptionKo": "infisical",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "TauricResearch/TradingAgents",
-      "description": "",
-      "descriptionKo": "TradingAgents",
+      "descriptionKo": "free-claude-code",
       "sources": [
         "github",
         "trendshift"
@@ -32,51 +51,6 @@
       "fullName": "wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "descriptionKo": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "descriptionKo": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "dickwu/apple-design-skill",
-      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
-      "descriptionKo": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "descriptionKo": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -94,61 +68,149 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-05-e-0",
-      "project": "stablyai/orca",
+      "id": "m-2026-12-06-e-0",
+      "project": "VoltAgent/awesome-design-md",
       "level": "easy",
-      "english": "Orca lets you run coding agents on desktop and remote runtime.",
-      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
-      "url": "https://github.com/stablyai/orca",
+      "english": "awesome-design-md is a trending open-source tool that helps developers build better workflows.",
+      "korean": "awesome-design-md은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.).",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
       "recycledWords": [
-        "agents",
-        "runtime",
-        "remote"
+        "workflows",
+        "build",
+        "open-source"
       ],
       "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "runtime": "런타임 (프로그램 실행 환경)",
-        "remote": "원격의"
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "Orca로 무엇을 실행할 수 있나요?",
+        "q": "awesome-design-md은(는) 어떤 프로젝트인가요?",
         "options": [
-          "코딩 에이전트",
-          "3D 게임 엔진"
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-05-m-1",
-      "project": "stablyai/orca",
+      "id": "m-2026-12-06-m-1",
+      "project": "VoltAgent/awesome-design-md",
       "level": "mid",
-      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
-      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
-      "url": "https://github.com/stablyai/orca",
-      "recycledWords": [
-        "agents",
-        "runtimes",
-        "remote",
-        "fleet"
-      ],
-      "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "runtimes": "런타임 환경들",
-        "remote": "원격의",
-        "fleet": "무리, 여러 대"
-      },
+      "english": "A collection of DESIGN.md files analysis by popular brand design systems.",
+      "korean": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "recycledWords": [],
+      "gloss": {},
       "checkQuestion": {
-        "q": "Orca가 지원하는 런타임 환경은?",
+        "q": "awesome-design-md의 설명으로 올바른 것은?",
         "options": [
-          "데스크톱, 모바일, 원격 런타임",
-          "오직 리눅스 서버만 지원"
+          "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-05-e-2",
+      "id": "m-2026-12-06-e-2",
+      "project": "mattpocock/skills",
+      "level": "easy",
+      "english": "skills is a trending open-source tool that helps developers build better workflows.",
+      "korean": "skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Skills for Real Engineers. Straight from my .agents directory.).",
+      "url": "https://github.com/mattpocock/skills",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source",
+        "skills"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의",
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "skills은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-06-m-3",
+      "project": "mattpocock/skills",
+      "level": "mid",
+      "english": "Skills for Real Engineers.",
+      "korean": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "recycledWords": [
+        "skills"
+      ],
+      "gloss": {
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "skills의 설명으로 올바른 것은?",
+        "options": [
+          "Skills for Real Engineers. Straight from my .agents directory.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-06-e-4",
+      "project": "Niko1221/Strata",
+      "level": "easy",
+      "english": "Strata is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Strata은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.).",
+      "url": "https://github.com/Niko1221/Strata",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "Strata은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-06-m-5",
+      "project": "Niko1221/Strata",
+      "level": "mid",
+      "english": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac.",
+      "korean": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "url": "https://github.com/Niko1221/Strata",
+      "recycledWords": [
+        "install"
+      ],
+      "gloss": {
+        "install": "설치하다"
+      },
+      "checkQuestion": {
+        "q": "Strata의 설명으로 올바른 것은?",
+        "options": [
+          "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-06-e-6",
       "project": "thesysdev/openui",
       "level": "easy",
       "english": "openui is a trending open-source tool that helps developers build better workflows.",
@@ -174,59 +236,7 @@
       }
     },
     {
-      "id": "m-2026-12-05-e-3",
-      "project": "Infisical/infisical",
-      "level": "easy",
-      "english": "infisical is a trending open-source tool that helps developers build better workflows.",
-      "korean": "infisical은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (infisical).",
-      "url": "https://github.com/Infisical/infisical",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "infisical은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-05-e-4",
-      "project": "TauricResearch/TradingAgents",
-      "level": "easy",
-      "english": "TradingAgents is a trending open-source tool that helps developers build better workflows.",
-      "korean": "TradingAgents은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (TradingAgents).",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "TradingAgents은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-05-m-5",
+      "id": "m-2026-12-06-m-7",
       "project": "wrong-nebula/forma",
       "level": "mid",
       "english": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
@@ -246,42 +256,6 @@
         ],
         "answer": 0
       }
-    },
-    {
-      "id": "m-2026-12-05-m-6",
-      "project": "VoltAgent/awesome-design-md",
-      "level": "mid",
-      "english": "A collection of DESIGN.md files analysis by popular brand design systems.",
-      "korean": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "awesome-design-md의 설명으로 올바른 것은?",
-        "options": [
-          "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-05-m-7",
-      "project": "dickwu/apple-design-skill",
-      "level": "mid",
-      "english": "Cross-platform UI/UX design reviewer based on Apple HIG.",
-      "korean": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
-      "url": "https://github.com/dickwu/apple-design-skill",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "apple-design-skill의 설명으로 올바른 것은?",
-        "options": [
-          "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
     }
   ],
   "passage": {
@@ -291,52 +265,42 @@
   },
   "recycledVocab": [
     {
-      "word": "agents",
-      "count": 3,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
-    },
-    {
       "word": "workflows",
-      "count": 3,
+      "count": 4,
       "ko": "워크플로들 (작업 절차들)"
     },
     {
       "word": "build",
-      "count": 3,
+      "count": 4,
       "ko": "만들다, 구축하다"
     },
     {
       "word": "open-source",
-      "count": 3,
+      "count": 4,
       "ko": "오픈소스의"
     },
     {
-      "word": "remote",
+      "word": "skills",
       "count": 2,
-      "ko": "원격의"
+      "ko": "스킬들"
     },
     {
-      "word": "runtime",
+      "word": "install",
       "count": 1,
-      "ko": "런타임 (프로그램 실행 환경)"
+      "ko": "설치하다"
     },
     {
-      "word": "runtimes",
+      "word": "agents",
       "count": 1,
-      "ko": "런타임 환경들"
-    },
-    {
-      "word": "fleet",
-      "count": 1,
-      "ko": "무리, 여러 대"
+      "ko": "에이전트들 (자율 AI 프로그램들)"
     }
   ],
   "counts": {
-    "github": 10,
+    "github": 13,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 45,
-    "multi": 10
+    "unique": 50,
+    "multi": 7
   }
 }
