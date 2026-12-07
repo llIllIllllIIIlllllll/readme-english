@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "multi": [
     {
-      "fullName": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "descriptionKo": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "fullName": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "descriptionKo": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "sources": [
         "github",
         "gittrend",
@@ -12,12 +12,49 @@
       ]
     },
     {
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
+      "fullName": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "descriptionKo": "The Open Standard for Generative UI",
       "sources": [
         "github",
-        "gittrend"
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "andrewyng/openworker",
+      "description": "",
+      "descriptionKo": "openworker",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "",
+      "descriptionKo": "Decepticon",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "sources": [
+        "gittrend",
+        "trendshift"
       ]
     },
     {
@@ -25,41 +62,14 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "descriptionKo": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "sources": [
-        "github",
-        "gittrend"
-      ]
-    },
-    {
-      "fullName": "thesysdev/openui",
-      "description": "",
-      "descriptionKo": "openui",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "Alishahryar1/free-claude-code",
-      "description": "",
-      "descriptionKo": "free-claude-code",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "wrong-nebula/forma",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "descriptionKo": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "VUILabsAI/Luna-Translator",
-      "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
-      "descriptionKo": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+      "fullName": "microsoft/FreeHand",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "descriptionKo": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -68,12 +78,66 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-06-e-0",
-      "project": "VoltAgent/awesome-design-md",
+      "id": "m-2026-12-07-e-0",
+      "project": "stablyai/orca",
       "level": "easy",
-      "english": "awesome-design-md is a trending open-source tool that helps developers build better workflows.",
-      "korean": "awesome-design-md은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.).",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "english": "Orca lets you run coding agents on desktop and remote runtime.",
+      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
+      "url": "https://github.com/stablyai/orca",
+      "recycledWords": [
+        "agents",
+        "runtime",
+        "remote"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtime": "런타임 (프로그램 실행 환경)",
+        "remote": "원격의"
+      },
+      "checkQuestion": {
+        "q": "Orca로 무엇을 실행할 수 있나요?",
+        "options": [
+          "코딩 에이전트",
+          "3D 게임 엔진"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-07-m-1",
+      "project": "stablyai/orca",
+      "level": "mid",
+      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
+      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
+      "url": "https://github.com/stablyai/orca",
+      "recycledWords": [
+        "agents",
+        "runtimes",
+        "remote",
+        "fleet"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtimes": "런타임 환경들",
+        "remote": "원격의",
+        "fleet": "무리, 여러 대"
+      },
+      "checkQuestion": {
+        "q": "Orca가 지원하는 런타임 환경은?",
+        "options": [
+          "데스크톱, 모바일, 원격 런타임",
+          "오직 리눅스 서버만 지원"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-07-e-2",
+      "project": "RinDig/icm-architect",
+      "level": "easy",
+      "english": "icm-architect is a trending open-source tool that helps developers build better workflows.",
+      "korean": "icm-architect은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one).",
+      "url": "https://github.com/RinDig/icm-architect",
       "recycledWords": [
         "workflows",
         "build",
@@ -85,7 +149,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "awesome-design-md은(는) 어떤 프로젝트인가요?",
+        "q": "icm-architect은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -94,127 +158,35 @@
       }
     },
     {
-      "id": "m-2026-12-06-m-1",
-      "project": "VoltAgent/awesome-design-md",
+      "id": "m-2026-12-07-m-3",
+      "project": "RinDig/icm-architect",
       "level": "mid",
-      "english": "A collection of DESIGN.md files analysis by popular brand design systems.",
-      "korean": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "recycledWords": [],
-      "gloss": {},
+      "english": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "korean": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "url": "https://github.com/RinDig/icm-architect",
+      "recycledWords": [
+        "agent",
+        "skill"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "skill": "스킬 (에이전트 확장 기능)"
+      },
       "checkQuestion": {
-        "q": "awesome-design-md의 설명으로 올바른 것은?",
+        "q": "icm-architect의 설명으로 올바른 것은?",
         "options": [
-          "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-06-e-2",
-      "project": "mattpocock/skills",
-      "level": "easy",
-      "english": "skills is a trending open-source tool that helps developers build better workflows.",
-      "korean": "skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Skills for Real Engineers. Straight from my .agents directory.).",
-      "url": "https://github.com/mattpocock/skills",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source",
-        "skills"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의",
-        "skills": "스킬들"
-      },
-      "checkQuestion": {
-        "q": "skills은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-06-m-3",
-      "project": "mattpocock/skills",
-      "level": "mid",
-      "english": "Skills for Real Engineers.",
-      "korean": "Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills",
-      "recycledWords": [
-        "skills"
-      ],
-      "gloss": {
-        "skills": "스킬들"
-      },
-      "checkQuestion": {
-        "q": "skills의 설명으로 올바른 것은?",
-        "options": [
-          "Skills for Real Engineers. Straight from my .agents directory.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-06-e-4",
-      "project": "Niko1221/Strata",
-      "level": "easy",
-      "english": "Strata is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Strata은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.).",
-      "url": "https://github.com/Niko1221/Strata",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "Strata은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-06-m-5",
-      "project": "Niko1221/Strata",
-      "level": "mid",
-      "english": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac.",
-      "korean": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "url": "https://github.com/Niko1221/Strata",
-      "recycledWords": [
-        "install"
-      ],
-      "gloss": {
-        "install": "설치하다"
-      },
-      "checkQuestion": {
-        "q": "Strata의 설명으로 올바른 것은?",
-        "options": [
-          "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-06-e-6",
+      "id": "m-2026-12-07-e-4",
       "project": "thesysdev/openui",
       "level": "easy",
       "english": "openui is a trending open-source tool that helps developers build better workflows.",
-      "korean": "openui은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (openui).",
+      "korean": "openui은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (The Open Standard for Generative UI).",
       "url": "https://github.com/thesysdev/openui",
       "recycledWords": [
         "workflows",
@@ -236,22 +208,62 @@
       }
     },
     {
-      "id": "m-2026-12-06-m-7",
-      "project": "wrong-nebula/forma",
+      "id": "m-2026-12-07-m-5",
+      "project": "thesysdev/openui",
       "level": "mid",
-      "english": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "korean": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/forma",
+      "english": "The Open Standard for Generative UI",
+      "korean": "The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "openui의 설명으로 올바른 것은?",
+        "options": [
+          "The Open Standard for Generative UI",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-07-e-6",
+      "project": "andrewyng/openworker",
+      "level": "easy",
+      "english": "openworker is a trending open-source tool that helps developers build better workflows.",
+      "korean": "openworker은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (openworker).",
+      "url": "https://github.com/andrewyng/openworker",
       "recycledWords": [
-        "agents"
+        "workflows",
+        "build",
+        "open-source"
       ],
       "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)"
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "forma의 설명으로 올바른 것은?",
+        "q": "openworker은(는) 어떤 프로젝트인가요?",
         "options": [
-          "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-07-m-7",
+      "project": "Ray-lea/Argus",
+      "level": "mid",
+      "english": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "korean": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "url": "https://github.com/Ray-lea/Argus",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "Argus의 설명으로 올바른 것은?",
+        "options": [
+          "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -266,41 +278,61 @@
   "recycledVocab": [
     {
       "word": "workflows",
-      "count": 4,
+      "count": 3,
       "ko": "워크플로들 (작업 절차들)"
     },
     {
       "word": "build",
-      "count": 4,
+      "count": 3,
       "ko": "만들다, 구축하다"
     },
     {
       "word": "open-source",
-      "count": 4,
+      "count": 3,
       "ko": "오픈소스의"
     },
     {
-      "word": "skills",
-      "count": 2,
-      "ko": "스킬들"
-    },
-    {
-      "word": "install",
-      "count": 1,
-      "ko": "설치하다"
-    },
-    {
       "word": "agents",
-      "count": 1,
+      "count": 2,
       "ko": "에이전트들 (자율 AI 프로그램들)"
+    },
+    {
+      "word": "remote",
+      "count": 2,
+      "ko": "원격의"
+    },
+    {
+      "word": "runtime",
+      "count": 1,
+      "ko": "런타임 (프로그램 실행 환경)"
+    },
+    {
+      "word": "runtimes",
+      "count": 1,
+      "ko": "런타임 환경들"
+    },
+    {
+      "word": "fleet",
+      "count": 1,
+      "ko": "무리, 여러 대"
+    },
+    {
+      "word": "agent",
+      "count": 1,
+      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
+    },
+    {
+      "word": "skill",
+      "count": 1,
+      "ko": "스킬 (에이전트 확장 기능)"
     }
   ],
   "counts": {
-    "github": 13,
+    "github": 11,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 50,
-    "multi": 7
+    "unique": 46,
+    "multi": 8
   }
 }
