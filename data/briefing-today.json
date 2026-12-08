@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "multi": [
     {
-      "fullName": "RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "descriptionKo": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "fullName": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "descriptionKo": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "sources": [
         "github",
         "gittrend",
@@ -22,20 +22,59 @@
       ]
     },
     {
-      "fullName": "andrewyng/openworker",
+      "fullName": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "descriptionKo": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "descriptionKo": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "descriptionKo": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "flectar/mail",
       "description": "",
-      "descriptionKo": "openworker",
+      "descriptionKo": "mail",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "BitterSecurity/Decepticon",
+      "fullName": "jackwener/OpenCLI",
       "description": "",
-      "descriptionKo": "Decepticon",
+      "descriptionKo": "OpenCLI",
       "sources": [
         "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "descriptionKo": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "sources": [
+        "gittrend",
         "trendshift"
       ]
     },
@@ -49,27 +88,45 @@
       ]
     },
     {
-      "fullName": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "descriptionKo": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
       "fullName": "microsoft/FreeHand",
-      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
-      "descriptionKo": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+      "descriptionKo": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "descriptionKo": "Game-Anything: Play Games. Learn Anything",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "descriptionKo": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "descriptionKo": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "MiniMax-AI/MFlashKV",
+      "description": "MFlashKV is a high-performance key-value store optimized for GPU-accelerated computing, providing efficient storage and retrieval of model parameters and intermediate results in deep learning workflows.",
+      "descriptionKo": "MFlashKV is a high-performance key-value store optimized for GPU-accelerated computing, providing efficient storage and retrieval of model parameters and intermediate results in deep learning workflows.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -78,7 +135,7 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-07-e-0",
+      "id": "m-2026-12-08-e-0",
       "project": "stablyai/orca",
       "level": "easy",
       "english": "Orca lets you run coding agents on desktop and remote runtime.",
@@ -104,7 +161,7 @@
       }
     },
     {
-      "id": "m-2026-12-07-m-1",
+      "id": "m-2026-12-08-m-1",
       "project": "stablyai/orca",
       "level": "mid",
       "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
@@ -132,12 +189,12 @@
       }
     },
     {
-      "id": "m-2026-12-07-e-2",
-      "project": "RinDig/icm-architect",
+      "id": "m-2026-12-08-e-2",
+      "project": "Niko1221/Strata",
       "level": "easy",
-      "english": "icm-architect is a trending open-source tool that helps developers build better workflows.",
-      "korean": "icm-architect은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one).",
-      "url": "https://github.com/RinDig/icm-architect",
+      "english": "Strata is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Strata은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.).",
+      "url": "https://github.com/Niko1221/Strata",
       "recycledWords": [
         "workflows",
         "build",
@@ -149,7 +206,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "icm-architect은(는) 어떤 프로젝트인가요?",
+        "q": "Strata은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -158,31 +215,29 @@
       }
     },
     {
-      "id": "m-2026-12-07-m-3",
-      "project": "RinDig/icm-architect",
+      "id": "m-2026-12-08-m-3",
+      "project": "Niko1221/Strata",
       "level": "mid",
-      "english": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "korean": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "url": "https://github.com/RinDig/icm-architect",
+      "english": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac.",
+      "korean": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "url": "https://github.com/Niko1221/Strata",
       "recycledWords": [
-        "agent",
-        "skill"
+        "install"
       ],
       "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "skill": "스킬 (에이전트 확장 기능)"
+        "install": "설치하다"
       },
       "checkQuestion": {
-        "q": "icm-architect의 설명으로 올바른 것은?",
+        "q": "Strata의 설명으로 올바른 것은?",
         "options": [
-          "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-07-e-4",
+      "id": "m-2026-12-08-e-4",
       "project": "thesysdev/openui",
       "level": "easy",
       "english": "openui is a trending open-source tool that helps developers build better workflows.",
@@ -208,7 +263,7 @@
       }
     },
     {
-      "id": "m-2026-12-07-m-5",
+      "id": "m-2026-12-08-m-5",
       "project": "thesysdev/openui",
       "level": "mid",
       "english": "The Open Standard for Generative UI",
@@ -226,12 +281,12 @@
       }
     },
     {
-      "id": "m-2026-12-07-e-6",
-      "project": "andrewyng/openworker",
+      "id": "m-2026-12-08-e-6",
+      "project": "magnitudedev/magnitude",
       "level": "easy",
-      "english": "openworker is a trending open-source tool that helps developers build better workflows.",
-      "korean": "openworker은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (openworker).",
-      "url": "https://github.com/andrewyng/openworker",
+      "english": "magnitude is a trending open-source tool that helps developers build better workflows.",
+      "korean": "magnitude은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.).",
+      "url": "https://github.com/magnitudedev/magnitude",
       "recycledWords": [
         "workflows",
         "build",
@@ -243,7 +298,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "openworker은(는) 어떤 프로젝트인가요?",
+        "q": "magnitude은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -252,18 +307,22 @@
       }
     },
     {
-      "id": "m-2026-12-07-m-7",
-      "project": "Ray-lea/Argus",
+      "id": "m-2026-12-08-m-7",
+      "project": "magnitudedev/magnitude",
       "level": "mid",
-      "english": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "korean": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "url": "https://github.com/Ray-lea/Argus",
-      "recycledWords": [],
-      "gloss": {},
+      "english": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.",
+      "korean": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "recycledWords": [
+        "open-source"
+      ],
+      "gloss": {
+        "open-source": "오픈소스의"
+      },
       "checkQuestion": {
-        "q": "Argus의 설명으로 올바른 것은?",
+        "q": "magnitude의 설명으로 올바른 것은?",
         "options": [
-          "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -277,6 +336,11 @@
   },
   "recycledVocab": [
     {
+      "word": "open-source",
+      "count": 4,
+      "ko": "오픈소스의"
+    },
+    {
       "word": "workflows",
       "count": 3,
       "ko": "워크플로들 (작업 절차들)"
@@ -285,11 +349,6 @@
       "word": "build",
       "count": 3,
       "ko": "만들다, 구축하다"
-    },
-    {
-      "word": "open-source",
-      "count": 3,
-      "ko": "오픈소스의"
     },
     {
       "word": "agents",
@@ -317,22 +376,17 @@
       "ko": "무리, 여러 대"
     },
     {
-      "word": "agent",
+      "word": "install",
       "count": 1,
-      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
-    },
-    {
-      "word": "skill",
-      "count": 1,
-      "ko": "스킬 (에이전트 확장 기능)"
+      "ko": "설치하다"
     }
   ],
   "counts": {
-    "github": 11,
+    "github": 15,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 46,
-    "multi": 8
+    "unique": 41,
+    "multi": 14
   }
 }
