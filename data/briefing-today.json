@@ -1,26 +1,6 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "multi": [
-    {
-      "fullName": "Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "descriptionKo": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "descriptionKo": "The Open Standard for Generative UI",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
     {
       "fullName": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
@@ -32,40 +12,47 @@
       ]
     },
     {
-      "fullName": "lukasz-madon/awesome-remote-job",
-      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "descriptionKo": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "fullName": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "descriptionKo": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "sources": [
         "github",
-        "gittrend",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
-      "fullName": "tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "descriptionKo": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "flectar/mail",
+      "fullName": "prettier/prettier",
       "description": "",
-      "descriptionKo": "mail",
+      "descriptionKo": "prettier",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "jackwener/OpenCLI",
+      "fullName": "rohitg00/ai-engineering-from-scratch",
       "description": "",
-      "descriptionKo": "OpenCLI",
+      "descriptionKo": "ai-engineering-from-scratch",
       "sources": [
         "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "descriptionKo": "The Open Standard for Generative UI",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
+      "sources": [
+        "gittrend",
         "trendshift"
       ]
     },
@@ -73,15 +60,6 @@
       "fullName": "larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "descriptionKo": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
       "sources": [
         "gittrend",
         "trendshift"
@@ -97,36 +75,27 @@
       ]
     },
     {
-      "fullName": "HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "descriptionKo": "Game-Anything: Play Games. Learn Anything",
+      "fullName": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "descriptionKo": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "fullName": "Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "descriptionKo": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "MiniMax-AI/MFlashKV",
-      "description": "MFlashKV is a high-performance key-value store optimized for GPU-accelerated computing, providing efficient storage and retrieval of model parameters and intermediate results in deep learning workflows.",
-      "descriptionKo": "MFlashKV is a high-performance key-value store optimized for GPU-accelerated computing, providing efficient storage and retrieval of model parameters and intermediate results in deep learning workflows.",
+      "fullName": "sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "descriptionKo": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -135,7 +104,7 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-08-e-0",
+      "id": "m-2026-12-09-e-0",
       "project": "stablyai/orca",
       "level": "easy",
       "english": "Orca lets you run coding agents on desktop and remote runtime.",
@@ -161,7 +130,7 @@
       }
     },
     {
-      "id": "m-2026-12-08-m-1",
+      "id": "m-2026-12-09-m-1",
       "project": "stablyai/orca",
       "level": "mid",
       "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
@@ -189,99 +158,7 @@
       }
     },
     {
-      "id": "m-2026-12-08-e-2",
-      "project": "Niko1221/Strata",
-      "level": "easy",
-      "english": "Strata is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Strata은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.).",
-      "url": "https://github.com/Niko1221/Strata",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "Strata은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-08-m-3",
-      "project": "Niko1221/Strata",
-      "level": "mid",
-      "english": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac.",
-      "korean": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "url": "https://github.com/Niko1221/Strata",
-      "recycledWords": [
-        "install"
-      ],
-      "gloss": {
-        "install": "설치하다"
-      },
-      "checkQuestion": {
-        "q": "Strata의 설명으로 올바른 것은?",
-        "options": [
-          "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-08-e-4",
-      "project": "thesysdev/openui",
-      "level": "easy",
-      "english": "openui is a trending open-source tool that helps developers build better workflows.",
-      "korean": "openui은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (The Open Standard for Generative UI).",
-      "url": "https://github.com/thesysdev/openui",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "openui은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-08-m-5",
-      "project": "thesysdev/openui",
-      "level": "mid",
-      "english": "The Open Standard for Generative UI",
-      "korean": "The Open Standard for Generative UI",
-      "url": "https://github.com/thesysdev/openui",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "openui의 설명으로 올바른 것은?",
-        "options": [
-          "The Open Standard for Generative UI",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-08-e-6",
+      "id": "m-2026-12-09-e-2",
       "project": "magnitudedev/magnitude",
       "level": "easy",
       "english": "magnitude is a trending open-source tool that helps developers build better workflows.",
@@ -307,7 +184,7 @@
       }
     },
     {
-      "id": "m-2026-12-08-m-7",
+      "id": "m-2026-12-09-m-3",
       "project": "magnitudedev/magnitude",
       "level": "mid",
       "english": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.",
@@ -323,6 +200,100 @@
         "q": "magnitude의 설명으로 올바른 것은?",
         "options": [
           "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-09-e-4",
+      "project": "RinDig/icm-architect",
+      "level": "easy",
+      "english": "icm-architect is a trending open-source tool that helps developers build better workflows.",
+      "korean": "icm-architect은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one).",
+      "url": "https://github.com/RinDig/icm-architect",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "icm-architect은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-09-m-5",
+      "project": "RinDig/icm-architect",
+      "level": "mid",
+      "english": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "korean": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "url": "https://github.com/RinDig/icm-architect",
+      "recycledWords": [
+        "agent",
+        "skill"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "skill": "스킬 (에이전트 확장 기능)"
+      },
+      "checkQuestion": {
+        "q": "icm-architect의 설명으로 올바른 것은?",
+        "options": [
+          "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-09-e-6",
+      "project": "prettier/prettier",
+      "level": "easy",
+      "english": "prettier is a trending open-source tool that helps developers build better workflows.",
+      "korean": "prettier은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (prettier).",
+      "url": "https://github.com/prettier/prettier",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "prettier은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-09-m-7",
+      "project": "thesysdev/openui",
+      "level": "mid",
+      "english": "The Open Standard for Generative UI",
+      "korean": "The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "openui의 설명으로 올바른 것은?",
+        "options": [
+          "The Open Standard for Generative UI",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -376,17 +347,22 @@
       "ko": "무리, 여러 대"
     },
     {
-      "word": "install",
+      "word": "agent",
       "count": 1,
-      "ko": "설치하다"
+      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
+    },
+    {
+      "word": "skill",
+      "count": 1,
+      "ko": "스킬 (에이전트 확장 기능)"
     }
   ],
   "counts": {
-    "github": 15,
+    "github": 20,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 41,
-    "multi": 14
+    "unique": 53,
+    "multi": 11
   }
 }
