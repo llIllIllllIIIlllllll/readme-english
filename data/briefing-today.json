@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "multi": [
     {
-      "fullName": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "descriptionKo": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "fullName": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "descriptionKo": "Hindsight: Agent Memory That Learns",
       "sources": [
         "github",
         "gittrend",
@@ -12,39 +12,58 @@
       ]
     },
     {
-      "fullName": "RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "descriptionKo": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "fullName": "PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "descriptionKo": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "sources": [
         "github",
-        "gittrend"
+        "gittrend",
+        "trendshift"
       ]
     },
     {
-      "fullName": "prettier/prettier",
+      "fullName": "BitterSecurity/Decepticon",
       "description": "",
-      "descriptionKo": "prettier",
+      "descriptionKo": "Decepticon",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "rohitg00/ai-engineering-from-scratch",
+      "fullName": "langbot-app/LangBot",
       "description": "",
-      "descriptionKo": "ai-engineering-from-scratch",
+      "descriptionKo": "LangBot",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "descriptionKo": "The Open Standard for Generative UI",
+      "fullName": "ethanplusai/sellbird",
+      "description": "",
+      "descriptionKo": "sellbird",
       "sources": [
         "github",
-        "gittrend"
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "XiaomingX/ai-money-maker-handbook",
+      "description": "",
+      "descriptionKo": "ai-money-maker-handbook",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "descriptionKo": "Curated list of awesome Claude trading resources.",
+      "sources": [
+        "gittrend",
+        "trendshift"
       ]
     },
     {
@@ -57,18 +76,27 @@
       ]
     },
     {
-      "fullName": "larpcity/larp",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "descriptionKo": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "fullName": "google/anneal",
+      "description": "Formal verification for Rust programs in Lean 4",
+      "descriptionKo": "Formal verification for Rust programs in Lean 4",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "microsoft/FreeHand",
-      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
-      "descriptionKo": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+      "fullName": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "descriptionKo": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "descriptionKo": "Game-Anything: Play Games. Learn Anything",
       "sources": [
         "gittrend",
         "trendshift"
@@ -93,9 +121,18 @@
       ]
     },
     {
-      "fullName": "sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "descriptionKo": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "descriptionKo": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "sources": [
         "gittrend",
         "trendshift"
@@ -104,7 +141,7 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-09-e-0",
+      "id": "m-2026-12-10-e-0",
       "project": "stablyai/orca",
       "level": "easy",
       "english": "Orca lets you run coding agents on desktop and remote runtime.",
@@ -130,7 +167,7 @@
       }
     },
     {
-      "id": "m-2026-12-09-m-1",
+      "id": "m-2026-12-10-m-1",
       "project": "stablyai/orca",
       "level": "mid",
       "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
@@ -158,12 +195,12 @@
       }
     },
     {
-      "id": "m-2026-12-09-e-2",
-      "project": "magnitudedev/magnitude",
+      "id": "m-2026-12-10-e-2",
+      "project": "hindsightai/hindsight",
       "level": "easy",
-      "english": "magnitude is a trending open-source tool that helps developers build better workflows.",
-      "korean": "magnitude은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.).",
-      "url": "https://github.com/magnitudedev/magnitude",
+      "english": "hindsight is a trending open-source tool that helps developers build better workflows.",
+      "korean": "hindsight은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Hindsight: Agent Memory That Learns).",
+      "url": "https://github.com/hindsightai/hindsight",
       "recycledWords": [
         "workflows",
         "build",
@@ -175,7 +212,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "magnitude은(는) 어떤 프로젝트인가요?",
+        "q": "hindsight은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -184,34 +221,34 @@
       }
     },
     {
-      "id": "m-2026-12-09-m-3",
-      "project": "magnitudedev/magnitude",
+      "id": "m-2026-12-10-m-3",
+      "project": "hindsightai/hindsight",
       "level": "mid",
-      "english": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.",
-      "korean": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "url": "https://github.com/magnitudedev/magnitude",
+      "english": "Hindsight: Agent Memory That Learns",
+      "korean": "Hindsight: Agent Memory That Learns",
+      "url": "https://github.com/hindsightai/hindsight",
       "recycledWords": [
-        "open-source"
+        "agent"
       ],
       "gloss": {
-        "open-source": "오픈소스의"
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
       },
       "checkQuestion": {
-        "q": "magnitude의 설명으로 올바른 것은?",
+        "q": "hindsight의 설명으로 올바른 것은?",
         "options": [
-          "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "Hindsight: Agent Memory That Learns",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-09-e-4",
-      "project": "RinDig/icm-architect",
+      "id": "m-2026-12-10-e-4",
+      "project": "PurpleDoubleD/locally-uncensored",
       "level": "easy",
-      "english": "icm-architect is a trending open-source tool that helps developers build better workflows.",
-      "korean": "icm-architect은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one).",
-      "url": "https://github.com/RinDig/icm-architect",
+      "english": "locally-uncensored is a trending open-source tool that helps developers build better workflows.",
+      "korean": "locally-uncensored은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.).",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "recycledWords": [
         "workflows",
         "build",
@@ -223,7 +260,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "icm-architect은(는) 어떤 프로젝트인가요?",
+        "q": "locally-uncensored은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -232,36 +269,36 @@
       }
     },
     {
-      "id": "m-2026-12-09-m-5",
-      "project": "RinDig/icm-architect",
+      "id": "m-2026-12-10-m-5",
+      "project": "PurpleDoubleD/locally-uncensored",
       "level": "mid",
-      "english": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "korean": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "url": "https://github.com/RinDig/icm-architect",
+      "english": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app.",
+      "korean": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "recycledWords": [
         "agent",
-        "skill"
+        "open-source"
       ],
       "gloss": {
         "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "skill": "스킬 (에이전트 확장 기능)"
+        "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "icm-architect의 설명으로 올바른 것은?",
+        "q": "locally-uncensored의 설명으로 올바른 것은?",
         "options": [
-          "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-09-e-6",
-      "project": "prettier/prettier",
+      "id": "m-2026-12-10-e-6",
+      "project": "BitterSecurity/Decepticon",
       "level": "easy",
-      "english": "prettier is a trending open-source tool that helps developers build better workflows.",
-      "korean": "prettier은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (prettier).",
-      "url": "https://github.com/prettier/prettier",
+      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Decepticon).",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "recycledWords": [
         "workflows",
         "build",
@@ -273,7 +310,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "prettier은(는) 어떤 프로젝트인가요?",
+        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -282,18 +319,18 @@
       }
     },
     {
-      "id": "m-2026-12-09-m-7",
-      "project": "thesysdev/openui",
+      "id": "m-2026-12-10-m-7",
+      "project": "RitOnchain/awesome-claude-trading",
       "level": "mid",
-      "english": "The Open Standard for Generative UI",
-      "korean": "The Open Standard for Generative UI",
-      "url": "https://github.com/thesysdev/openui",
+      "english": "Curated list of awesome Claude trading resources.",
+      "korean": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "recycledWords": [],
       "gloss": {},
       "checkQuestion": {
-        "q": "openui의 설명으로 올바른 것은?",
+        "q": "awesome-claude-trading의 설명으로 올바른 것은?",
         "options": [
-          "The Open Standard for Generative UI",
+          "Curated list of awesome Claude trading resources.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -332,6 +369,11 @@
       "ko": "원격의"
     },
     {
+      "word": "agent",
+      "count": 2,
+      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
+    },
+    {
       "word": "runtime",
       "count": 1,
       "ko": "런타임 (프로그램 실행 환경)"
@@ -345,24 +387,14 @@
       "word": "fleet",
       "count": 1,
       "ko": "무리, 여러 대"
-    },
-    {
-      "word": "agent",
-      "count": 1,
-      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
-    },
-    {
-      "word": "skill",
-      "count": 1,
-      "ko": "스킬 (에이전트 확장 기능)"
     }
   ],
   "counts": {
-    "github": 20,
+    "github": 11,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 53,
-    "multi": 11
+    "unique": 39,
+    "multi": 15
   }
 }
