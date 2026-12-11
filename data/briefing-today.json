@@ -1,66 +1,58 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "multi": [
+    {
+      "fullName": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "descriptionKo": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "descriptionKo": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "descriptionKo": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "description": "",
+      "descriptionKo": "worldmonitor",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
     {
       "fullName": "hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "descriptionKo": "Hindsight: Agent Memory That Learns",
       "sources": [
         "github",
-        "gittrend",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
-      "fullName": "PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "descriptionKo": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "",
-      "descriptionKo": "Decepticon",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "langbot-app/LangBot",
-      "description": "",
-      "descriptionKo": "LangBot",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "ethanplusai/sellbird",
-      "description": "",
-      "descriptionKo": "sellbird",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "XiaomingX/ai-money-maker-handbook",
-      "description": "",
-      "descriptionKo": "ai-money-maker-handbook",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "descriptionKo": "Curated list of awesome Claude trading resources.",
+      "fullName": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "descriptionKo": "Open an app. You're in iOS.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -76,27 +68,9 @@
       ]
     },
     {
-      "fullName": "google/anneal",
-      "description": "Formal verification for Rust programs in Lean 4",
-      "descriptionKo": "Formal verification for Rust programs in Lean 4",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "descriptionKo": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "descriptionKo": "Game-Anything: Play Games. Learn Anything",
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
       "sources": [
         "gittrend",
         "trendshift"
@@ -112,6 +86,15 @@
       ]
     },
     {
+      "fullName": "Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "descriptionKo": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
       "fullName": "Koimsurai/Arke",
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
@@ -121,18 +104,9 @@
       ]
     },
     {
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "descriptionKo": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "fullName": "skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "descriptionKo": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "sources": [
         "gittrend",
         "trendshift"
@@ -141,7 +115,7 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-10-e-0",
+      "id": "m-2026-12-11-e-0",
       "project": "stablyai/orca",
       "level": "easy",
       "english": "Orca lets you run coding agents on desktop and remote runtime.",
@@ -167,7 +141,7 @@
       }
     },
     {
-      "id": "m-2026-12-10-m-1",
+      "id": "m-2026-12-11-m-1",
       "project": "stablyai/orca",
       "level": "mid",
       "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
@@ -195,12 +169,12 @@
       }
     },
     {
-      "id": "m-2026-12-10-e-2",
-      "project": "hindsightai/hindsight",
+      "id": "m-2026-12-11-e-2",
+      "project": "langbot-app/LangBot",
       "level": "easy",
-      "english": "hindsight is a trending open-source tool that helps developers build better workflows.",
-      "korean": "hindsight은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Hindsight: Agent Memory That Learns).",
-      "url": "https://github.com/hindsightai/hindsight",
+      "english": "LangBot is a trending open-source tool that helps developers build better workflows.",
+      "korean": "LangBot은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica).",
+      "url": "https://github.com/langbot-app/LangBot",
       "recycledWords": [
         "workflows",
         "build",
@@ -212,7 +186,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "hindsight은(는) 어떤 프로젝트인가요?",
+        "q": "LangBot은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -221,84 +195,38 @@
       }
     },
     {
-      "id": "m-2026-12-10-m-3",
-      "project": "hindsightai/hindsight",
+      "id": "m-2026-12-11-m-3",
+      "project": "langbot-app/LangBot",
       "level": "mid",
-      "english": "Hindsight: Agent Memory That Learns",
-      "korean": "Hindsight: Agent Memory That Learns",
-      "url": "https://github.com/hindsightai/hindsight",
-      "recycledWords": [
-        "agent"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
-      },
-      "checkQuestion": {
-        "q": "hindsight의 설명으로 올바른 것은?",
-        "options": [
-          "Hindsight: Agent Memory That Learns",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-10-e-4",
-      "project": "PurpleDoubleD/locally-uncensored",
-      "level": "easy",
-      "english": "locally-uncensored is a trending open-source tool that helps developers build better workflows.",
-      "korean": "locally-uncensored은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.).",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "locally-uncensored은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-10-m-5",
-      "project": "PurpleDoubleD/locally-uncensored",
-      "level": "mid",
-      "english": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app.",
-      "korean": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "english": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g.",
+      "korean": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "url": "https://github.com/langbot-app/LangBot",
       "recycledWords": [
         "agent",
-        "open-source"
+        "agents",
+        "workflow"
       ],
       "gloss": {
         "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "open-source": "오픈소스의"
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "workflow": "워크플로 (작업 순서와 흐름)"
       },
       "checkQuestion": {
-        "q": "locally-uncensored의 설명으로 올바른 것은?",
+        "q": "LangBot의 설명으로 올바른 것은?",
         "options": [
-          "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-10-e-6",
-      "project": "BitterSecurity/Decepticon",
+      "id": "m-2026-12-11-e-4",
+      "project": "XiaomingX/ai-money-maker-handbook",
       "level": "easy",
-      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Decepticon).",
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "english": "ai-money-maker-handbook is a trending open-source tool that helps developers build better workflows.",
+      "korean": "ai-money-maker-handbook은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.).",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
       "recycledWords": [
         "workflows",
         "build",
@@ -310,7 +238,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
+        "q": "ai-money-maker-handbook은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -319,18 +247,68 @@
       }
     },
     {
-      "id": "m-2026-12-10-m-7",
-      "project": "RitOnchain/awesome-claude-trading",
+      "id": "m-2026-12-11-m-5",
+      "project": "XiaomingX/ai-money-maker-handbook",
       "level": "mid",
-      "english": "Curated list of awesome Claude trading resources.",
-      "korean": "Curated list of awesome Claude trading resources.",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "english": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash.",
+      "korean": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
       "recycledWords": [],
       "gloss": {},
       "checkQuestion": {
-        "q": "awesome-claude-trading의 설명으로 올바른 것은?",
+        "q": "ai-money-maker-handbook의 설명으로 올바른 것은?",
         "options": [
-          "Curated list of awesome Claude trading resources.",
+          "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-11-e-6",
+      "project": "zed-industries/gpui",
+      "level": "easy",
+      "english": "gpui is a trending open-source tool that helps developers build better workflows.",
+      "korean": "gpui은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀).",
+      "url": "https://github.com/zed-industries/gpui",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "gpui은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-11-m-7",
+      "project": "zed-industries/gpui",
+      "level": "mid",
+      "english": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes.",
+      "korean": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "url": "https://github.com/zed-industries/gpui",
+      "recycledWords": [
+        "framework",
+        "open-source"
+      ],
+      "gloss": {
+        "framework": "프레임워크 (개발 뼈대·기본 구조)",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "gpui의 설명으로 올바른 것은?",
+        "options": [
+          "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -349,6 +327,11 @@
       "ko": "오픈소스의"
     },
     {
+      "word": "agents",
+      "count": 3,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
+    },
+    {
       "word": "workflows",
       "count": 3,
       "ko": "워크플로들 (작업 절차들)"
@@ -359,19 +342,9 @@
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "agents",
-      "count": 2,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
-    },
-    {
       "word": "remote",
       "count": 2,
       "ko": "원격의"
-    },
-    {
-      "word": "agent",
-      "count": 2,
-      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
     },
     {
       "word": "runtime",
@@ -387,14 +360,29 @@
       "word": "fleet",
       "count": 1,
       "ko": "무리, 여러 대"
+    },
+    {
+      "word": "agent",
+      "count": 1,
+      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
+    },
+    {
+      "word": "workflow",
+      "count": 1,
+      "ko": "워크플로 (작업 순서와 흐름)"
+    },
+    {
+      "word": "framework",
+      "count": 1,
+      "ko": "프레임워크 (개발 뼈대·기본 구조)"
     }
   ],
   "counts": {
-    "github": 11,
+    "github": 14,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 39,
-    "multi": 15
+    "unique": 44,
+    "multi": 12
   }
 }
