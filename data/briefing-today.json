@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "multi": [
     {
       "fullName": "langbot-app/LangBot",
@@ -12,9 +12,9 @@
       ]
     },
     {
-      "fullName": "XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "descriptionKo": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "fullName": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "descriptionKo": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "sources": [
         "github",
         "gittrend",
@@ -22,12 +22,20 @@
       ]
     },
     {
-      "fullName": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "descriptionKo": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "fullName": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "descriptionKo": "AI 자율 침투 테스트(펜테스트) 시스템",
       "sources": [
         "github",
-        "gittrend",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "",
+      "descriptionKo": "security-audit-skill",
+      "sources": [
+        "github",
         "trendshift"
       ]
     },
@@ -41,27 +49,27 @@
       ]
     },
     {
-      "fullName": "hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "descriptionKo": "Hindsight: Agent Memory That Learns",
+      "fullName": "DietrichGebert/ponytail",
+      "description": "",
+      "descriptionKo": "게으른 시니어처럼 생각하게 하는 에이전트 스킬",
       "sources": [
         "github",
-        "gittrend"
+        "trendshift"
       ]
     },
     {
-      "fullName": "tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
-      "descriptionKo": "Open an app. You're in iOS.",
+      "fullName": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "descriptionKo": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
+      "fullName": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "descriptionKo": "Open an app. You're in iOS.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -77,18 +85,18 @@
       ]
     },
     {
-      "fullName": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "fullName": "skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "descriptionKo": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "Misakago/langcore-live2d-studio",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "descriptionKo": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "fullName": "RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "descriptionKo": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -104,9 +112,9 @@
       ]
     },
     {
-      "fullName": "skuza-oss/vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "descriptionKo": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "fullName": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -115,61 +123,7 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-11-e-0",
-      "project": "stablyai/orca",
-      "level": "easy",
-      "english": "Orca lets you run coding agents on desktop and remote runtime.",
-      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
-      "url": "https://github.com/stablyai/orca",
-      "recycledWords": [
-        "agents",
-        "runtime",
-        "remote"
-      ],
-      "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "runtime": "런타임 (프로그램 실행 환경)",
-        "remote": "원격의"
-      },
-      "checkQuestion": {
-        "q": "Orca로 무엇을 실행할 수 있나요?",
-        "options": [
-          "코딩 에이전트",
-          "3D 게임 엔진"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-11-m-1",
-      "project": "stablyai/orca",
-      "level": "mid",
-      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
-      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
-      "url": "https://github.com/stablyai/orca",
-      "recycledWords": [
-        "agents",
-        "runtimes",
-        "remote",
-        "fleet"
-      ],
-      "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "runtimes": "런타임 환경들",
-        "remote": "원격의",
-        "fleet": "무리, 여러 대"
-      },
-      "checkQuestion": {
-        "q": "Orca가 지원하는 런타임 환경은?",
-        "options": [
-          "데스크톱, 모바일, 원격 런타임",
-          "오직 리눅스 서버만 지원"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-11-e-2",
+      "id": "m-2026-12-12-e-0",
       "project": "langbot-app/LangBot",
       "level": "easy",
       "english": "LangBot is a trending open-source tool that helps developers build better workflows.",
@@ -195,7 +149,7 @@
       }
     },
     {
-      "id": "m-2026-12-11-m-3",
+      "id": "m-2026-12-12-m-1",
       "project": "langbot-app/LangBot",
       "level": "mid",
       "english": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g.",
@@ -221,12 +175,12 @@
       }
     },
     {
-      "id": "m-2026-12-11-e-4",
-      "project": "XiaomingX/ai-money-maker-handbook",
+      "id": "m-2026-12-12-e-2",
+      "project": "twobirdsfly/Hentai-Park",
       "level": "easy",
-      "english": "ai-money-maker-handbook is a trending open-source tool that helps developers build better workflows.",
-      "korean": "ai-money-maker-handbook은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.).",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "english": "Hentai-Park is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Hentai-Park은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls).",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
       "recycledWords": [
         "workflows",
         "build",
@@ -238,7 +192,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "ai-money-maker-handbook은(는) 어떤 프로젝트인가요?",
+        "q": "Hentai-Park은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -247,30 +201,30 @@
       }
     },
     {
-      "id": "m-2026-12-11-m-5",
-      "project": "XiaomingX/ai-money-maker-handbook",
+      "id": "m-2026-12-12-m-3",
+      "project": "twobirdsfly/Hentai-Park",
       "level": "mid",
-      "english": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash.",
-      "korean": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "english": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "korean": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
       "recycledWords": [],
       "gloss": {},
       "checkQuestion": {
-        "q": "ai-money-maker-handbook의 설명으로 올바른 것은?",
+        "q": "Hentai-Park의 설명으로 올바른 것은?",
         "options": [
-          "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-11-e-6",
-      "project": "zed-industries/gpui",
+      "id": "m-2026-12-12-e-4",
+      "project": "BaaRai/ARTEX",
       "level": "easy",
-      "english": "gpui is a trending open-source tool that helps developers build better workflows.",
-      "korean": "gpui은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀).",
-      "url": "https://github.com/zed-industries/gpui",
+      "english": "ARTEX is a trending open-source tool that helps developers build better workflows.",
+      "korean": "ARTEX은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (AI 자율 침투 테스트(펜테스트) 시스템).",
+      "url": "https://github.com/BaaRai/ARTEX",
       "recycledWords": [
         "workflows",
         "build",
@@ -282,7 +236,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "gpui은(는) 어떤 프로젝트인가요?",
+        "q": "ARTEX은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -291,24 +245,70 @@
       }
     },
     {
-      "id": "m-2026-12-11-m-7",
-      "project": "zed-industries/gpui",
+      "id": "m-2026-12-12-m-5",
+      "project": "BaaRai/ARTEX",
       "level": "mid",
-      "english": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes.",
-      "korean": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "url": "https://github.com/zed-industries/gpui",
+      "english": "ARTEX: AI autonomous penetration testing system.",
+      "korean": "AI 자율 침투 테스트(펜테스트) 시스템",
+      "url": "https://github.com/BaaRai/ARTEX",
       "recycledWords": [
-        "framework",
-        "open-source"
+        "autonomous"
       ],
       "gloss": {
-        "framework": "프레임워크 (개발 뼈대·기본 구조)",
-        "open-source": "오픈소스의"
+        "autonomous": "자율적인 (스스로 판단·실행하는)"
       },
       "checkQuestion": {
-        "q": "gpui의 설명으로 올바른 것은?",
+        "q": "ARTEX의 설명으로 올바른 것은?",
         "options": [
-          "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "AI 자율 침투 테스트(펜테스트) 시스템",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-12-e-6",
+      "project": "cloudflare/security-audit-skill",
+      "level": "easy",
+      "english": "security-audit-skill is a trending open-source tool that helps developers build better workflows.",
+      "korean": "security-audit-skill은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (security-audit-skill).",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source",
+        "security",
+        "skill"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의",
+        "security": "보안 (취약점 방어)",
+        "skill": "스킬 (에이전트 확장 기능)"
+      },
+      "checkQuestion": {
+        "q": "security-audit-skill은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-12-m-7",
+      "project": "51bodila/all-uncensored-ai",
+      "level": "mid",
+      "english": "Your own uncensored AI on your computer or phone.",
+      "korean": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "all-uncensored-ai의 설명으로 올바른 것은?",
+        "options": [
+          "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -322,44 +322,19 @@
   },
   "recycledVocab": [
     {
-      "word": "open-source",
-      "count": 4,
-      "ko": "오픈소스의"
-    },
-    {
-      "word": "agents",
-      "count": 3,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
-    },
-    {
       "word": "workflows",
-      "count": 3,
+      "count": 4,
       "ko": "워크플로들 (작업 절차들)"
     },
     {
       "word": "build",
-      "count": 3,
+      "count": 4,
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "remote",
-      "count": 2,
-      "ko": "원격의"
-    },
-    {
-      "word": "runtime",
-      "count": 1,
-      "ko": "런타임 (프로그램 실행 환경)"
-    },
-    {
-      "word": "runtimes",
-      "count": 1,
-      "ko": "런타임 환경들"
-    },
-    {
-      "word": "fleet",
-      "count": 1,
-      "ko": "무리, 여러 대"
+      "word": "open-source",
+      "count": 4,
+      "ko": "오픈소스의"
     },
     {
       "word": "agent",
@@ -367,22 +342,37 @@
       "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
     },
     {
+      "word": "agents",
+      "count": 1,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
+    },
+    {
       "word": "workflow",
       "count": 1,
       "ko": "워크플로 (작업 순서와 흐름)"
     },
     {
-      "word": "framework",
+      "word": "autonomous",
       "count": 1,
-      "ko": "프레임워크 (개발 뼈대·기본 구조)"
+      "ko": "자율적인 (스스로 판단·실행하는)"
+    },
+    {
+      "word": "security",
+      "count": 1,
+      "ko": "보안 (취약점 방어)"
+    },
+    {
+      "word": "skill",
+      "count": 1,
+      "ko": "스킬 (에이전트 확장 기능)"
     }
   ],
   "counts": {
-    "github": 14,
+    "github": 11,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 44,
-    "multi": 12
+    "unique": 41,
+    "multi": 13
   }
 }
