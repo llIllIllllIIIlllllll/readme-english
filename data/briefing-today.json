@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "multi": [
     {
-      "fullName": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "descriptionKo": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "fullName": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "descriptionKo": "게으른 시니어처럼 생각하게 하는 에이전트 스킬",
       "sources": [
         "github",
         "gittrend",
@@ -22,6 +22,15 @@
       ]
     },
     {
+      "fullName": "langbot-app/LangBot",
+      "description": "",
+      "descriptionKo": "LangBot",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
       "fullName": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "descriptionKo": "AI 자율 침투 테스트(펜테스트) 시스템",
@@ -32,44 +41,17 @@
     },
     {
       "fullName": "cloudflare/security-audit-skill",
-      "description": "",
-      "descriptionKo": "security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "descriptionKo": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "sources": [
         "github",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
-      "fullName": "koala73/worldmonitor",
-      "description": "",
-      "descriptionKo": "worldmonitor",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "DietrichGebert/ponytail",
-      "description": "",
-      "descriptionKo": "게으른 시니어처럼 생각하게 하는 에이전트 스킬",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "descriptionKo": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
-      "descriptionKo": "Open an app. You're in iOS.",
+      "fullName": "skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "descriptionKo": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "sources": [
         "gittrend",
         "trendshift"
@@ -85,18 +67,27 @@
       ]
     },
     {
-      "fullName": "skuza-oss/vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "descriptionKo": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "fullName": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "descriptionKo": "Open an app. You're in iOS.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "RitOnchain/awesome-free-ai-apis",
-      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "descriptionKo": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "fullName": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "descriptionKo": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -112,9 +103,36 @@
       ]
     },
     {
-      "fullName": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "fullName": "wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "descriptionKo": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "descriptionKo": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "descriptionKo": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "descriptionKo": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -123,12 +141,12 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-12-e-0",
-      "project": "langbot-app/LangBot",
+      "id": "m-2026-12-13-e-0",
+      "project": "DietrichGebert/ponytail",
       "level": "easy",
-      "english": "LangBot is a trending open-source tool that helps developers build better workflows.",
-      "korean": "LangBot은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica).",
-      "url": "https://github.com/langbot-app/LangBot",
+      "english": "ponytail is a trending open-source tool that helps developers build better workflows.",
+      "korean": "ponytail은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (게으른 시니어처럼 생각하게 하는 에이전트 스킬).",
+      "url": "https://github.com/DietrichGebert/ponytail",
       "recycledWords": [
         "workflows",
         "build",
@@ -140,7 +158,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "LangBot은(는) 어떤 프로젝트인가요?",
+        "q": "ponytail은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -149,33 +167,29 @@
       }
     },
     {
-      "id": "m-2026-12-12-m-1",
-      "project": "langbot-app/LangBot",
+      "id": "m-2026-12-13-m-1",
+      "project": "DietrichGebert/ponytail",
       "level": "mid",
-      "english": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g.",
-      "korean": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "url": "https://github.com/langbot-app/LangBot",
+      "english": "Makes your AI agent think like the laziest senior dev in the room.",
+      "korean": "게으른 시니어처럼 생각하게 하는 에이전트 스킬",
+      "url": "https://github.com/DietrichGebert/ponytail",
       "recycledWords": [
-        "agent",
-        "agents",
-        "workflow"
+        "agent"
       ],
       "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "workflow": "워크플로 (작업 순서와 흐름)"
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
       },
       "checkQuestion": {
-        "q": "LangBot의 설명으로 올바른 것은?",
+        "q": "ponytail의 설명으로 올바른 것은?",
         "options": [
-          "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "게으른 시니어처럼 생각하게 하는 에이전트 스킬",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-12-e-2",
+      "id": "m-2026-12-13-e-2",
       "project": "twobirdsfly/Hentai-Park",
       "level": "easy",
       "english": "Hentai-Park is a trending open-source tool that helps developers build better workflows.",
@@ -201,7 +215,7 @@
       }
     },
     {
-      "id": "m-2026-12-12-m-3",
+      "id": "m-2026-12-13-m-3",
       "project": "twobirdsfly/Hentai-Park",
       "level": "mid",
       "english": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
@@ -219,7 +233,33 @@
       }
     },
     {
-      "id": "m-2026-12-12-e-4",
+      "id": "m-2026-12-13-e-4",
+      "project": "langbot-app/LangBot",
+      "level": "easy",
+      "english": "LangBot is a trending open-source tool that helps developers build better workflows.",
+      "korean": "LangBot은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (LangBot).",
+      "url": "https://github.com/langbot-app/LangBot",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "LangBot은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-13-e-5",
       "project": "BaaRai/ARTEX",
       "level": "easy",
       "english": "ARTEX is a trending open-source tool that helps developers build better workflows.",
@@ -245,7 +285,7 @@
       }
     },
     {
-      "id": "m-2026-12-12-m-5",
+      "id": "m-2026-12-13-m-6",
       "project": "BaaRai/ARTEX",
       "level": "mid",
       "english": "ARTEX: AI autonomous penetration testing system.",
@@ -267,48 +307,26 @@
       }
     },
     {
-      "id": "m-2026-12-12-e-6",
+      "id": "m-2026-12-13-m-7",
       "project": "cloudflare/security-audit-skill",
-      "level": "easy",
-      "english": "security-audit-skill is a trending open-source tool that helps developers build better workflows.",
-      "korean": "security-audit-skill은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (security-audit-skill).",
+      "level": "mid",
+      "english": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "korean": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "recycledWords": [
-        "workflows",
-        "build",
-        "open-source",
+        "agent",
         "security",
         "skill"
       ],
       "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의",
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
         "security": "보안 (취약점 방어)",
         "skill": "스킬 (에이전트 확장 기능)"
       },
       "checkQuestion": {
-        "q": "security-audit-skill은(는) 어떤 프로젝트인가요?",
+        "q": "security-audit-skill의 설명으로 올바른 것은?",
         "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-12-m-7",
-      "project": "51bodila/all-uncensored-ai",
-      "level": "mid",
-      "english": "Your own uncensored AI on your computer or phone.",
-      "korean": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "all-uncensored-ai의 설명으로 올바른 것은?",
-        "options": [
-          "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -338,18 +356,8 @@
     },
     {
       "word": "agent",
-      "count": 1,
+      "count": 2,
       "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
-    },
-    {
-      "word": "agents",
-      "count": 1,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
-    },
-    {
-      "word": "workflow",
-      "count": 1,
-      "ko": "워크플로 (작업 순서와 흐름)"
     },
     {
       "word": "autonomous",
@@ -372,7 +380,7 @@
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 41,
-    "multi": 13
+    "unique": 39,
+    "multi": 15
   }
 }
