@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "multi": [
     {
       "fullName": "DietrichGebert/ponytail",
@@ -22,30 +22,57 @@
       ]
     },
     {
-      "fullName": "langbot-app/LangBot",
+      "fullName": "KeygraphHQ/shannon",
       "description": "",
-      "descriptionKo": "LangBot",
+      "descriptionKo": "shannon",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "descriptionKo": "AI 자율 침투 테스트(펜테스트) 시스템",
+      "fullName": "AlexsJones/llmfit",
+      "description": "",
+      "descriptionKo": "llmfit",
       "sources": [
         "github",
-        "gittrend"
+        "trendshift"
       ]
     },
     {
-      "fullName": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "descriptionKo": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "fullName": "antoniaci/blackbird",
+      "description": "",
+      "descriptionKo": "blackbird",
       "sources": [
         "github",
-        "gittrend"
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "abhinavxd/libredesk",
+      "description": "",
+      "descriptionKo": "libredesk",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "descriptionKo": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "rokartur/rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "descriptionKo": "Visual Studio Code, rebuilt in Rust",
+      "sources": [
+        "gittrend",
+        "trendshift"
       ]
     },
     {
@@ -67,18 +94,18 @@
       ]
     },
     {
-      "fullName": "tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
-      "descriptionKo": "Open an app. You're in iOS.",
+      "fullName": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "fullName": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
       "sources": [
         "gittrend",
         "trendshift"
@@ -94,27 +121,18 @@
       ]
     },
     {
+      "fullName": "LewisOrton/tailremote",
+      "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+      "descriptionKo": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
       "fullName": "Koimsurai/Arke",
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "descriptionKo": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "ACE-Music/ACE-Music-V1-Flash",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "descriptionKo": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -128,20 +146,65 @@
         "gittrend",
         "trendshift"
       ]
-    },
-    {
-      "fullName": "tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "descriptionKo": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
     }
   ],
   "morning": [
     {
-      "id": "m-2026-12-13-e-0",
+      "id": "m-2026-12-14-e-0",
+      "project": "stablyai/orca",
+      "level": "easy",
+      "english": "Orca lets you run coding agents on desktop and remote runtime.",
+      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
+      "url": "https://github.com/stablyai/orca",
+      "recycledWords": [
+        "agents",
+        "runtime",
+        "remote"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtime": "런타임 (프로그램 실행 환경)",
+        "remote": "원격의"
+      },
+      "checkQuestion": {
+        "q": "Orca로 무엇을 실행할 수 있나요?",
+        "options": [
+          "코딩 에이전트",
+          "3D 게임 엔진"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-14-m-1",
+      "project": "stablyai/orca",
+      "level": "mid",
+      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
+      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
+      "url": "https://github.com/stablyai/orca",
+      "recycledWords": [
+        "agents",
+        "runtimes",
+        "remote",
+        "fleet"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtimes": "런타임 환경들",
+        "remote": "원격의",
+        "fleet": "무리, 여러 대"
+      },
+      "checkQuestion": {
+        "q": "Orca가 지원하는 런타임 환경은?",
+        "options": [
+          "데스크톱, 모바일, 원격 런타임",
+          "오직 리눅스 서버만 지원"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-14-e-2",
       "project": "DietrichGebert/ponytail",
       "level": "easy",
       "english": "ponytail is a trending open-source tool that helps developers build better workflows.",
@@ -167,7 +230,7 @@
       }
     },
     {
-      "id": "m-2026-12-13-m-1",
+      "id": "m-2026-12-14-m-3",
       "project": "DietrichGebert/ponytail",
       "level": "mid",
       "english": "Makes your AI agent think like the laziest senior dev in the room.",
@@ -189,7 +252,7 @@
       }
     },
     {
-      "id": "m-2026-12-13-e-2",
+      "id": "m-2026-12-14-e-4",
       "project": "twobirdsfly/Hentai-Park",
       "level": "easy",
       "english": "Hentai-Park is a trending open-source tool that helps developers build better workflows.",
@@ -215,7 +278,7 @@
       }
     },
     {
-      "id": "m-2026-12-13-m-3",
+      "id": "m-2026-12-14-m-5",
       "project": "twobirdsfly/Hentai-Park",
       "level": "mid",
       "english": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
@@ -233,12 +296,12 @@
       }
     },
     {
-      "id": "m-2026-12-13-e-4",
-      "project": "langbot-app/LangBot",
+      "id": "m-2026-12-14-e-6",
+      "project": "KeygraphHQ/shannon",
       "level": "easy",
-      "english": "LangBot is a trending open-source tool that helps developers build better workflows.",
-      "korean": "LangBot은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (LangBot).",
-      "url": "https://github.com/langbot-app/LangBot",
+      "english": "shannon is a trending open-source tool that helps developers build better workflows.",
+      "korean": "shannon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (shannon).",
+      "url": "https://github.com/KeygraphHQ/shannon",
       "recycledWords": [
         "workflows",
         "build",
@@ -250,7 +313,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "LangBot은(는) 어떤 프로젝트인가요?",
+        "q": "shannon은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -259,74 +322,22 @@
       }
     },
     {
-      "id": "m-2026-12-13-e-5",
-      "project": "BaaRai/ARTEX",
-      "level": "easy",
-      "english": "ARTEX is a trending open-source tool that helps developers build better workflows.",
-      "korean": "ARTEX은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (AI 자율 침투 테스트(펜테스트) 시스템).",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "ARTEX은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-13-m-6",
-      "project": "BaaRai/ARTEX",
+      "id": "m-2026-12-14-m-7",
+      "project": "wrong-nebula/sculta",
       "level": "mid",
-      "english": "ARTEX: AI autonomous penetration testing system.",
-      "korean": "AI 자율 침투 테스트(펜테스트) 시스템",
-      "url": "https://github.com/BaaRai/ARTEX",
+      "english": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "korean": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/sculta",
       "recycledWords": [
-        "autonomous"
+        "agents"
       ],
       "gloss": {
-        "autonomous": "자율적인 (스스로 판단·실행하는)"
+        "agents": "에이전트들 (자율 AI 프로그램들)"
       },
       "checkQuestion": {
-        "q": "ARTEX의 설명으로 올바른 것은?",
+        "q": "sculta의 설명으로 올바른 것은?",
         "options": [
-          "AI 자율 침투 테스트(펜테스트) 시스템",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-13-m-7",
-      "project": "cloudflare/security-audit-skill",
-      "level": "mid",
-      "english": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "korean": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "recycledWords": [
-        "agent",
-        "security",
-        "skill"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "security": "보안 (취약점 방어)",
-        "skill": "스킬 (에이전트 확장 기능)"
-      },
-      "checkQuestion": {
-        "q": "security-audit-skill의 설명으로 올바른 것은?",
-        "options": [
-          "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -340,39 +351,49 @@
   },
   "recycledVocab": [
     {
+      "word": "agents",
+      "count": 3,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
+    },
+    {
       "word": "workflows",
-      "count": 4,
+      "count": 3,
       "ko": "워크플로들 (작업 절차들)"
     },
     {
       "word": "build",
-      "count": 4,
+      "count": 3,
       "ko": "만들다, 구축하다"
     },
     {
       "word": "open-source",
-      "count": 4,
+      "count": 3,
       "ko": "오픈소스의"
     },
     {
-      "word": "agent",
+      "word": "remote",
       "count": 2,
+      "ko": "원격의"
+    },
+    {
+      "word": "runtime",
+      "count": 1,
+      "ko": "런타임 (프로그램 실행 환경)"
+    },
+    {
+      "word": "runtimes",
+      "count": 1,
+      "ko": "런타임 환경들"
+    },
+    {
+      "word": "fleet",
+      "count": 1,
+      "ko": "무리, 여러 대"
+    },
+    {
+      "word": "agent",
+      "count": 1,
       "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
-    },
-    {
-      "word": "autonomous",
-      "count": 1,
-      "ko": "자율적인 (스스로 판단·실행하는)"
-    },
-    {
-      "word": "security",
-      "count": 1,
-      "ko": "보안 (취약점 방어)"
-    },
-    {
-      "word": "skill",
-      "count": 1,
-      "ko": "스킬 (에이전트 확장 기능)"
     }
   ],
   "counts": {
@@ -380,7 +401,7 @@
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 39,
-    "multi": 15
+    "unique": 38,
+    "multi": 16
   }
 }
