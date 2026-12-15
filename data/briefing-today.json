@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "multi": [
     {
-      "fullName": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "descriptionKo": "게으른 시니어처럼 생각하게 하는 에이전트 스킬",
+      "fullName": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "descriptionKo": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "sources": [
         "github",
         "gittrend",
@@ -22,47 +22,29 @@
       ]
     },
     {
-      "fullName": "KeygraphHQ/shannon",
+      "fullName": "horizon-rust/horizon",
       "description": "",
-      "descriptionKo": "shannon",
+      "descriptionKo": "horizon",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "AlexsJones/llmfit",
+      "fullName": "mattpocock/skills",
       "description": "",
-      "descriptionKo": "llmfit",
+      "descriptionKo": "skills",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "antoniaci/blackbird",
+      "fullName": "danieldaeschle/rusty-teams",
       "description": "",
-      "descriptionKo": "blackbird",
+      "descriptionKo": "rusty-teams",
       "sources": [
         "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "abhinavxd/libredesk",
-      "description": "",
-      "descriptionKo": "libredesk",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "descriptionKo": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "sources": [
-        "gittrend",
         "trendshift"
       ]
     },
@@ -76,27 +58,9 @@
       ]
     },
     {
-      "fullName": "skuza-oss/vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "descriptionKo": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "fullName": "LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "descriptionKo": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -112,6 +76,42 @@
       ]
     },
     {
+      "fullName": "wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "descriptionKo": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionKo": "Autonomous Hacking Agent for Red Team",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "descriptionKo": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
       "fullName": "gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
       "descriptionKo": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
@@ -121,9 +121,9 @@
       ]
     },
     {
-      "fullName": "LewisOrton/tailremote",
-      "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
-      "descriptionKo": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+      "fullName": "wide-trace/open-higgsfield",
+      "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+      "descriptionKo": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -137,20 +137,11 @@
         "gittrend",
         "trendshift"
       ]
-    },
-    {
-      "fullName": "mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "descriptionKo": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
     }
   ],
   "morning": [
     {
-      "id": "m-2026-12-14-e-0",
+      "id": "m-2026-12-16-e-0",
       "project": "stablyai/orca",
       "level": "easy",
       "english": "Orca lets you run coding agents on desktop and remote runtime.",
@@ -176,7 +167,7 @@
       }
     },
     {
-      "id": "m-2026-12-14-m-1",
+      "id": "m-2026-12-16-m-1",
       "project": "stablyai/orca",
       "level": "mid",
       "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
@@ -204,12 +195,12 @@
       }
     },
     {
-      "id": "m-2026-12-14-e-2",
-      "project": "DietrichGebert/ponytail",
+      "id": "m-2026-12-16-e-2",
+      "project": "heygen-com/hyperframes",
       "level": "easy",
-      "english": "ponytail is a trending open-source tool that helps developers build better workflows.",
-      "korean": "ponytail은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (게으른 시니어처럼 생각하게 하는 에이전트 스킬).",
-      "url": "https://github.com/DietrichGebert/ponytail",
+      "english": "hyperframes is a trending open-source tool that helps developers build better workflows.",
+      "korean": "hyperframes은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.).",
+      "url": "https://github.com/heygen-com/hyperframes",
       "recycledWords": [
         "workflows",
         "build",
@@ -221,7 +212,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "ponytail은(는) 어떤 프로젝트인가요?",
+        "q": "hyperframes은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -230,29 +221,29 @@
       }
     },
     {
-      "id": "m-2026-12-14-m-3",
-      "project": "DietrichGebert/ponytail",
+      "id": "m-2026-12-16-m-3",
+      "project": "heygen-com/hyperframes",
       "level": "mid",
-      "english": "Makes your AI agent think like the laziest senior dev in the room.",
-      "korean": "게으른 시니어처럼 생각하게 하는 에이전트 스킬",
-      "url": "https://github.com/DietrichGebert/ponytail",
+      "english": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app.",
+      "korean": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "url": "https://github.com/heygen-com/hyperframes",
       "recycledWords": [
-        "agent"
+        "open-source"
       ],
       "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
+        "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "ponytail의 설명으로 올바른 것은?",
+        "q": "hyperframes의 설명으로 올바른 것은?",
         "options": [
-          "게으른 시니어처럼 생각하게 하는 에이전트 스킬",
+          "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-14-e-4",
+      "id": "m-2026-12-16-e-4",
       "project": "twobirdsfly/Hentai-Park",
       "level": "easy",
       "english": "Hentai-Park is a trending open-source tool that helps developers build better workflows.",
@@ -278,7 +269,7 @@
       }
     },
     {
-      "id": "m-2026-12-14-m-5",
+      "id": "m-2026-12-16-m-5",
       "project": "twobirdsfly/Hentai-Park",
       "level": "mid",
       "english": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
@@ -296,12 +287,12 @@
       }
     },
     {
-      "id": "m-2026-12-14-e-6",
-      "project": "KeygraphHQ/shannon",
+      "id": "m-2026-12-16-e-6",
+      "project": "horizon-rust/horizon",
       "level": "easy",
-      "english": "shannon is a trending open-source tool that helps developers build better workflows.",
-      "korean": "shannon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (shannon).",
-      "url": "https://github.com/KeygraphHQ/shannon",
+      "english": "horizon is a trending open-source tool that helps developers build better workflows.",
+      "korean": "horizon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (horizon).",
+      "url": "https://github.com/horizon-rust/horizon",
       "recycledWords": [
         "workflows",
         "build",
@@ -313,7 +304,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "shannon은(는) 어떤 프로젝트인가요?",
+        "q": "horizon은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -322,22 +313,18 @@
       }
     },
     {
-      "id": "m-2026-12-14-m-7",
-      "project": "wrong-nebula/sculta",
+      "id": "m-2026-12-16-m-7",
+      "project": "rokartur/rscode",
       "level": "mid",
-      "english": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "korean": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "recycledWords": [
-        "agents"
-      ],
-      "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)"
-      },
+      "english": "Visual Studio Code, rebuilt in Rust",
+      "korean": "Visual Studio Code, rebuilt in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "recycledWords": [],
+      "gloss": {},
       "checkQuestion": {
-        "q": "sculta의 설명으로 올바른 것은?",
+        "q": "rscode의 설명으로 올바른 것은?",
         "options": [
-          "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "Visual Studio Code, rebuilt in Rust",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -351,9 +338,9 @@
   },
   "recycledVocab": [
     {
-      "word": "agents",
-      "count": 3,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
+      "word": "open-source",
+      "count": 4,
+      "ko": "오픈소스의"
     },
     {
       "word": "workflows",
@@ -366,9 +353,9 @@
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "open-source",
-      "count": 3,
-      "ko": "오픈소스의"
+      "word": "agents",
+      "count": 2,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
     },
     {
       "word": "remote",
@@ -389,19 +376,14 @@
       "word": "fleet",
       "count": 1,
       "ko": "무리, 여러 대"
-    },
-    {
-      "word": "agent",
-      "count": 1,
-      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
     }
   ],
   "counts": {
-    "github": 11,
+    "github": 10,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
     "unique": 38,
-    "multi": 16
+    "multi": 15
   }
 }
