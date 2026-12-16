@@ -40,18 +40,18 @@
       ]
     },
     {
-      "fullName": "danieldaeschle/rusty-teams",
+      "fullName": "openai/plugins",
       "description": "",
-      "descriptionKo": "rusty-teams",
+      "descriptionKo": "Cursor 플러그인 스펙 및 공식 플러그인",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "rokartur/rscode",
-      "description": "Visual Studio Code, rebuilt in Rust",
-      "descriptionKo": "Visual Studio Code, rebuilt in Rust",
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
       "sources": [
         "gittrend",
         "trendshift"
@@ -67,33 +67,6 @@
       ]
     },
     {
-      "fullName": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "descriptionKo": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
       "fullName": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "descriptionKo": "Autonomous Hacking Agent for Red Team",
@@ -103,9 +76,18 @@
       ]
     },
     {
-      "fullName": "gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "descriptionKo": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "fullName": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "descriptionKo": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -119,83 +101,11 @@
         "gittrend",
         "trendshift"
       ]
-    },
-    {
-      "fullName": "wide-trace/open-higgsfield",
-      "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
-      "descriptionKo": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "Koimsurai/Arke",
-      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
     }
   ],
   "morning": [
     {
       "id": "m-2026-12-16-e-0",
-      "project": "stablyai/orca",
-      "level": "easy",
-      "english": "Orca lets you run coding agents on desktop and remote runtime.",
-      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
-      "url": "https://github.com/stablyai/orca",
-      "recycledWords": [
-        "agents",
-        "runtime",
-        "remote"
-      ],
-      "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "runtime": "런타임 (프로그램 실행 환경)",
-        "remote": "원격의"
-      },
-      "checkQuestion": {
-        "q": "Orca로 무엇을 실행할 수 있나요?",
-        "options": [
-          "코딩 에이전트",
-          "3D 게임 엔진"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-16-m-1",
-      "project": "stablyai/orca",
-      "level": "mid",
-      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
-      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
-      "url": "https://github.com/stablyai/orca",
-      "recycledWords": [
-        "agents",
-        "runtimes",
-        "remote",
-        "fleet"
-      ],
-      "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "runtimes": "런타임 환경들",
-        "remote": "원격의",
-        "fleet": "무리, 여러 대"
-      },
-      "checkQuestion": {
-        "q": "Orca가 지원하는 런타임 환경은?",
-        "options": [
-          "데스크톱, 모바일, 원격 런타임",
-          "오직 리눅스 서버만 지원"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-16-e-2",
       "project": "heygen-com/hyperframes",
       "level": "easy",
       "english": "hyperframes is a trending open-source tool that helps developers build better workflows.",
@@ -221,7 +131,7 @@
       }
     },
     {
-      "id": "m-2026-12-16-m-3",
+      "id": "m-2026-12-16-m-1",
       "project": "heygen-com/hyperframes",
       "level": "mid",
       "english": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app.",
@@ -243,7 +153,7 @@
       }
     },
     {
-      "id": "m-2026-12-16-e-4",
+      "id": "m-2026-12-16-e-2",
       "project": "twobirdsfly/Hentai-Park",
       "level": "easy",
       "english": "Hentai-Park is a trending open-source tool that helps developers build better workflows.",
@@ -269,7 +179,7 @@
       }
     },
     {
-      "id": "m-2026-12-16-m-5",
+      "id": "m-2026-12-16-m-3",
       "project": "twobirdsfly/Hentai-Park",
       "level": "mid",
       "english": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
@@ -287,7 +197,7 @@
       }
     },
     {
-      "id": "m-2026-12-16-e-6",
+      "id": "m-2026-12-16-e-4",
       "project": "horizon-rust/horizon",
       "level": "easy",
       "english": "horizon is a trending open-source tool that helps developers build better workflows.",
@@ -313,18 +223,68 @@
       }
     },
     {
-      "id": "m-2026-12-16-m-7",
-      "project": "rokartur/rscode",
+      "id": "m-2026-12-16-e-5",
+      "project": "mattpocock/skills",
+      "level": "easy",
+      "english": "skills is a trending open-source tool that helps developers build better workflows.",
+      "korean": "skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (skills).",
+      "url": "https://github.com/mattpocock/skills",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source",
+        "skills"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의",
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "skills은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-16-m-6",
+      "project": "ccch1mneyyy/dsh-Go",
       "level": "mid",
-      "english": "Visual Studio Code, rebuilt in Rust",
-      "korean": "Visual Studio Code, rebuilt in Rust",
-      "url": "https://github.com/rokartur/rscode",
+      "english": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "korean": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "recycledWords": [],
       "gloss": {},
       "checkQuestion": {
-        "q": "rscode의 설명으로 올바른 것은?",
+        "q": "dsh-Go의 설명으로 올바른 것은?",
         "options": [
-          "Visual Studio Code, rebuilt in Rust",
+          "폰에서 DeepSeek Harness + PC 원격 제어",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-16-m-7",
+      "project": "LewisOrton/tailremote",
+      "level": "mid",
+      "english": "The fastest remote desktop.",
+      "korean": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "recycledWords": [
+        "remote"
+      ],
+      "gloss": {
+        "remote": "원격의"
+      },
+      "checkQuestion": {
+        "q": "tailremote의 설명으로 올바른 것은?",
+        "options": [
+          "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -339,43 +299,28 @@
   "recycledVocab": [
     {
       "word": "open-source",
-      "count": 4,
+      "count": 5,
       "ko": "오픈소스의"
     },
     {
       "word": "workflows",
-      "count": 3,
+      "count": 4,
       "ko": "워크플로들 (작업 절차들)"
     },
     {
       "word": "build",
-      "count": 3,
+      "count": 4,
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "agents",
-      "count": 2,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
+      "word": "skills",
+      "count": 1,
+      "ko": "스킬들"
     },
     {
       "word": "remote",
-      "count": 2,
+      "count": 1,
       "ko": "원격의"
-    },
-    {
-      "word": "runtime",
-      "count": 1,
-      "ko": "런타임 (프로그램 실행 환경)"
-    },
-    {
-      "word": "runtimes",
-      "count": 1,
-      "ko": "런타임 환경들"
-    },
-    {
-      "word": "fleet",
-      "count": 1,
-      "ko": "무리, 여러 대"
     }
   ],
   "counts": {
@@ -383,7 +328,7 @@
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 38,
-    "multi": 15
+    "unique": 42,
+    "multi": 11
   }
 }
