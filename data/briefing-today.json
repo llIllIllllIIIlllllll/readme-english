@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "multi": [
     {
       "fullName": "heygen-com/hyperframes",
@@ -12,56 +12,11 @@
       ]
     },
     {
-      "fullName": "twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "descriptionKo": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "horizon-rust/horizon",
-      "description": "",
-      "descriptionKo": "horizon",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
       "fullName": "mattpocock/skills",
-      "description": "",
-      "descriptionKo": "skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
       "sources": [
         "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "openai/plugins",
-      "description": "",
-      "descriptionKo": "Cursor 플러그인 스펙 및 공식 플러그인",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "LewisOrton/tailremote",
-      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "descriptionKo": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "sources": [
         "gittrend",
         "trendshift"
       ]
@@ -70,6 +25,34 @@
       "fullName": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "descriptionKo": "Autonomous Hacking Agent for Red Team",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "description": "",
+      "descriptionKo": "claude-code-best-practice",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
       "sources": [
         "gittrend",
         "trendshift"
@@ -85,18 +68,9 @@
       ]
     },
     {
-      "fullName": "doorlessai/explainer-video",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "descriptionKo": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "descriptionKo": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "fullName": "Minglink/dsh-infinite-gen-n",
+      "description": "无限N代 v2.7.2 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！",
+      "descriptionKo": "无限N代 v2.7.2 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！",
       "sources": [
         "gittrend",
         "trendshift"
@@ -105,7 +79,61 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-16-e-0",
+      "id": "m-2026-12-17-e-0",
+      "project": "stablyai/orca",
+      "level": "easy",
+      "english": "Orca lets you run coding agents on desktop and remote runtime.",
+      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
+      "url": "https://github.com/stablyai/orca",
+      "recycledWords": [
+        "agents",
+        "runtime",
+        "remote"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtime": "런타임 (프로그램 실행 환경)",
+        "remote": "원격의"
+      },
+      "checkQuestion": {
+        "q": "Orca로 무엇을 실행할 수 있나요?",
+        "options": [
+          "코딩 에이전트",
+          "3D 게임 엔진"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-17-m-1",
+      "project": "stablyai/orca",
+      "level": "mid",
+      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
+      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
+      "url": "https://github.com/stablyai/orca",
+      "recycledWords": [
+        "agents",
+        "runtimes",
+        "remote",
+        "fleet"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtimes": "런타임 환경들",
+        "remote": "원격의",
+        "fleet": "무리, 여러 대"
+      },
+      "checkQuestion": {
+        "q": "Orca가 지원하는 런타임 환경은?",
+        "options": [
+          "데스크톱, 모바일, 원격 런타임",
+          "오직 리눅스 서버만 지원"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-17-e-2",
       "project": "heygen-com/hyperframes",
       "level": "easy",
       "english": "hyperframes is a trending open-source tool that helps developers build better workflows.",
@@ -131,7 +159,7 @@
       }
     },
     {
-      "id": "m-2026-12-16-m-1",
+      "id": "m-2026-12-17-m-3",
       "project": "heygen-com/hyperframes",
       "level": "mid",
       "english": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app.",
@@ -153,81 +181,11 @@
       }
     },
     {
-      "id": "m-2026-12-16-e-2",
-      "project": "twobirdsfly/Hentai-Park",
-      "level": "easy",
-      "english": "Hentai-Park is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Hentai-Park은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls).",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "Hentai-Park은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-16-m-3",
-      "project": "twobirdsfly/Hentai-Park",
-      "level": "mid",
-      "english": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "korean": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "Hentai-Park의 설명으로 올바른 것은?",
-        "options": [
-          "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-16-e-4",
-      "project": "horizon-rust/horizon",
-      "level": "easy",
-      "english": "horizon is a trending open-source tool that helps developers build better workflows.",
-      "korean": "horizon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (horizon).",
-      "url": "https://github.com/horizon-rust/horizon",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "horizon은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-16-e-5",
+      "id": "m-2026-12-17-e-4",
       "project": "mattpocock/skills",
       "level": "easy",
       "english": "skills is a trending open-source tool that helps developers build better workflows.",
-      "korean": "skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (skills).",
+      "korean": "skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Skills for Real Engineers. Straight from my .agents directory.).",
       "url": "https://github.com/mattpocock/skills",
       "recycledWords": [
         "workflows",
@@ -251,40 +209,72 @@
       }
     },
     {
-      "id": "m-2026-12-16-m-6",
-      "project": "ccch1mneyyy/dsh-Go",
+      "id": "m-2026-12-17-m-5",
+      "project": "mattpocock/skills",
       "level": "mid",
-      "english": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "korean": "폰에서 DeepSeek Harness + PC 원격 제어",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "recycledWords": [],
-      "gloss": {},
+      "english": "Skills for Real Engineers.",
+      "korean": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "recycledWords": [
+        "skills"
+      ],
+      "gloss": {
+        "skills": "스킬들"
+      },
       "checkQuestion": {
-        "q": "dsh-Go의 설명으로 올바른 것은?",
+        "q": "skills의 설명으로 올바른 것은?",
         "options": [
-          "폰에서 DeepSeek Harness + PC 원격 제어",
+          "Skills for Real Engineers. Straight from my .agents directory.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-16-m-7",
-      "project": "LewisOrton/tailremote",
-      "level": "mid",
-      "english": "The fastest remote desktop.",
-      "korean": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "url": "https://github.com/LewisOrton/tailremote",
+      "id": "m-2026-12-17-e-6",
+      "project": "BitterSecurity/Decepticon",
+      "level": "easy",
+      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Autonomous Hacking Agent for Red Team).",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "recycledWords": [
-        "remote"
+        "workflows",
+        "build",
+        "open-source"
       ],
       "gloss": {
-        "remote": "원격의"
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "tailremote의 설명으로 올바른 것은?",
+        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
         "options": [
-          "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-17-m-7",
+      "project": "BitterSecurity/Decepticon",
+      "level": "mid",
+      "english": "Autonomous Hacking Agent for Red Team",
+      "korean": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "recycledWords": [
+        "agent",
+        "autonomous"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "autonomous": "자율적인 (스스로 판단·실행하는)"
+      },
+      "checkQuestion": {
+        "q": "Decepticon의 설명으로 올바른 것은?",
+        "options": [
+          "Autonomous Hacking Agent for Red Team",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -299,36 +289,66 @@
   "recycledVocab": [
     {
       "word": "open-source",
-      "count": 5,
+      "count": 4,
       "ko": "오픈소스의"
     },
     {
       "word": "workflows",
-      "count": 4,
+      "count": 3,
       "ko": "워크플로들 (작업 절차들)"
     },
     {
       "word": "build",
-      "count": 4,
+      "count": 3,
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "skills",
-      "count": 1,
-      "ko": "스킬들"
+      "word": "agents",
+      "count": 2,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
     },
     {
       "word": "remote",
-      "count": 1,
+      "count": 2,
       "ko": "원격의"
+    },
+    {
+      "word": "skills",
+      "count": 2,
+      "ko": "스킬들"
+    },
+    {
+      "word": "runtime",
+      "count": 1,
+      "ko": "런타임 (프로그램 실행 환경)"
+    },
+    {
+      "word": "runtimes",
+      "count": 1,
+      "ko": "런타임 환경들"
+    },
+    {
+      "word": "fleet",
+      "count": 1,
+      "ko": "무리, 여러 대"
+    },
+    {
+      "word": "agent",
+      "count": 1,
+      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
+    },
+    {
+      "word": "autonomous",
+      "count": 1,
+      "ko": "자율적인 (스스로 판단·실행하는)"
     }
   ],
   "counts": {
-    "github": 10,
+    "github": 11,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 42,
-    "multi": 11
+    "unique": 45,
+    "multi": 8
   }
 }
