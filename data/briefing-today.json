@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "multi": [
     {
-      "fullName": "heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "descriptionKo": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionKo": "Autonomous Hacking Agent for Red Team",
       "sources": [
         "github",
         "gittrend",
@@ -17,18 +17,7 @@
       "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
       "sources": [
         "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "descriptionKo": "Autonomous Hacking Agent for Red Team",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
@@ -41,9 +30,18 @@
       ]
     },
     {
-      "fullName": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
+      "fullName": "commaai/openpilot",
+      "description": "",
+      "descriptionKo": "openpilot",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "descriptionKo": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -59,6 +57,24 @@
       ]
     },
     {
+      "fullName": "saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "descriptionKo": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "descriptionKo": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
       "fullName": "Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
@@ -68,9 +84,9 @@
       ]
     },
     {
-      "fullName": "Minglink/dsh-infinite-gen-n",
-      "description": "无限N代 v2.7.2 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！",
-      "descriptionKo": "无限N代 v2.7.2 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！",
+      "fullName": "gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "descriptionKo": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -79,66 +95,12 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-17-e-0",
-      "project": "stablyai/orca",
+      "id": "m-2026-12-18-e-0",
+      "project": "BitterSecurity/Decepticon",
       "level": "easy",
-      "english": "Orca lets you run coding agents on desktop and remote runtime.",
-      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
-      "url": "https://github.com/stablyai/orca",
-      "recycledWords": [
-        "agents",
-        "runtime",
-        "remote"
-      ],
-      "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "runtime": "런타임 (프로그램 실행 환경)",
-        "remote": "원격의"
-      },
-      "checkQuestion": {
-        "q": "Orca로 무엇을 실행할 수 있나요?",
-        "options": [
-          "코딩 에이전트",
-          "3D 게임 엔진"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-17-m-1",
-      "project": "stablyai/orca",
-      "level": "mid",
-      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
-      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
-      "url": "https://github.com/stablyai/orca",
-      "recycledWords": [
-        "agents",
-        "runtimes",
-        "remote",
-        "fleet"
-      ],
-      "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "runtimes": "런타임 환경들",
-        "remote": "원격의",
-        "fleet": "무리, 여러 대"
-      },
-      "checkQuestion": {
-        "q": "Orca가 지원하는 런타임 환경은?",
-        "options": [
-          "데스크톱, 모바일, 원격 런타임",
-          "오직 리눅스 서버만 지원"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-17-e-2",
-      "project": "heygen-com/hyperframes",
-      "level": "easy",
-      "english": "hyperframes is a trending open-source tool that helps developers build better workflows.",
-      "korean": "hyperframes은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.).",
-      "url": "https://github.com/heygen-com/hyperframes",
+      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Autonomous Hacking Agent for Red Team).",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "recycledWords": [
         "workflows",
         "build",
@@ -150,7 +112,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "hyperframes은(는) 어떤 프로젝트인가요?",
+        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -159,29 +121,31 @@
       }
     },
     {
-      "id": "m-2026-12-17-m-3",
-      "project": "heygen-com/hyperframes",
+      "id": "m-2026-12-18-m-1",
+      "project": "BitterSecurity/Decepticon",
       "level": "mid",
-      "english": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app.",
-      "korean": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "url": "https://github.com/heygen-com/hyperframes",
+      "english": "Autonomous Hacking Agent for Red Team",
+      "korean": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "recycledWords": [
-        "open-source"
+        "agent",
+        "autonomous"
       ],
       "gloss": {
-        "open-source": "오픈소스의"
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "autonomous": "자율적인 (스스로 판단·실행하는)"
       },
       "checkQuestion": {
-        "q": "hyperframes의 설명으로 올바른 것은?",
+        "q": "Decepticon의 설명으로 올바른 것은?",
         "options": [
-          "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "Autonomous Hacking Agent for Red Team",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-17-e-4",
+      "id": "m-2026-12-18-e-2",
       "project": "mattpocock/skills",
       "level": "easy",
       "english": "skills is a trending open-source tool that helps developers build better workflows.",
@@ -209,7 +173,7 @@
       }
     },
     {
-      "id": "m-2026-12-17-m-5",
+      "id": "m-2026-12-18-m-3",
       "project": "mattpocock/skills",
       "level": "mid",
       "english": "Skills for Real Engineers.",
@@ -231,12 +195,12 @@
       }
     },
     {
-      "id": "m-2026-12-17-e-6",
-      "project": "BitterSecurity/Decepticon",
+      "id": "m-2026-12-18-e-4",
+      "project": "shanraisshan/claude-code-best-practice",
       "level": "easy",
-      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Autonomous Hacking Agent for Red Team).",
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "english": "claude-code-best-practice is a trending open-source tool that helps developers build better workflows.",
+      "korean": "claude-code-best-practice은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (claude-code-best-practice).",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "recycledWords": [
         "workflows",
         "build",
@@ -248,7 +212,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
+        "q": "claude-code-best-practice은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -257,24 +221,66 @@
       }
     },
     {
-      "id": "m-2026-12-17-m-7",
-      "project": "BitterSecurity/Decepticon",
-      "level": "mid",
-      "english": "Autonomous Hacking Agent for Red Team",
-      "korean": "Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "id": "m-2026-12-18-e-5",
+      "project": "commaai/openpilot",
+      "level": "easy",
+      "english": "openpilot is a trending open-source tool that helps developers build better workflows.",
+      "korean": "openpilot은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (openpilot).",
+      "url": "https://github.com/commaai/openpilot",
       "recycledWords": [
-        "agent",
-        "autonomous"
+        "workflows",
+        "build",
+        "open-source"
       ],
       "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "autonomous": "자율적인 (스스로 판단·실행하는)"
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "Decepticon의 설명으로 올바른 것은?",
+        "q": "openpilot은(는) 어떤 프로젝트인가요?",
         "options": [
-          "Autonomous Hacking Agent for Red Team",
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-18-m-6",
+      "project": "walidboulanouar/freefall",
+      "level": "mid",
+      "english": "The #1 open-source alternative to OpenAI Skydive.",
+      "korean": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "recycledWords": [
+        "open-source"
+      ],
+      "gloss": {
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "freefall의 설명으로 올바른 것은?",
+        "options": [
+          "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-18-m-7",
+      "project": "ccch1mneyyy/dsh-Go",
+      "level": "mid",
+      "english": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "korean": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "dsh-Go의 설명으로 올바른 것은?",
+        "options": [
+          "폰에서 DeepSeek Harness + PC 원격 제어",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -289,48 +295,23 @@
   "recycledVocab": [
     {
       "word": "open-source",
-      "count": 4,
+      "count": 5,
       "ko": "오픈소스의"
     },
     {
       "word": "workflows",
-      "count": 3,
+      "count": 4,
       "ko": "워크플로들 (작업 절차들)"
     },
     {
       "word": "build",
-      "count": 3,
+      "count": 4,
       "ko": "만들다, 구축하다"
-    },
-    {
-      "word": "agents",
-      "count": 2,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
-    },
-    {
-      "word": "remote",
-      "count": 2,
-      "ko": "원격의"
     },
     {
       "word": "skills",
       "count": 2,
       "ko": "스킬들"
-    },
-    {
-      "word": "runtime",
-      "count": 1,
-      "ko": "런타임 (프로그램 실행 환경)"
-    },
-    {
-      "word": "runtimes",
-      "count": 1,
-      "ko": "런타임 환경들"
-    },
-    {
-      "word": "fleet",
-      "count": 1,
-      "ko": "무리, 여러 대"
     },
     {
       "word": "agent",
@@ -344,11 +325,11 @@
     }
   ],
   "counts": {
-    "github": 11,
+    "github": 10,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 45,
-    "multi": 8
+    "unique": 44,
+    "multi": 10
   }
 }
