@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "multi": [
     {
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "descriptionKo": "Autonomous Hacking Agent for Red Team",
+      "fullName": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "descriptionKo": "Cursor 플러그인 스펙 및 공식 플러그인",
       "sources": [
         "github",
         "gittrend",
@@ -12,27 +12,55 @@
       ]
     },
     {
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "descriptionKo": "from vibe coding to agentic engineering - practice makes claude perfect",
       "sources": [
         "github",
-        "gittrend"
+        "gittrend",
+        "trendshift"
       ]
     },
     {
-      "fullName": "shanraisshan/claude-code-best-practice",
+      "fullName": "Leonxlnx/cinetic",
       "description": "",
-      "descriptionKo": "claude-code-best-practice",
+      "descriptionKo": "cinetic",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "commaai/openpilot",
+      "fullName": "google-gemini/gemini-skills",
       "description": "",
-      "descriptionKo": "openpilot",
+      "descriptionKo": "gemini-skills",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "obra/superpowers",
+      "description": "",
+      "descriptionKo": "에이전틱 스킬 프레임워크·개발 방법론",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "unitycatalog/unitycatalog",
+      "description": "",
+      "descriptionKo": "unitycatalog",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "fastrepl/anarlog",
+      "description": "",
+      "descriptionKo": "anarlog",
       "sources": [
         "github",
         "trendshift"
@@ -48,45 +76,36 @@
       ]
     },
     {
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionKo": "Autonomous Hacking Agent for Red Team",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "saadkamal/opensky",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "descriptionKo": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "LewisOrton/tailremote",
-      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "descriptionKo": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "descriptionKo": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "descriptionKo": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "fullName": "PopostAI/popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "descriptionKo": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -95,12 +114,12 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-18-e-0",
-      "project": "BitterSecurity/Decepticon",
+      "id": "m-2026-12-19-e-0",
+      "project": "openai/plugins",
       "level": "easy",
-      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Autonomous Hacking Agent for Red Team).",
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "english": "plugins is a trending open-source tool that helps developers build better workflows.",
+      "korean": "plugins은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Cursor 플러그인 스펙 및 공식 플러그인).",
+      "url": "https://github.com/openai/plugins",
       "recycledWords": [
         "workflows",
         "build",
@@ -112,7 +131,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
+        "q": "plugins은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -121,85 +140,29 @@
       }
     },
     {
-      "id": "m-2026-12-18-m-1",
-      "project": "BitterSecurity/Decepticon",
+      "id": "m-2026-12-19-m-1",
+      "project": "openai/plugins",
       "level": "mid",
-      "english": "Autonomous Hacking Agent for Red Team",
-      "korean": "Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "recycledWords": [
-        "agent",
-        "autonomous"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "autonomous": "자율적인 (스스로 판단·실행하는)"
-      },
+      "english": "OpenAI Plugins",
+      "korean": "Cursor 플러그인 스펙 및 공식 플러그인",
+      "url": "https://github.com/openai/plugins",
+      "recycledWords": [],
+      "gloss": {},
       "checkQuestion": {
-        "q": "Decepticon의 설명으로 올바른 것은?",
+        "q": "plugins의 설명으로 올바른 것은?",
         "options": [
-          "Autonomous Hacking Agent for Red Team",
+          "Cursor 플러그인 스펙 및 공식 플러그인",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-18-e-2",
-      "project": "mattpocock/skills",
-      "level": "easy",
-      "english": "skills is a trending open-source tool that helps developers build better workflows.",
-      "korean": "skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Skills for Real Engineers. Straight from my .agents directory.).",
-      "url": "https://github.com/mattpocock/skills",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source",
-        "skills"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의",
-        "skills": "스킬들"
-      },
-      "checkQuestion": {
-        "q": "skills은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-18-m-3",
-      "project": "mattpocock/skills",
-      "level": "mid",
-      "english": "Skills for Real Engineers.",
-      "korean": "Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills",
-      "recycledWords": [
-        "skills"
-      ],
-      "gloss": {
-        "skills": "스킬들"
-      },
-      "checkQuestion": {
-        "q": "skills의 설명으로 올바른 것은?",
-        "options": [
-          "Skills for Real Engineers. Straight from my .agents directory.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-18-e-4",
+      "id": "m-2026-12-19-e-2",
       "project": "shanraisshan/claude-code-best-practice",
       "level": "easy",
       "english": "claude-code-best-practice is a trending open-source tool that helps developers build better workflows.",
-      "korean": "claude-code-best-practice은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (claude-code-best-practice).",
+      "korean": "claude-code-best-practice은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (from vibe coding to agentic engineering - practice makes claude perfect).",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "recycledWords": [
         "workflows",
@@ -221,12 +184,30 @@
       }
     },
     {
-      "id": "m-2026-12-18-e-5",
-      "project": "commaai/openpilot",
+      "id": "m-2026-12-19-m-3",
+      "project": "shanraisshan/claude-code-best-practice",
+      "level": "mid",
+      "english": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "korean": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "claude-code-best-practice의 설명으로 올바른 것은?",
+        "options": [
+          "from vibe coding to agentic engineering - practice makes claude perfect",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-19-e-4",
+      "project": "Leonxlnx/cinetic",
       "level": "easy",
-      "english": "openpilot is a trending open-source tool that helps developers build better workflows.",
-      "korean": "openpilot은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (openpilot).",
-      "url": "https://github.com/commaai/openpilot",
+      "english": "cinetic is a trending open-source tool that helps developers build better workflows.",
+      "korean": "cinetic은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (cinetic).",
+      "url": "https://github.com/Leonxlnx/cinetic",
       "recycledWords": [
         "workflows",
         "build",
@@ -238,7 +219,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "openpilot은(는) 어떤 프로젝트인가요?",
+        "q": "cinetic은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -247,7 +228,35 @@
       }
     },
     {
-      "id": "m-2026-12-18-m-6",
+      "id": "m-2026-12-19-e-5",
+      "project": "google-gemini/gemini-skills",
+      "level": "easy",
+      "english": "gemini-skills is a trending open-source tool that helps developers build better workflows.",
+      "korean": "gemini-skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (gemini-skills).",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source",
+        "skills"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의",
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "gemini-skills은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-19-m-6",
       "project": "walidboulanouar/freefall",
       "level": "mid",
       "english": "The #1 open-source alternative to OpenAI Skydive.",
@@ -269,18 +278,24 @@
       }
     },
     {
-      "id": "m-2026-12-18-m-7",
-      "project": "ccch1mneyyy/dsh-Go",
+      "id": "m-2026-12-19-m-7",
+      "project": "BitterSecurity/Decepticon",
       "level": "mid",
-      "english": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "korean": "폰에서 DeepSeek Harness + PC 원격 제어",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "recycledWords": [],
-      "gloss": {},
+      "english": "Autonomous Hacking Agent for Red Team",
+      "korean": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "recycledWords": [
+        "agent",
+        "autonomous"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "autonomous": "자율적인 (스스로 판단·실행하는)"
+      },
       "checkQuestion": {
-        "q": "dsh-Go의 설명으로 올바른 것은?",
+        "q": "Decepticon의 설명으로 올바른 것은?",
         "options": [
-          "폰에서 DeepSeek Harness + PC 원격 제어",
+          "Autonomous Hacking Agent for Red Team",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -310,7 +325,7 @@
     },
     {
       "word": "skills",
-      "count": 2,
+      "count": 1,
       "ko": "스킬들"
     },
     {
@@ -325,11 +340,11 @@
     }
   ],
   "counts": {
-    "github": 10,
+    "github": 12,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 44,
-    "multi": 10
+    "unique": 43,
+    "multi": 12
   }
 }
