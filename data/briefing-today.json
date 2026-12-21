@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "multi": [
     {
       "fullName": "Leonxlnx/cinetic",
@@ -12,9 +12,9 @@
       ]
     },
     {
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
+      "fullName": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "descriptionKo": "The #1 Open Source Pentest Harness",
       "sources": [
         "github",
         "gittrend",
@@ -22,38 +22,38 @@
       ]
     },
     {
-      "fullName": "fastrepl/anarlog",
+      "fullName": "ag-ui-protocol/ag-ui",
       "description": "",
-      "descriptionKo": "anarlog",
+      "descriptionKo": "ag-ui",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "0x4m4/hexstrike-ai",
+      "fullName": "google-research/harness2",
       "description": "",
-      "descriptionKo": "hexstrike-ai",
+      "descriptionKo": "harness2",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "immich-app/immich",
+      "fullName": "debpalash/VoiceStudio",
       "description": "",
-      "descriptionKo": "immich",
+      "descriptionKo": "VoiceStudio",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "google-gemini/gemini-skills",
-      "description": "",
-      "descriptionKo": "gemini-skills",
+      "fullName": "jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "descriptionKo": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "sources": [
-        "github",
+        "gittrend",
         "trendshift"
       ]
     },
@@ -61,15 +61,6 @@
       "fullName": "walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "descriptionKo": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
       "sources": [
         "gittrend",
         "trendshift"
@@ -85,24 +76,6 @@
       ]
     },
     {
-      "fullName": "PopostAI/popost",
-      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "descriptionKo": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "lymvista/DeskDive",
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "descriptionKo": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
       "fullName": "Koimsurai/Arke",
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
@@ -112,9 +85,27 @@
       ]
     },
     {
-      "fullName": "openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "descriptionKo": "The #1 Open Source Pentest Harness",
+      "fullName": "skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "descriptionKo": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "descriptionKo": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "descriptionKo": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -132,7 +123,7 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-20-e-0",
+      "id": "m-2026-12-21-e-0",
       "project": "Leonxlnx/cinetic",
       "level": "easy",
       "english": "cinetic is a trending open-source tool that helps developers build better workflows.",
@@ -158,7 +149,7 @@
       }
     },
     {
-      "id": "m-2026-12-20-m-1",
+      "id": "m-2026-12-21-m-1",
       "project": "Leonxlnx/cinetic",
       "level": "mid",
       "english": "Cinematic launch films and motion design from code, directed by your coding agent.",
@@ -180,26 +171,24 @@
       }
     },
     {
-      "id": "m-2026-12-20-e-2",
-      "project": "mattpocock/skills",
+      "id": "m-2026-12-21-e-2",
+      "project": "openhackai/OpenHack",
       "level": "easy",
-      "english": "skills is a trending open-source tool that helps developers build better workflows.",
-      "korean": "skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Skills for Real Engineers. Straight from my .agents directory.).",
-      "url": "https://github.com/mattpocock/skills",
+      "english": "OpenHack is a trending open-source tool that helps developers build better workflows.",
+      "korean": "OpenHack은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (The #1 Open Source Pentest Harness).",
+      "url": "https://github.com/openhackai/OpenHack",
       "recycledWords": [
         "workflows",
         "build",
-        "open-source",
-        "skills"
+        "open-source"
       ],
       "gloss": {
         "workflows": "워크플로들 (작업 절차들)",
         "build": "만들다, 구축하다",
-        "open-source": "오픈소스의",
-        "skills": "스킬들"
+        "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "skills은(는) 어떤 프로젝트인가요?",
+        "q": "OpenHack은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -208,34 +197,34 @@
       }
     },
     {
-      "id": "m-2026-12-20-m-3",
-      "project": "mattpocock/skills",
+      "id": "m-2026-12-21-m-3",
+      "project": "openhackai/OpenHack",
       "level": "mid",
-      "english": "Skills for Real Engineers.",
-      "korean": "Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills",
+      "english": "The #1 Open Source Pentest Harness",
+      "korean": "The #1 Open Source Pentest Harness",
+      "url": "https://github.com/openhackai/OpenHack",
       "recycledWords": [
-        "skills"
+        "open-source"
       ],
       "gloss": {
-        "skills": "스킬들"
+        "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "skills의 설명으로 올바른 것은?",
+        "q": "OpenHack의 설명으로 올바른 것은?",
         "options": [
-          "Skills for Real Engineers. Straight from my .agents directory.",
+          "The #1 Open Source Pentest Harness",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-20-e-4",
-      "project": "fastrepl/anarlog",
+      "id": "m-2026-12-21-e-4",
+      "project": "ag-ui-protocol/ag-ui",
       "level": "easy",
-      "english": "anarlog is a trending open-source tool that helps developers build better workflows.",
-      "korean": "anarlog은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (anarlog).",
-      "url": "https://github.com/fastrepl/anarlog",
+      "english": "ag-ui is a trending open-source tool that helps developers build better workflows.",
+      "korean": "ag-ui은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (ag-ui).",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
       "recycledWords": [
         "workflows",
         "build",
@@ -247,7 +236,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "anarlog은(는) 어떤 프로젝트인가요?",
+        "q": "ag-ui은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -256,12 +245,12 @@
       }
     },
     {
-      "id": "m-2026-12-20-e-5",
-      "project": "0x4m4/hexstrike-ai",
+      "id": "m-2026-12-21-e-5",
+      "project": "google-research/harness2",
       "level": "easy",
-      "english": "hexstrike-ai is a trending open-source tool that helps developers build better workflows.",
-      "korean": "hexstrike-ai은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (hexstrike-ai).",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "english": "harness2 is a trending open-source tool that helps developers build better workflows.",
+      "korean": "harness2은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (harness2).",
+      "url": "https://github.com/google-research/harness2",
       "recycledWords": [
         "workflows",
         "build",
@@ -273,7 +262,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "hexstrike-ai은(는) 어떤 프로젝트인가요?",
+        "q": "harness2은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -282,7 +271,25 @@
       }
     },
     {
-      "id": "m-2026-12-20-m-6",
+      "id": "m-2026-12-21-m-6",
+      "project": "jonathanmuller/NoModem",
+      "level": "mid",
+      "english": "LTE on a $5 ESP32-S3: no modem chip, no SIM card.",
+      "korean": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "NoModem의 설명으로 올바른 것은?",
+        "options": [
+          "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-21-m-7",
       "project": "walidboulanouar/freefall",
       "level": "mid",
       "english": "The #1 open-source alternative to OpenAI Skydive.",
@@ -302,24 +309,6 @@
         ],
         "answer": 0
       }
-    },
-    {
-      "id": "m-2026-12-20-m-7",
-      "project": "ccch1mneyyy/dsh-Go",
-      "level": "mid",
-      "english": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "korean": "폰에서 DeepSeek Harness + PC 원격 제어",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "dsh-Go의 설명으로 올바른 것은?",
-        "options": [
-          "폰에서 DeepSeek Harness + PC 원격 제어",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
     }
   ],
   "passage": {
@@ -330,7 +319,7 @@
   "recycledVocab": [
     {
       "word": "open-source",
-      "count": 5,
+      "count": 6,
       "ko": "오픈소스의"
     },
     {
@@ -344,11 +333,6 @@
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "skills",
-      "count": 2,
-      "ko": "스킬들"
-    },
-    {
       "word": "agent",
       "count": 1,
       "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
@@ -359,7 +343,7 @@
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 42,
-    "multi": 14
+    "unique": 43,
+    "multi": 13
   }
 }
