@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-22",
+  "multi": [
+    {
+      "fullName": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "descriptionKo": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "descriptionKo": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "descriptionKo": "The #1 Open Source Pentest Harness",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "descriptionKo": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "ZhuLinsen/daily_stock_analysis",
+      "description": "",
+      "descriptionKo": "daily_stock_analysis",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "MengTo/Skills",
+      "description": "",
+      "descriptionKo": "Skills",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "descriptionKo": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "descriptionKo": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "anthropics/rattle",
+      "description": "Rattle is a Rust-based tool for calibrating quantum computers, automating the interpretation of calibration experiment plots. It helps quantum computing engineers quickly assess qubit performance and identify issues.",
+      "descriptionKo": "Rattle is a Rust-based tool for calibrating quantum computers, automating the interpretation of calibration experiment plots. It helps quantum computing engineers quickly assess qubit performance and identify issues.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "descriptionKo": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    }
+  ],
+  "morning": [
+    {
+      "id": "m-2026-12-22-e-0",
+      "project": "Leonxlnx/cinetic",
+      "level": "easy",
+      "english": "cinetic is a trending open-source tool that helps developers build better workflows.",
+      "korean": "cinetic은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Cinematic launch films and motion design from code, directed by your coding agent.).",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "cinetic은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-22-m-1",
+      "project": "Leonxlnx/cinetic",
+      "level": "mid",
+      "english": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "korean": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "recycledWords": [
+        "agent"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
+      },
+      "checkQuestion": {
+        "q": "cinetic의 설명으로 올바른 것은?",
+        "options": [
+          "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-22-e-2",
+      "project": "google/GNM",
+      "level": "easy",
+      "english": "GNM is a trending open-source tool that helps developers build better workflows.",
+      "korean": "GNM은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (An open ecosystem of parametric human models and perception stacks, starting with GNM Head.).",
+      "url": "https://github.com/google/GNM",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "GNM은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-22-m-3",
+      "project": "google/GNM",
+      "level": "mid",
+      "english": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "korean": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "url": "https://github.com/google/GNM",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "GNM의 설명으로 올바른 것은?",
+        "options": [
+          "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-22-e-4",
+      "project": "openhackai/OpenHack",
+      "level": "easy",
+      "english": "OpenHack is a trending open-source tool that helps developers build better workflows.",
+      "korean": "OpenHack은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (The #1 Open Source Pentest Harness).",
+      "url": "https://github.com/openhackai/OpenHack",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "OpenHack은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-22-m-5",
+      "project": "openhackai/OpenHack",
+      "level": "mid",
+      "english": "The #1 Open Source Pentest Harness",
+      "korean": "The #1 Open Source Pentest Harness",
+      "url": "https://github.com/openhackai/OpenHack",
+      "recycledWords": [
+        "open-source"
+      ],
+      "gloss": {
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "OpenHack의 설명으로 올바른 것은?",
+        "options": [
+          "The #1 Open Source Pentest Harness",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-22-e-6",
+      "project": "debpalash/VoiceStudio",
+      "level": "easy",
+      "english": "VoiceStudio is a trending open-source tool that helps developers build better workflows.",
+      "korean": "VoiceStudio은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.).",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "VoiceStudio은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-22-m-7",
+      "project": "debpalash/VoiceStudio",
+      "level": "mid",
+      "english": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "korean": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "recycledWords": [
+        "open-source"
+      ],
+      "gloss": {
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "VoiceStudio의 설명으로 올바른 것은?",
+        "options": [
+          "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "passage": {
+    "title": "Today's OSS Story: Coding Agents & Autonomous Workflows",
+    "text": "Today's trending repositories focus on autonomous coding agents and extensible developer workflows. PaperOrchestra provides a multi-agent framework to write research papers, while LoopForge orchestrates agent delivery with human approval gates. With Univer and Orca, developers can build AI office suites and run agent runtimes across desktop and mobile.",
+    "korean": "오늘의 트렌딩 저장소들은 자율 코딩 에이전트와 확장 가능한 개발자 워크플로에 집중하고 있습니다. PaperOrchestra는 연구 논문을 작성하는 멀티 에이전트 프레임워크를 제공하며, LoopForge는 사람의 승인 게이트와 함께 에이전트 전달을 조율합니다. Univer와 Orca를 통해 개발자는 AI 오피스 스위트를 구축하고 데스크톱과 모바일 전반에서 에이전트 런타임을 실행할 수 있습니다."
+  },
+  "recycledVocab": [
+    {
+      "word": "open-source",
+      "count": 6,
+      "ko": "오픈소스의"
+    },
+    {
+      "word": "workflows",
+      "count": 4,
+      "ko": "워크플로들 (작업 절차들)"
+    },
+    {
+      "word": "build",
+      "count": 4,
+      "ko": "만들다, 구축하다"
+    },
+    {
+      "word": "agent",
+      "count": 1,
+      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
+    }
+  ],
+  "counts": {
+    "github": 15,
+    "gittrend": 20,
+    "trendshift": 25,
+    "starhistory": 0,
+    "unique": 44,
+    "multi": 12
+  }
+}

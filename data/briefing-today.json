@@ -1,10 +1,20 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "multi": [
     {
       "fullName": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "descriptionKo": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "descriptionKo": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "sources": [
         "github",
         "gittrend",
@@ -22,45 +32,64 @@
       ]
     },
     {
-      "fullName": "ag-ui-protocol/ag-ui",
-      "description": "",
-      "descriptionKo": "ag-ui",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "google-research/harness2",
-      "description": "",
-      "descriptionKo": "harness2",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
       "fullName": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "descriptionKo": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "ZhuLinsen/daily_stock_analysis",
       "description": "",
-      "descriptionKo": "VoiceStudio",
+      "descriptionKo": "daily_stock_analysis",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "descriptionKo": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "fullName": "MengTo/Skills",
+      "description": "",
+      "descriptionKo": "Skills",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "descriptionKo": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "descriptionKo": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "fullName": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "descriptionKo": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "anthropics/rattle",
+      "description": "Rattle is a Rust-based tool for calibrating quantum computers, automating the interpretation of calibration experiment plots. It helps quantum computing engineers quickly assess qubit performance and identify issues.",
+      "descriptionKo": "Rattle is a Rust-based tool for calibrating quantum computers, automating the interpretation of calibration experiment plots. It helps quantum computing engineers quickly assess qubit performance and identify issues.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "descriptionKo": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
       "sources": [
         "gittrend",
         "trendshift"
@@ -83,47 +112,11 @@
         "gittrend",
         "trendshift"
       ]
-    },
-    {
-      "fullName": "skuza-oss/vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "descriptionKo": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "descriptionKo": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "descriptionKo": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "ACE-Music/ACE-Music-V1-Flash",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "descriptionKo": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
     }
   ],
   "morning": [
     {
-      "id": "m-2026-12-21-e-0",
+      "id": "m-2026-12-22-e-0",
       "project": "Leonxlnx/cinetic",
       "level": "easy",
       "english": "cinetic is a trending open-source tool that helps developers build better workflows.",
@@ -149,7 +142,7 @@
       }
     },
     {
-      "id": "m-2026-12-21-m-1",
+      "id": "m-2026-12-22-m-1",
       "project": "Leonxlnx/cinetic",
       "level": "mid",
       "english": "Cinematic launch films and motion design from code, directed by your coding agent.",
@@ -171,7 +164,51 @@
       }
     },
     {
-      "id": "m-2026-12-21-e-2",
+      "id": "m-2026-12-22-e-2",
+      "project": "google/GNM",
+      "level": "easy",
+      "english": "GNM is a trending open-source tool that helps developers build better workflows.",
+      "korean": "GNM은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (An open ecosystem of parametric human models and perception stacks, starting with GNM Head.).",
+      "url": "https://github.com/google/GNM",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "GNM은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-22-m-3",
+      "project": "google/GNM",
+      "level": "mid",
+      "english": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "korean": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "url": "https://github.com/google/GNM",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "GNM의 설명으로 올바른 것은?",
+        "options": [
+          "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-22-e-4",
       "project": "openhackai/OpenHack",
       "level": "easy",
       "english": "OpenHack is a trending open-source tool that helps developers build better workflows.",
@@ -197,7 +234,7 @@
       }
     },
     {
-      "id": "m-2026-12-21-m-3",
+      "id": "m-2026-12-22-m-5",
       "project": "openhackai/OpenHack",
       "level": "mid",
       "english": "The #1 Open Source Pentest Harness",
@@ -219,12 +256,12 @@
       }
     },
     {
-      "id": "m-2026-12-21-e-4",
-      "project": "ag-ui-protocol/ag-ui",
+      "id": "m-2026-12-22-e-6",
+      "project": "debpalash/VoiceStudio",
       "level": "easy",
-      "english": "ag-ui is a trending open-source tool that helps developers build better workflows.",
-      "korean": "ag-ui은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (ag-ui).",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "english": "VoiceStudio is a trending open-source tool that helps developers build better workflows.",
+      "korean": "VoiceStudio은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.).",
+      "url": "https://github.com/debpalash/VoiceStudio",
       "recycledWords": [
         "workflows",
         "build",
@@ -236,7 +273,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "ag-ui은(는) 어떤 프로젝트인가요?",
+        "q": "VoiceStudio은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -245,56 +282,12 @@
       }
     },
     {
-      "id": "m-2026-12-21-e-5",
-      "project": "google-research/harness2",
-      "level": "easy",
-      "english": "harness2 is a trending open-source tool that helps developers build better workflows.",
-      "korean": "harness2은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (harness2).",
-      "url": "https://github.com/google-research/harness2",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "harness2은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-21-m-6",
-      "project": "jonathanmuller/NoModem",
+      "id": "m-2026-12-22-m-7",
+      "project": "debpalash/VoiceStudio",
       "level": "mid",
-      "english": "LTE on a $5 ESP32-S3: no modem chip, no SIM card.",
-      "korean": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "NoModem의 설명으로 올바른 것은?",
-        "options": [
-          "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-21-m-7",
-      "project": "walidboulanouar/freefall",
-      "level": "mid",
-      "english": "The #1 open-source alternative to OpenAI Skydive.",
-      "korean": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "url": "https://github.com/walidboulanouar/freefall",
+      "english": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "korean": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "url": "https://github.com/debpalash/VoiceStudio",
       "recycledWords": [
         "open-source"
       ],
@@ -302,9 +295,9 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "freefall의 설명으로 올바른 것은?",
+        "q": "VoiceStudio의 설명으로 올바른 것은?",
         "options": [
-          "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -339,11 +332,11 @@
     }
   ],
   "counts": {
-    "github": 13,
+    "github": 15,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 43,
-    "multi": 13
+    "unique": 44,
+    "multi": 12
   }
 }
