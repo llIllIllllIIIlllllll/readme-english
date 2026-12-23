@@ -1,16 +1,6 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "multi": [
-    {
-      "fullName": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "descriptionKo": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
     {
       "fullName": "google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
@@ -32,39 +22,47 @@
       ]
     },
     {
-      "fullName": "debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "descriptionKo": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "ZhuLinsen/daily_stock_analysis",
+      "fullName": "kalil0321/reverse-api-engineer",
       "description": "",
-      "descriptionKo": "daily_stock_analysis",
+      "descriptionKo": "reverse-api-engineer",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "MengTo/Skills",
+      "fullName": "google-research/harness2",
       "description": "",
-      "descriptionKo": "Skills",
+      "descriptionKo": "harness2",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "descriptionKo": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "",
+      "descriptionKo": "ui-ux-pro-max-skill",
       "sources": [
-        "gittrend",
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "descriptionKo": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "hacksider/Deep-Live-Cam",
+      "description": "",
+      "descriptionKo": "Deep-Live-Cam",
+      "sources": [
+        "github",
         "trendshift"
       ]
     },
@@ -78,36 +76,18 @@
       ]
     },
     {
-      "fullName": "anthropics/rattle",
-      "description": "Rattle is a Rust-based tool for calibrating quantum computers, automating the interpretation of calibration experiment plots. It helps quantum computing engineers quickly assess qubit performance and identify issues.",
-      "descriptionKo": "Rattle is a Rust-based tool for calibrating quantum computers, automating the interpretation of calibration experiment plots. It helps quantum computing engineers quickly assess qubit performance and identify issues.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "descriptionKo": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "descriptionKo": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
       "fullName": "Koimsurai/Arke",
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "cloudspannerecosystem/spannercg",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "descriptionKo": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -116,55 +96,7 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-22-e-0",
-      "project": "Leonxlnx/cinetic",
-      "level": "easy",
-      "english": "cinetic is a trending open-source tool that helps developers build better workflows.",
-      "korean": "cinetic은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Cinematic launch films and motion design from code, directed by your coding agent.).",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "cinetic은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-22-m-1",
-      "project": "Leonxlnx/cinetic",
-      "level": "mid",
-      "english": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "korean": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "recycledWords": [
-        "agent"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
-      },
-      "checkQuestion": {
-        "q": "cinetic의 설명으로 올바른 것은?",
-        "options": [
-          "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-22-e-2",
+      "id": "m-2026-12-23-e-0",
       "project": "google/GNM",
       "level": "easy",
       "english": "GNM is a trending open-source tool that helps developers build better workflows.",
@@ -190,7 +122,7 @@
       }
     },
     {
-      "id": "m-2026-12-22-m-3",
+      "id": "m-2026-12-23-m-1",
       "project": "google/GNM",
       "level": "mid",
       "english": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
@@ -208,7 +140,7 @@
       }
     },
     {
-      "id": "m-2026-12-22-e-4",
+      "id": "m-2026-12-23-e-2",
       "project": "openhackai/OpenHack",
       "level": "easy",
       "english": "OpenHack is a trending open-source tool that helps developers build better workflows.",
@@ -234,7 +166,7 @@
       }
     },
     {
-      "id": "m-2026-12-22-m-5",
+      "id": "m-2026-12-23-m-3",
       "project": "openhackai/OpenHack",
       "level": "mid",
       "english": "The #1 Open Source Pentest Harness",
@@ -256,12 +188,12 @@
       }
     },
     {
-      "id": "m-2026-12-22-e-6",
-      "project": "debpalash/VoiceStudio",
+      "id": "m-2026-12-23-e-4",
+      "project": "kalil0321/reverse-api-engineer",
       "level": "easy",
-      "english": "VoiceStudio is a trending open-source tool that helps developers build better workflows.",
-      "korean": "VoiceStudio은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.).",
-      "url": "https://github.com/debpalash/VoiceStudio",
+      "english": "reverse-api-engineer is a trending open-source tool that helps developers build better workflows.",
+      "korean": "reverse-api-engineer은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (reverse-api-engineer).",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
       "recycledWords": [
         "workflows",
         "build",
@@ -273,7 +205,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "VoiceStudio은(는) 어떤 프로젝트인가요?",
+        "q": "reverse-api-engineer은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -282,22 +214,72 @@
       }
     },
     {
-      "id": "m-2026-12-22-m-7",
-      "project": "debpalash/VoiceStudio",
-      "level": "mid",
-      "english": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "korean": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "url": "https://github.com/debpalash/VoiceStudio",
+      "id": "m-2026-12-23-e-5",
+      "project": "google-research/harness2",
+      "level": "easy",
+      "english": "harness2 is a trending open-source tool that helps developers build better workflows.",
+      "korean": "harness2은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (harness2).",
+      "url": "https://github.com/google-research/harness2",
       "recycledWords": [
+        "workflows",
+        "build",
         "open-source"
       ],
       "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "VoiceStudio의 설명으로 올바른 것은?",
+        "q": "harness2은(는) 어떤 프로젝트인가요?",
         "options": [
-          "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-23-m-6",
+      "project": "Leonxlnx/cinetic",
+      "level": "mid",
+      "english": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "korean": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "recycledWords": [
+        "agent"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
+      },
+      "checkQuestion": {
+        "q": "cinetic의 설명으로 올바른 것은?",
+        "options": [
+          "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-23-m-7",
+      "project": "NVIDIA/NOCA",
+      "level": "mid",
+      "english": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "korean": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "recycledWords": [
+        "agent",
+        "workflows"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "workflows": "워크플로들 (작업 절차들)"
+      },
+      "checkQuestion": {
+        "q": "NOCA의 설명으로 올바른 것은?",
+        "options": [
+          "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -311,14 +293,14 @@
   },
   "recycledVocab": [
     {
-      "word": "open-source",
-      "count": 6,
-      "ko": "오픈소스의"
+      "word": "workflows",
+      "count": 5,
+      "ko": "워크플로들 (작업 절차들)"
     },
     {
-      "word": "workflows",
-      "count": 4,
-      "ko": "워크플로들 (작업 절차들)"
+      "word": "open-source",
+      "count": 5,
+      "ko": "오픈소스의"
     },
     {
       "word": "build",
@@ -327,16 +309,16 @@
     },
     {
       "word": "agent",
-      "count": 1,
+      "count": 2,
       "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
     }
   ],
   "counts": {
-    "github": 15,
+    "github": 20,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 44,
-    "multi": 12
+    "unique": 53,
+    "multi": 10
   }
 }
