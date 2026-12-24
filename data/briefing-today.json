@@ -1,23 +1,21 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "multi": [
     {
-      "fullName": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "descriptionKo": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "fullName": "pydantic/pydantic",
+      "description": "",
+      "descriptionKo": "pydantic",
       "sources": [
         "github",
-        "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "descriptionKo": "The #1 Open Source Pentest Harness",
+      "fullName": "gohugoio/hugo",
+      "description": "",
+      "descriptionKo": "hugo",
       "sources": [
         "github",
-        "gittrend",
         "trendshift"
       ]
     },
@@ -31,48 +29,12 @@
       ]
     },
     {
-      "fullName": "google-research/harness2",
-      "description": "",
-      "descriptionKo": "harness2",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "",
-      "descriptionKo": "ui-ux-pro-max-skill",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "descriptionKo": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "sources": [
-        "github",
-        "gittrend"
-      ]
-    },
-    {
-      "fullName": "hacksider/Deep-Live-Cam",
-      "description": "",
-      "descriptionKo": "Deep-Live-Cam",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
       "fullName": "NVIDIA/NOCA",
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "descriptionKo": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "sources": [
-        "gittrend",
-        "trendshift"
+        "github",
+        "gittrend"
       ]
     },
     {
@@ -85,9 +47,9 @@
       ]
     },
     {
-      "fullName": "cloudspannerecosystem/spannercg",
-      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
-      "descriptionKo": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
       "sources": [
         "gittrend",
         "trendshift"
@@ -96,12 +58,12 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-23-e-0",
-      "project": "google/GNM",
+      "id": "m-2026-12-24-e-0",
+      "project": "pydantic/pydantic",
       "level": "easy",
-      "english": "GNM is a trending open-source tool that helps developers build better workflows.",
-      "korean": "GNM은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (An open ecosystem of parametric human models and perception stacks, starting with GNM Head.).",
-      "url": "https://github.com/google/GNM",
+      "english": "pydantic is a trending open-source tool that helps developers build better workflows.",
+      "korean": "pydantic은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (pydantic).",
+      "url": "https://github.com/pydantic/pydantic",
       "recycledWords": [
         "workflows",
         "build",
@@ -113,7 +75,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "GNM은(는) 어떤 프로젝트인가요?",
+        "q": "pydantic은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -122,30 +84,12 @@
       }
     },
     {
-      "id": "m-2026-12-23-m-1",
-      "project": "google/GNM",
-      "level": "mid",
-      "english": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "korean": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "url": "https://github.com/google/GNM",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "GNM의 설명으로 올바른 것은?",
-        "options": [
-          "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-23-e-2",
-      "project": "openhackai/OpenHack",
+      "id": "m-2026-12-24-e-1",
+      "project": "gohugoio/hugo",
       "level": "easy",
-      "english": "OpenHack is a trending open-source tool that helps developers build better workflows.",
-      "korean": "OpenHack은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (The #1 Open Source Pentest Harness).",
-      "url": "https://github.com/openhackai/OpenHack",
+      "english": "hugo is a trending open-source tool that helps developers build better workflows.",
+      "korean": "hugo은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (hugo).",
+      "url": "https://github.com/gohugoio/hugo",
       "recycledWords": [
         "workflows",
         "build",
@@ -157,7 +101,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "OpenHack은(는) 어떤 프로젝트인가요?",
+        "q": "hugo은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -166,29 +110,7 @@
       }
     },
     {
-      "id": "m-2026-12-23-m-3",
-      "project": "openhackai/OpenHack",
-      "level": "mid",
-      "english": "The #1 Open Source Pentest Harness",
-      "korean": "The #1 Open Source Pentest Harness",
-      "url": "https://github.com/openhackai/OpenHack",
-      "recycledWords": [
-        "open-source"
-      ],
-      "gloss": {
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "OpenHack의 설명으로 올바른 것은?",
-        "options": [
-          "The #1 Open Source Pentest Harness",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-23-e-4",
+      "id": "m-2026-12-24-e-2",
       "project": "kalil0321/reverse-api-engineer",
       "level": "easy",
       "english": "reverse-api-engineer is a trending open-source tool that helps developers build better workflows.",
@@ -214,12 +136,12 @@
       }
     },
     {
-      "id": "m-2026-12-23-e-5",
-      "project": "google-research/harness2",
+      "id": "m-2026-12-24-e-3",
+      "project": "NVIDIA/NOCA",
       "level": "easy",
-      "english": "harness2 is a trending open-source tool that helps developers build better workflows.",
-      "korean": "harness2은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (harness2).",
-      "url": "https://github.com/google-research/harness2",
+      "english": "NOCA is a trending open-source tool that helps developers build better workflows.",
+      "korean": "NOCA은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.).",
+      "url": "https://github.com/NVIDIA/NOCA",
       "recycledWords": [
         "workflows",
         "build",
@@ -231,7 +153,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "harness2은(는) 어떤 프로젝트인가요?",
+        "q": "NOCA은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -240,29 +162,7 @@
       }
     },
     {
-      "id": "m-2026-12-23-m-6",
-      "project": "Leonxlnx/cinetic",
-      "level": "mid",
-      "english": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "korean": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "recycledWords": [
-        "agent"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
-      },
-      "checkQuestion": {
-        "q": "cinetic의 설명으로 올바른 것은?",
-        "options": [
-          "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-23-m-7",
+      "id": "m-2026-12-24-m-4",
       "project": "NVIDIA/NOCA",
       "level": "mid",
       "english": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
@@ -284,6 +184,46 @@
         ],
         "answer": 0
       }
+    },
+    {
+      "id": "m-2026-12-24-m-5",
+      "project": "Koimsurai/Arke",
+      "level": "mid",
+      "english": "A fast, beautiful file explorer for Windows that never makes you wait.",
+      "korean": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "url": "https://github.com/Koimsurai/Arke",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "Arke의 설명으로 올바른 것은?",
+        "options": [
+          "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-24-m-6",
+      "project": "ccch1mneyyy/dsh-Go",
+      "level": "mid",
+      "english": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "korean": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "recycledWords": [
+        "agent"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
+      },
+      "checkQuestion": {
+        "q": "dsh-Go의 설명으로 올바른 것은?",
+        "options": [
+          "폰에서 DeepSeek Harness + PC 원격 제어",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
     }
   ],
   "passage": {
@@ -298,14 +238,14 @@
       "ko": "워크플로들 (작업 절차들)"
     },
     {
-      "word": "open-source",
-      "count": 5,
-      "ko": "오픈소스의"
-    },
-    {
       "word": "build",
       "count": 4,
       "ko": "만들다, 구축하다"
+    },
+    {
+      "word": "open-source",
+      "count": 4,
+      "ko": "오픈소스의"
     },
     {
       "word": "agent",
@@ -314,11 +254,11 @@
     }
   ],
   "counts": {
-    "github": 20,
+    "github": 22,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 53,
-    "multi": 10
+    "unique": 61,
+    "multi": 6
   }
 }

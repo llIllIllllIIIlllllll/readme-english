@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-24",
+  "multi": [
+    {
+      "fullName": "pydantic/pydantic",
+      "description": "",
+      "descriptionKo": "pydantic",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "gohugoio/hugo",
+      "description": "",
+      "descriptionKo": "hugo",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "kalil0321/reverse-api-engineer",
+      "description": "",
+      "descriptionKo": "reverse-api-engineer",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "descriptionKo": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    }
+  ],
+  "morning": [
+    {
+      "id": "m-2026-12-24-e-0",
+      "project": "pydantic/pydantic",
+      "level": "easy",
+      "english": "pydantic is a trending open-source tool that helps developers build better workflows.",
+      "korean": "pydantic은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (pydantic).",
+      "url": "https://github.com/pydantic/pydantic",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "pydantic은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-24-e-1",
+      "project": "gohugoio/hugo",
+      "level": "easy",
+      "english": "hugo is a trending open-source tool that helps developers build better workflows.",
+      "korean": "hugo은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (hugo).",
+      "url": "https://github.com/gohugoio/hugo",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "hugo은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-24-e-2",
+      "project": "kalil0321/reverse-api-engineer",
+      "level": "easy",
+      "english": "reverse-api-engineer is a trending open-source tool that helps developers build better workflows.",
+      "korean": "reverse-api-engineer은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (reverse-api-engineer).",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "reverse-api-engineer은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-24-e-3",
+      "project": "NVIDIA/NOCA",
+      "level": "easy",
+      "english": "NOCA is a trending open-source tool that helps developers build better workflows.",
+      "korean": "NOCA은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.).",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "NOCA은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-24-m-4",
+      "project": "NVIDIA/NOCA",
+      "level": "mid",
+      "english": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "korean": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "recycledWords": [
+        "agent",
+        "workflows"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "workflows": "워크플로들 (작업 절차들)"
+      },
+      "checkQuestion": {
+        "q": "NOCA의 설명으로 올바른 것은?",
+        "options": [
+          "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-24-m-5",
+      "project": "Koimsurai/Arke",
+      "level": "mid",
+      "english": "A fast, beautiful file explorer for Windows that never makes you wait.",
+      "korean": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "url": "https://github.com/Koimsurai/Arke",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "Arke의 설명으로 올바른 것은?",
+        "options": [
+          "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-24-m-6",
+      "project": "ccch1mneyyy/dsh-Go",
+      "level": "mid",
+      "english": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "korean": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "recycledWords": [
+        "agent"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
+      },
+      "checkQuestion": {
+        "q": "dsh-Go의 설명으로 올바른 것은?",
+        "options": [
+          "폰에서 DeepSeek Harness + PC 원격 제어",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "passage": {
+    "title": "Today's OSS Story: Coding Agents & Autonomous Workflows",
+    "text": "Today's trending repositories focus on autonomous coding agents and extensible developer workflows. PaperOrchestra provides a multi-agent framework to write research papers, while LoopForge orchestrates agent delivery with human approval gates. With Univer and Orca, developers can build AI office suites and run agent runtimes across desktop and mobile.",
+    "korean": "오늘의 트렌딩 저장소들은 자율 코딩 에이전트와 확장 가능한 개발자 워크플로에 집중하고 있습니다. PaperOrchestra는 연구 논문을 작성하는 멀티 에이전트 프레임워크를 제공하며, LoopForge는 사람의 승인 게이트와 함께 에이전트 전달을 조율합니다. Univer와 Orca를 통해 개발자는 AI 오피스 스위트를 구축하고 데스크톱과 모바일 전반에서 에이전트 런타임을 실행할 수 있습니다."
+  },
+  "recycledVocab": [
+    {
+      "word": "workflows",
+      "count": 5,
+      "ko": "워크플로들 (작업 절차들)"
+    },
+    {
+      "word": "build",
+      "count": 4,
+      "ko": "만들다, 구축하다"
+    },
+    {
+      "word": "open-source",
+      "count": 4,
+      "ko": "오픈소스의"
+    },
+    {
+      "word": "agent",
+      "count": 2,
+      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
+    }
+  ],
+  "counts": {
+    "github": 22,
+    "gittrend": 20,
+    "trendshift": 25,
+    "starhistory": 0,
+    "unique": 61,
+    "multi": 6
+  }
+}
