@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "multi": [
     {
-      "fullName": "pydantic/pydantic",
-      "description": "",
-      "descriptionKo": "pydantic",
+      "fullName": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "descriptionKo": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "sources": [
         "github",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
-      "fullName": "gohugoio/hugo",
-      "description": "",
-      "descriptionKo": "hugo",
+      "fullName": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "descriptionKo": "코딩 에이전트 플릿 데스크톱·모바일 런타임",
       "sources": [
         "github",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
@@ -29,27 +29,45 @@
       ]
     },
     {
-      "fullName": "NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "descriptionKo": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "fullName": "pingdotgg/t3code",
+      "description": "",
+      "descriptionKo": "폰/PC에서 Claude Code·Codex 원격 제어",
       "sources": [
         "github",
-        "gittrend"
+        "trendshift"
       ]
     },
     {
-      "fullName": "Koimsurai/Arke",
-      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "fullName": "Thysrael/Horizon",
+      "description": "",
+      "descriptionKo": "Horizon",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "descriptionKo": "A stupidly fast language for building anything.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "fullName": "RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "descriptionKo": "收录某些奇怪的视频。",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "descriptionKo": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -58,85 +76,61 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-24-e-0",
-      "project": "pydantic/pydantic",
+      "id": "m-2026-12-25-e-0",
+      "project": "stablyai/orca",
       "level": "easy",
-      "english": "pydantic is a trending open-source tool that helps developers build better workflows.",
-      "korean": "pydantic은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (pydantic).",
-      "url": "https://github.com/pydantic/pydantic",
+      "english": "Orca lets you run coding agents on desktop and remote runtime.",
+      "korean": "Orca는 데스크톱과 원격 런타임에서 코딩 에이전트를 실행할 수 있게 해줍니다.",
+      "url": "https://github.com/stablyai/orca",
       "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
+        "agents",
+        "runtime",
+        "remote"
       ],
       "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtime": "런타임 (프로그램 실행 환경)",
+        "remote": "원격의"
       },
       "checkQuestion": {
-        "q": "pydantic은(는) 어떤 프로젝트인가요?",
+        "q": "Orca로 무엇을 실행할 수 있나요?",
         "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
+          "코딩 에이전트",
+          "3D 게임 엔진"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-24-e-1",
-      "project": "gohugoio/hugo",
-      "level": "easy",
-      "english": "hugo is a trending open-source tool that helps developers build better workflows.",
-      "korean": "hugo은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (hugo).",
-      "url": "https://github.com/gohugoio/hugo",
+      "id": "m-2026-12-25-m-1",
+      "project": "stablyai/orca",
+      "level": "mid",
+      "english": "Orca lets you run a fleet of coding agents with your own subscription across desktop, mobile and remote runtimes.",
+      "korean": "Orca는 사용자의 구독을 사용해 데스크톱, 모바일, 원격 런타임 전반에서 코딩 에이전트 플릿을 실행할 수 있게 합니다.",
+      "url": "https://github.com/stablyai/orca",
       "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
+        "agents",
+        "runtimes",
+        "remote",
+        "fleet"
       ],
       "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "runtimes": "런타임 환경들",
+        "remote": "원격의",
+        "fleet": "무리, 여러 대"
       },
       "checkQuestion": {
-        "q": "hugo은(는) 어떤 프로젝트인가요?",
+        "q": "Orca가 지원하는 런타임 환경은?",
         "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
+          "데스크톱, 모바일, 원격 런타임",
+          "오직 리눅스 서버만 지원"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-24-e-2",
-      "project": "kalil0321/reverse-api-engineer",
-      "level": "easy",
-      "english": "reverse-api-engineer is a trending open-source tool that helps developers build better workflows.",
-      "korean": "reverse-api-engineer은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (reverse-api-engineer).",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "reverse-api-engineer은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-24-e-3",
+      "id": "m-2026-12-25-e-2",
       "project": "NVIDIA/NOCA",
       "level": "easy",
       "english": "NOCA is a trending open-source tool that helps developers build better workflows.",
@@ -162,7 +156,7 @@
       }
     },
     {
-      "id": "m-2026-12-24-m-4",
+      "id": "m-2026-12-25-m-3",
       "project": "NVIDIA/NOCA",
       "level": "mid",
       "english": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
@@ -186,40 +180,88 @@
       }
     },
     {
-      "id": "m-2026-12-24-m-5",
-      "project": "Koimsurai/Arke",
+      "id": "m-2026-12-25-e-4",
+      "project": "kalil0321/reverse-api-engineer",
+      "level": "easy",
+      "english": "reverse-api-engineer is a trending open-source tool that helps developers build better workflows.",
+      "korean": "reverse-api-engineer은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (reverse-api-engineer).",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "reverse-api-engineer은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-25-e-5",
+      "project": "pingdotgg/t3code",
+      "level": "easy",
+      "english": "t3code is a trending open-source tool that helps developers build better workflows.",
+      "korean": "t3code은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (폰/PC에서 Claude Code·Codex 원격 제어).",
+      "url": "https://github.com/pingdotgg/t3code",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "t3code은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-25-m-6",
+      "project": "anomalyco/blood",
       "level": "mid",
-      "english": "A fast, beautiful file explorer for Windows that never makes you wait.",
-      "korean": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "url": "https://github.com/Koimsurai/Arke",
+      "english": "A stupidly fast language for building anything.",
+      "korean": "A stupidly fast language for building anything.",
+      "url": "https://github.com/anomalyco/blood",
       "recycledWords": [],
       "gloss": {},
       "checkQuestion": {
-        "q": "Arke의 설명으로 올바른 것은?",
+        "q": "blood의 설명으로 올바른 것은?",
         "options": [
-          "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+          "A stupidly fast language for building anything.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-24-m-6",
-      "project": "ccch1mneyyy/dsh-Go",
+      "id": "m-2026-12-25-m-7",
+      "project": "RxinnotRstar/Rxinns-video-museum",
       "level": "mid",
-      "english": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "korean": "폰에서 DeepSeek Harness + PC 원격 제어",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "recycledWords": [
-        "agent"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
-      },
+      "english": "收录某些奇怪的视频。",
+      "korean": "收录某些奇怪的视频。",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "recycledWords": [],
+      "gloss": {},
       "checkQuestion": {
-        "q": "dsh-Go의 설명으로 올바른 것은?",
+        "q": "Rxinns-video-museum의 설명으로 올바른 것은?",
         "options": [
-          "폰에서 DeepSeek Harness + PC 원격 제어",
+          "收录某些奇怪的视频。",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -234,31 +276,56 @@
   "recycledVocab": [
     {
       "word": "workflows",
-      "count": 5,
+      "count": 4,
       "ko": "워크플로들 (작업 절차들)"
     },
     {
       "word": "build",
-      "count": 4,
+      "count": 3,
       "ko": "만들다, 구축하다"
     },
     {
       "word": "open-source",
-      "count": 4,
+      "count": 3,
       "ko": "오픈소스의"
     },
     {
-      "word": "agent",
+      "word": "agents",
       "count": 2,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
+    },
+    {
+      "word": "remote",
+      "count": 2,
+      "ko": "원격의"
+    },
+    {
+      "word": "runtime",
+      "count": 1,
+      "ko": "런타임 (프로그램 실행 환경)"
+    },
+    {
+      "word": "runtimes",
+      "count": 1,
+      "ko": "런타임 환경들"
+    },
+    {
+      "word": "fleet",
+      "count": 1,
+      "ko": "무리, 여러 대"
+    },
+    {
+      "word": "agent",
+      "count": 1,
       "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
     }
   ],
   "counts": {
-    "github": 22,
+    "github": 17,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 61,
-    "multi": 6
+    "unique": 54,
+    "multi": 8
   }
 }
