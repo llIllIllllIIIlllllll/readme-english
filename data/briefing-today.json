@@ -1,16 +1,6 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "multi": [
-    {
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "descriptionKo": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
     {
       "fullName": "kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
@@ -22,37 +12,36 @@
       ]
     },
     {
-      "fullName": "pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "descriptionKo": "폰/PC에서 Claude Code·Codex 원격 제어",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "descriptionKo": "폰에서 DeepSeek Harness + PC 원격 제어",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "descriptionKo": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "sources": [
         "github",
         "gittrend"
       ]
     },
     {
-      "fullName": "thesysdev/openui",
-      "description": "",
-      "descriptionKo": "openui",
+      "fullName": "future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "descriptionKo": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "sources": [
         "github",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
-      "fullName": "anomalyco/blood",
-      "description": "A stupidly fast language for building anything.",
-      "descriptionKo": "A stupidly fast language for building anything.",
+      "fullName": "RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "descriptionKo": "收录某些奇怪的视频。",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "descriptionKo": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -61,7 +50,51 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-26-e-0",
+      "id": "m-2026-12-27-e-0",
+      "project": "kalil0321/reverse-api-engineer",
+      "level": "easy",
+      "english": "reverse-api-engineer is a trending open-source tool that helps developers build better workflows.",
+      "korean": "reverse-api-engineer은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.).",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "reverse-api-engineer은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-27-m-1",
+      "project": "kalil0321/reverse-api-engineer",
+      "level": "mid",
+      "english": "Reverse engineer any website into a typed API client.",
+      "korean": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "reverse-api-engineer의 설명으로 올바른 것은?",
+        "options": [
+          "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-27-e-2",
       "project": "nextlevelbuilder/ui-ux-pro-max-skill",
       "level": "easy",
       "english": "ui-ux-pro-max-skill is a trending open-source tool that helps developers build better workflows.",
@@ -89,7 +122,7 @@
       }
     },
     {
-      "id": "m-2026-12-26-m-1",
+      "id": "m-2026-12-27-m-3",
       "project": "nextlevelbuilder/ui-ux-pro-max-skill",
       "level": "mid",
       "english": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -111,12 +144,12 @@
       }
     },
     {
-      "id": "m-2026-12-26-e-2",
-      "project": "kalil0321/reverse-api-engineer",
+      "id": "m-2026-12-27-e-4",
+      "project": "future-agi/future-agi",
       "level": "easy",
-      "english": "reverse-api-engineer is a trending open-source tool that helps developers build better workflows.",
-      "korean": "reverse-api-engineer은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.).",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "english": "future-agi is a trending open-source tool that helps developers build better workflows.",
+      "korean": "future-agi은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.).",
+      "url": "https://github.com/future-agi/future-agi",
       "recycledWords": [
         "workflows",
         "build",
@@ -128,7 +161,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "reverse-api-engineer은(는) 어떤 프로젝트인가요?",
+        "q": "future-agi은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -137,30 +170,36 @@
       }
     },
     {
-      "id": "m-2026-12-26-m-3",
-      "project": "kalil0321/reverse-api-engineer",
+      "id": "m-2026-12-27-m-5",
+      "project": "future-agi/future-agi",
       "level": "mid",
-      "english": "Reverse engineer any website into a typed API client.",
-      "korean": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "recycledWords": [],
-      "gloss": {},
+      "english": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
+      "korean": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "url": "https://github.com/future-agi/future-agi",
+      "recycledWords": [
+        "agent",
+        "open-source"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "open-source": "오픈소스의"
+      },
       "checkQuestion": {
-        "q": "reverse-api-engineer의 설명으로 올바른 것은?",
+        "q": "future-agi의 설명으로 올바른 것은?",
         "options": [
-          "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-26-e-4",
-      "project": "pingdotgg/t3code",
+      "id": "m-2026-12-27-e-6",
+      "project": "RxinnotRstar/Rxinns-video-museum",
       "level": "easy",
-      "english": "t3code is a trending open-source tool that helps developers build better workflows.",
-      "korean": "t3code은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (폰/PC에서 Claude Code·Codex 원격 제어).",
-      "url": "https://github.com/pingdotgg/t3code",
+      "english": "Rxinns-video-museum is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Rxinns-video-museum은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (收录某些奇怪的视频。).",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
       "recycledWords": [
         "workflows",
         "build",
@@ -172,7 +211,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "t3code은(는) 어떤 프로젝트인가요?",
+        "q": "Rxinns-video-museum은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -181,66 +220,18 @@
       }
     },
     {
-      "id": "m-2026-12-26-m-5",
-      "project": "pingdotgg/t3code",
+      "id": "m-2026-12-27-m-7",
+      "project": "RxinnotRstar/Rxinns-video-museum",
       "level": "mid",
-      "english": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "korean": "폰/PC에서 Claude Code·Codex 원격 제어",
-      "url": "https://github.com/pingdotgg/t3code",
+      "english": "收录某些奇怪的视频。",
+      "korean": "收录某些奇怪的视频。",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
       "recycledWords": [],
       "gloss": {},
       "checkQuestion": {
-        "q": "t3code의 설명으로 올바른 것은?",
+        "q": "Rxinns-video-museum의 설명으로 올바른 것은?",
         "options": [
-          "폰/PC에서 Claude Code·Codex 원격 제어",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-26-e-6",
-      "project": "ccch1mneyyy/dsh-Go",
-      "level": "easy",
-      "english": "dsh-Go is a trending open-source tool that helps developers build better workflows.",
-      "korean": "dsh-Go은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (폰에서 DeepSeek Harness + PC 원격 제어).",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "dsh-Go은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-26-m-7",
-      "project": "ccch1mneyyy/dsh-Go",
-      "level": "mid",
-      "english": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "korean": "폰에서 DeepSeek Harness + PC 원격 제어",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "recycledWords": [
-        "agent"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
-      },
-      "checkQuestion": {
-        "q": "dsh-Go의 설명으로 올바른 것은?",
-        "options": [
-          "폰에서 DeepSeek Harness + PC 원격 제어",
+          "收录某些奇怪的视频。",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -254,6 +245,11 @@
   },
   "recycledVocab": [
     {
+      "word": "open-source",
+      "count": 5,
+      "ko": "오픈소스의"
+    },
+    {
       "word": "workflows",
       "count": 4,
       "ko": "워크플로들 (작업 절차들)"
@@ -262,11 +258,6 @@
       "word": "build",
       "count": 4,
       "ko": "만들다, 구축하다"
-    },
-    {
-      "word": "open-source",
-      "count": 4,
-      "ko": "오픈소스의"
     },
     {
       "word": "skill",
@@ -284,7 +275,7 @@
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 50,
-    "multi": 6
+    "unique": 53,
+    "multi": 5
   }
 }
