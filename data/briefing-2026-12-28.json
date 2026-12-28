@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-28",
+  "multi": [
+    {
+      "fullName": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "descriptionKo": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "descriptionKo": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "0x0funky/agent-sprite-forge",
+      "description": "",
+      "descriptionKo": "agent-sprite-forge",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "sergebulaev/linkedin-skills",
+      "description": "",
+      "descriptionKo": "linkedin-skills",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "lusor-ai/lusor",
+      "description": "",
+      "descriptionKo": "lusor",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "descriptionKo": "A stupidly fast language for building anything.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "descriptionKo": "폰/PC에서 Claude Code·Codex 원격 제어",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    }
+  ],
+  "morning": [
+    {
+      "id": "m-2026-12-28-e-0",
+      "project": "Panniantong/Agent-Reach",
+      "level": "easy",
+      "english": "Agent-Reach is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Agent-Reach은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.).",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "recycledWords": [
+        "agent",
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "Agent-Reach은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-28-m-1",
+      "project": "Panniantong/Agent-Reach",
+      "level": "mid",
+      "english": "Give your AI agent eyes to see the entire internet.",
+      "korean": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "recycledWords": [
+        "agent"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
+      },
+      "checkQuestion": {
+        "q": "Agent-Reach의 설명으로 올바른 것은?",
+        "options": [
+          "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-28-e-2",
+      "project": "HeyPuter/everything",
+      "level": "easy",
+      "english": "everything is a trending open-source tool that helps developers build better workflows.",
+      "korean": "everything은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (We're rebuilding and open-sourcing the world’s software from scratch.).",
+      "url": "https://github.com/HeyPuter/everything",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "everything은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-28-m-3",
+      "project": "HeyPuter/everything",
+      "level": "mid",
+      "english": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "korean": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "url": "https://github.com/HeyPuter/everything",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "everything의 설명으로 올바른 것은?",
+        "options": [
+          "We're rebuilding and open-sourcing the world’s software from scratch.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-28-e-4",
+      "project": "0x0funky/agent-sprite-forge",
+      "level": "easy",
+      "english": "agent-sprite-forge is a trending open-source tool that helps developers build better workflows.",
+      "korean": "agent-sprite-forge은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (agent-sprite-forge).",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "recycledWords": [
+        "agent",
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "agent-sprite-forge은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-28-e-5",
+      "project": "sergebulaev/linkedin-skills",
+      "level": "easy",
+      "english": "linkedin-skills is a trending open-source tool that helps developers build better workflows.",
+      "korean": "linkedin-skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (linkedin-skills).",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source",
+        "skills"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의",
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "linkedin-skills은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-28-m-6",
+      "project": "anomalyco/blood",
+      "level": "mid",
+      "english": "A stupidly fast language for building anything.",
+      "korean": "A stupidly fast language for building anything.",
+      "url": "https://github.com/anomalyco/blood",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "blood의 설명으로 올바른 것은?",
+        "options": [
+          "A stupidly fast language for building anything.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-28-m-7",
+      "project": "pingdotgg/t3code",
+      "level": "mid",
+      "english": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "korean": "폰/PC에서 Claude Code·Codex 원격 제어",
+      "url": "https://github.com/pingdotgg/t3code",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "t3code의 설명으로 올바른 것은?",
+        "options": [
+          "폰/PC에서 Claude Code·Codex 원격 제어",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "passage": {
+    "title": "Today's OSS Story: Coding Agents & Autonomous Workflows",
+    "text": "Today's trending repositories focus on autonomous coding agents and extensible developer workflows. PaperOrchestra provides a multi-agent framework to write research papers, while LoopForge orchestrates agent delivery with human approval gates. With Univer and Orca, developers can build AI office suites and run agent runtimes across desktop and mobile.",
+    "korean": "오늘의 트렌딩 저장소들은 자율 코딩 에이전트와 확장 가능한 개발자 워크플로에 집중하고 있습니다. PaperOrchestra는 연구 논문을 작성하는 멀티 에이전트 프레임워크를 제공하며, LoopForge는 사람의 승인 게이트와 함께 에이전트 전달을 조율합니다. Univer와 Orca를 통해 개발자는 AI 오피스 스위트를 구축하고 데스크톱과 모바일 전반에서 에이전트 런타임을 실행할 수 있습니다."
+  },
+  "recycledVocab": [
+    {
+      "word": "workflows",
+      "count": 4,
+      "ko": "워크플로들 (작업 절차들)"
+    },
+    {
+      "word": "build",
+      "count": 4,
+      "ko": "만들다, 구축하다"
+    },
+    {
+      "word": "open-source",
+      "count": 4,
+      "ko": "오픈소스의"
+    },
+    {
+      "word": "agent",
+      "count": 3,
+      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
+    },
+    {
+      "word": "skills",
+      "count": 1,
+      "ko": "스킬들"
+    }
+  ],
+  "counts": {
+    "github": 12,
+    "gittrend": 20,
+    "trendshift": 25,
+    "starhistory": 0,
+    "unique": 48,
+    "multi": 7
+  }
+}
