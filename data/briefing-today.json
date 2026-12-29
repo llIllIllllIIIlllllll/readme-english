@@ -1,6 +1,36 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "multi": [
+    {
+      "fullName": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "descriptionKo": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "descriptionKo": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "descriptionKo": "Autonomous Hacking Agent for Red Team",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
     {
       "fullName": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
@@ -12,37 +42,9 @@
       ]
     },
     {
-      "fullName": "HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "descriptionKo": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "0x0funky/agent-sprite-forge",
+      "fullName": "opendatalab/MinerU",
       "description": "",
-      "descriptionKo": "agent-sprite-forge",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "sergebulaev/linkedin-skills",
-      "description": "",
-      "descriptionKo": "linkedin-skills",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "lusor-ai/lusor",
-      "description": "",
-      "descriptionKo": "lusor",
+      "descriptionKo": "MinerU",
       "sources": [
         "github",
         "trendshift"
@@ -58,9 +60,36 @@
       ]
     },
     {
-      "fullName": "pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "descriptionKo": "폰/PC에서 Claude Code·Codex 원격 제어",
+      "fullName": "dkaraush/tinyasr",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "descriptionKo": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "descriptionKo": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "therandomsecurityguy/signet",
+      "description": "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
+      "descriptionKo": "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "sources": [
         "gittrend",
         "trendshift"
@@ -69,7 +98,153 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-28-e-0",
+      "id": "m-2026-12-29-e-0",
+      "project": "Thysrael/Horizon",
+      "level": "easy",
+      "english": "Horizon is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Horizon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达).",
+      "url": "https://github.com/Thysrael/Horizon",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "Horizon은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-29-m-1",
+      "project": "Thysrael/Horizon",
+      "level": "mid",
+      "english": "📡 Your personal AI news radar.",
+      "korean": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "url": "https://github.com/Thysrael/Horizon",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "Horizon의 설명으로 올바른 것은?",
+        "options": [
+          "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-29-e-2",
+      "project": "thisnick/agent-wechat",
+      "level": "easy",
+      "english": "agent-wechat is a trending open-source tool that helps developers build better workflows.",
+      "korean": "agent-wechat은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端).",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "recycledWords": [
+        "agent",
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "agent-wechat은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-29-m-3",
+      "project": "thisnick/agent-wechat",
+      "level": "mid",
+      "english": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "korean": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "recycledWords": [
+        "agents",
+        "open-source"
+      ],
+      "gloss": {
+        "agents": "에이전트들 (자율 AI 프로그램들)",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "agent-wechat의 설명으로 올바른 것은?",
+        "options": [
+          "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-29-e-4",
+      "project": "BitterSecurity/Decepticon",
+      "level": "easy",
+      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Autonomous Hacking Agent for Red Team).",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-29-m-5",
+      "project": "BitterSecurity/Decepticon",
+      "level": "mid",
+      "english": "Autonomous Hacking Agent for Red Team",
+      "korean": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "recycledWords": [
+        "agent",
+        "autonomous"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "autonomous": "자율적인 (스스로 판단·실행하는)"
+      },
+      "checkQuestion": {
+        "q": "Decepticon의 설명으로 올바른 것은?",
+        "options": [
+          "Autonomous Hacking Agent for Red Team",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-29-e-6",
       "project": "Panniantong/Agent-Reach",
       "level": "easy",
       "english": "Agent-Reach is a trending open-source tool that helps developers build better workflows.",
@@ -97,7 +272,7 @@
       }
     },
     {
-      "id": "m-2026-12-28-m-1",
+      "id": "m-2026-12-29-m-7",
       "project": "Panniantong/Agent-Reach",
       "level": "mid",
       "english": "Give your AI agent eyes to see the entire internet.",
@@ -117,142 +292,6 @@
         ],
         "answer": 0
       }
-    },
-    {
-      "id": "m-2026-12-28-e-2",
-      "project": "HeyPuter/everything",
-      "level": "easy",
-      "english": "everything is a trending open-source tool that helps developers build better workflows.",
-      "korean": "everything은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (We're rebuilding and open-sourcing the world’s software from scratch.).",
-      "url": "https://github.com/HeyPuter/everything",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "everything은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-28-m-3",
-      "project": "HeyPuter/everything",
-      "level": "mid",
-      "english": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "korean": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "url": "https://github.com/HeyPuter/everything",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "everything의 설명으로 올바른 것은?",
-        "options": [
-          "We're rebuilding and open-sourcing the world’s software from scratch.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-28-e-4",
-      "project": "0x0funky/agent-sprite-forge",
-      "level": "easy",
-      "english": "agent-sprite-forge is a trending open-source tool that helps developers build better workflows.",
-      "korean": "agent-sprite-forge은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (agent-sprite-forge).",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "recycledWords": [
-        "agent",
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "agent-sprite-forge은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-28-e-5",
-      "project": "sergebulaev/linkedin-skills",
-      "level": "easy",
-      "english": "linkedin-skills is a trending open-source tool that helps developers build better workflows.",
-      "korean": "linkedin-skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (linkedin-skills).",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source",
-        "skills"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의",
-        "skills": "스킬들"
-      },
-      "checkQuestion": {
-        "q": "linkedin-skills은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-28-m-6",
-      "project": "anomalyco/blood",
-      "level": "mid",
-      "english": "A stupidly fast language for building anything.",
-      "korean": "A stupidly fast language for building anything.",
-      "url": "https://github.com/anomalyco/blood",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "blood의 설명으로 올바른 것은?",
-        "options": [
-          "A stupidly fast language for building anything.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-28-m-7",
-      "project": "pingdotgg/t3code",
-      "level": "mid",
-      "english": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "korean": "폰/PC에서 Claude Code·Codex 원격 제어",
-      "url": "https://github.com/pingdotgg/t3code",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "t3code의 설명으로 올바른 것은?",
-        "options": [
-          "폰/PC에서 Claude Code·Codex 원격 제어",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
     }
   ],
   "passage": {
@@ -261,6 +300,11 @@
     "korean": "오늘의 트렌딩 저장소들은 자율 코딩 에이전트와 확장 가능한 개발자 워크플로에 집중하고 있습니다. PaperOrchestra는 연구 논문을 작성하는 멀티 에이전트 프레임워크를 제공하며, LoopForge는 사람의 승인 게이트와 함께 에이전트 전달을 조율합니다. Univer와 Orca를 통해 개발자는 AI 오피스 스위트를 구축하고 데스크톱과 모바일 전반에서 에이전트 런타임을 실행할 수 있습니다."
   },
   "recycledVocab": [
+    {
+      "word": "open-source",
+      "count": 5,
+      "ko": "오픈소스의"
+    },
     {
       "word": "workflows",
       "count": 4,
@@ -272,27 +316,27 @@
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "open-source",
-      "count": 4,
-      "ko": "오픈소스의"
-    },
-    {
       "word": "agent",
-      "count": 3,
+      "count": 4,
       "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
     },
     {
-      "word": "skills",
+      "word": "agents",
       "count": 1,
-      "ko": "스킬들"
+      "ko": "에이전트들 (자율 AI 프로그램들)"
+    },
+    {
+      "word": "autonomous",
+      "count": 1,
+      "ko": "자율적인 (스스로 판단·실행하는)"
     }
   ],
   "counts": {
-    "github": 12,
+    "github": 10,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 48,
-    "multi": 7
+    "unique": 41,
+    "multi": 10
   }
 }
