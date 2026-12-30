@@ -1,20 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "multi": [
     {
-      "fullName": "Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "descriptionKo": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "sources": [
-        "github",
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "descriptionKo": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "fullName": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "descriptionKo": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "sources": [
         "github",
         "gittrend",
@@ -27,7 +17,33 @@
       "descriptionKo": "Autonomous Hacking Agent for Red Team",
       "sources": [
         "github",
-        "gittrend",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "descriptionKo": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "descriptionKo": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "shinyobjectz/raea",
+      "description": "",
+      "descriptionKo": "raea",
+      "sources": [
+        "github",
         "trendshift"
       ]
     },
@@ -37,14 +53,13 @@
       "descriptionKo": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "sources": [
         "github",
-        "gittrend",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
-      "fullName": "opendatalab/MinerU",
+      "fullName": "mattpocock/skills",
       "description": "",
-      "descriptionKo": "MinerU",
+      "descriptionKo": "skills",
       "sources": [
         "github",
         "trendshift"
@@ -78,15 +93,6 @@
       ]
     },
     {
-      "fullName": "therandomsecurityguy/signet",
-      "description": "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
-      "descriptionKo": "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
-      "sources": [
-        "gittrend",
-        "trendshift"
-      ]
-    },
-    {
       "fullName": "Koimsurai/Arke",
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
@@ -98,7 +104,101 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-29-e-0",
+      "id": "m-2026-12-30-e-0",
+      "project": "HeyPuter/everything",
+      "level": "easy",
+      "english": "everything is a trending open-source tool that helps developers build better workflows.",
+      "korean": "everything은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (We're rebuilding and open-sourcing the world’s software from scratch.).",
+      "url": "https://github.com/HeyPuter/everything",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "everything은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-30-m-1",
+      "project": "HeyPuter/everything",
+      "level": "mid",
+      "english": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "korean": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "url": "https://github.com/HeyPuter/everything",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "everything의 설명으로 올바른 것은?",
+        "options": [
+          "We're rebuilding and open-sourcing the world’s software from scratch.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-30-e-2",
+      "project": "BitterSecurity/Decepticon",
+      "level": "easy",
+      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
+      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Autonomous Hacking Agent for Red Team).",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-30-m-3",
+      "project": "BitterSecurity/Decepticon",
+      "level": "mid",
+      "english": "Autonomous Hacking Agent for Red Team",
+      "korean": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "recycledWords": [
+        "agent",
+        "autonomous"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "autonomous": "자율적인 (스스로 판단·실행하는)"
+      },
+      "checkQuestion": {
+        "q": "Decepticon의 설명으로 올바른 것은?",
+        "options": [
+          "Autonomous Hacking Agent for Red Team",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-30-e-4",
       "project": "Thysrael/Horizon",
       "level": "easy",
       "english": "Horizon is a trending open-source tool that helps developers build better workflows.",
@@ -124,7 +224,7 @@
       }
     },
     {
-      "id": "m-2026-12-29-m-1",
+      "id": "m-2026-12-30-m-5",
       "project": "Thysrael/Horizon",
       "level": "mid",
       "english": "📡 Your personal AI news radar.",
@@ -142,7 +242,7 @@
       }
     },
     {
-      "id": "m-2026-12-29-e-2",
+      "id": "m-2026-12-30-e-6",
       "project": "thisnick/agent-wechat",
       "level": "easy",
       "english": "agent-wechat is a trending open-source tool that helps developers build better workflows.",
@@ -170,7 +270,7 @@
       }
     },
     {
-      "id": "m-2026-12-29-m-3",
+      "id": "m-2026-12-30-m-7",
       "project": "thisnick/agent-wechat",
       "level": "mid",
       "english": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
@@ -188,106 +288,6 @@
         "q": "agent-wechat의 설명으로 올바른 것은?",
         "options": [
           "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-29-e-4",
-      "project": "BitterSecurity/Decepticon",
-      "level": "easy",
-      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Autonomous Hacking Agent for Red Team).",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-29-m-5",
-      "project": "BitterSecurity/Decepticon",
-      "level": "mid",
-      "english": "Autonomous Hacking Agent for Red Team",
-      "korean": "Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "recycledWords": [
-        "agent",
-        "autonomous"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "autonomous": "자율적인 (스스로 판단·실행하는)"
-      },
-      "checkQuestion": {
-        "q": "Decepticon의 설명으로 올바른 것은?",
-        "options": [
-          "Autonomous Hacking Agent for Red Team",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-29-e-6",
-      "project": "Panniantong/Agent-Reach",
-      "level": "easy",
-      "english": "Agent-Reach is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Agent-Reach은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.).",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "recycledWords": [
-        "agent",
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "Agent-Reach은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-29-m-7",
-      "project": "Panniantong/Agent-Reach",
-      "level": "mid",
-      "english": "Give your AI agent eyes to see the entire internet.",
-      "korean": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "recycledWords": [
-        "agent"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)"
-      },
-      "checkQuestion": {
-        "q": "Agent-Reach의 설명으로 올바른 것은?",
-        "options": [
-          "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -317,18 +317,18 @@
     },
     {
       "word": "agent",
-      "count": 4,
+      "count": 2,
       "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
-    },
-    {
-      "word": "agents",
-      "count": 1,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
     },
     {
       "word": "autonomous",
       "count": 1,
       "ko": "자율적인 (스스로 판단·실행하는)"
+    },
+    {
+      "word": "agents",
+      "count": 1,
+      "ko": "에이전트들 (자율 AI 프로그램들)"
     }
   ],
   "counts": {
@@ -336,7 +336,7 @@
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 41,
-    "multi": 10
+    "unique": 43,
+    "multi": 11
   }
 }
