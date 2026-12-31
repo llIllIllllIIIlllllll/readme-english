@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "multi": [
     {
-      "fullName": "HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "descriptionKo": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "fullName": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "descriptionKo": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "sources": [
         "github",
-        "gittrend",
-        "trendshift"
+        "gittrend"
       ]
     },
     {
@@ -21,56 +20,29 @@
       ]
     },
     {
-      "fullName": "Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "descriptionKo": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "sources": [
-        "github",
-        "gittrend"
-      ]
-    },
-    {
       "fullName": "thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "descriptionKo": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "descriptionKo": "Paused. Updates: thisnick.me/updates",
       "sources": [
         "github",
         "gittrend"
       ]
     },
     {
-      "fullName": "shinyobjectz/raea",
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
       "description": "",
-      "descriptionKo": "raea",
+      "descriptionKo": "nv-uefi-unlocker",
       "sources": [
         "github",
         "trendshift"
       ]
     },
     {
-      "fullName": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "descriptionKo": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "sources": [
-        "github",
-        "gittrend"
-      ]
-    },
-    {
-      "fullName": "mattpocock/skills",
+      "fullName": "togg53192-cmd/jailbreaks",
       "description": "",
-      "descriptionKo": "skills",
+      "descriptionKo": "jailbreaks",
       "sources": [
         "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "anomalyco/blood",
-      "description": "A stupidly fast language for building anything.",
-      "descriptionKo": "A stupidly fast language for building anything.",
-      "sources": [
-        "gittrend",
         "trendshift"
       ]
     },
@@ -84,9 +56,18 @@
       ]
     },
     {
-      "fullName": "0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "descriptionKo": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "fullName": "anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "descriptionKo": "A stupidly fast language for building anything.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "descriptionKo": "Cursor 플러그인 스펙 및 공식 플러그인",
       "sources": [
         "gittrend",
         "trendshift"
@@ -104,24 +85,26 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-30-e-0",
-      "project": "HeyPuter/everything",
+      "id": "m-2026-12-31-e-0",
+      "project": "0x0funky/agent-sprite-forge",
       "level": "easy",
-      "english": "everything is a trending open-source tool that helps developers build better workflows.",
-      "korean": "everything은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (We're rebuilding and open-sourcing the world’s software from scratch.).",
-      "url": "https://github.com/HeyPuter/everything",
+      "english": "agent-sprite-forge is a trending open-source tool that helps developers build better workflows.",
+      "korean": "agent-sprite-forge은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.).",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
       "recycledWords": [
+        "agent",
         "workflows",
         "build",
         "open-source"
       ],
       "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
         "workflows": "워크플로들 (작업 절차들)",
         "build": "만들다, 구축하다",
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "everything은(는) 어떤 프로젝트인가요?",
+        "q": "agent-sprite-forge은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -130,25 +113,31 @@
       }
     },
     {
-      "id": "m-2026-12-30-m-1",
-      "project": "HeyPuter/everything",
+      "id": "m-2026-12-31-m-1",
+      "project": "0x0funky/agent-sprite-forge",
       "level": "mid",
-      "english": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "korean": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "url": "https://github.com/HeyPuter/everything",
-      "recycledWords": [],
-      "gloss": {},
+      "english": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "korean": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "recycledWords": [
+        "agent",
+        "skills"
+      ],
+      "gloss": {
+        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
+        "skills": "스킬들"
+      },
       "checkQuestion": {
-        "q": "everything의 설명으로 올바른 것은?",
+        "q": "agent-sprite-forge의 설명으로 올바른 것은?",
         "options": [
-          "We're rebuilding and open-sourcing the world’s software from scratch.",
+          "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
       }
     },
     {
-      "id": "m-2026-12-30-e-2",
+      "id": "m-2026-12-31-e-2",
       "project": "BitterSecurity/Decepticon",
       "level": "easy",
       "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
@@ -174,7 +163,7 @@
       }
     },
     {
-      "id": "m-2026-12-30-m-3",
+      "id": "m-2026-12-31-m-3",
       "project": "BitterSecurity/Decepticon",
       "level": "mid",
       "english": "Autonomous Hacking Agent for Red Team",
@@ -198,55 +187,11 @@
       }
     },
     {
-      "id": "m-2026-12-30-e-4",
-      "project": "Thysrael/Horizon",
-      "level": "easy",
-      "english": "Horizon is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Horizon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达).",
-      "url": "https://github.com/Thysrael/Horizon",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "Horizon은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-30-m-5",
-      "project": "Thysrael/Horizon",
-      "level": "mid",
-      "english": "📡 Your personal AI news radar.",
-      "korean": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "url": "https://github.com/Thysrael/Horizon",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "Horizon의 설명으로 올바른 것은?",
-        "options": [
-          "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-30-e-6",
+      "id": "m-2026-12-31-e-4",
       "project": "thisnick/agent-wechat",
       "level": "easy",
       "english": "agent-wechat is a trending open-source tool that helps developers build better workflows.",
-      "korean": "agent-wechat은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端).",
+      "korean": "agent-wechat은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Paused. Updates: thisnick.me/updates).",
       "url": "https://github.com/thisnick/agent-wechat",
       "recycledWords": [
         "agent",
@@ -270,24 +215,66 @@
       }
     },
     {
-      "id": "m-2026-12-30-m-7",
+      "id": "m-2026-12-31-m-5",
       "project": "thisnick/agent-wechat",
       "level": "mid",
-      "english": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "korean": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "english": "Paused.",
+      "korean": "Paused. Updates: thisnick.me/updates",
       "url": "https://github.com/thisnick/agent-wechat",
-      "recycledWords": [
-        "agents",
-        "open-source"
-      ],
-      "gloss": {
-        "agents": "에이전트들 (자율 AI 프로그램들)",
-        "open-source": "오픈소스의"
-      },
+      "recycledWords": [],
+      "gloss": {},
       "checkQuestion": {
         "q": "agent-wechat의 설명으로 올바른 것은?",
         "options": [
-          "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+          "Paused. Updates: thisnick.me/updates",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-31-e-6",
+      "project": "physicsdolphin/nv-uefi-unlocker",
+      "level": "easy",
+      "english": "nv-uefi-unlocker is a trending open-source tool that helps developers build better workflows.",
+      "korean": "nv-uefi-unlocker은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (nv-uefi-unlocker).",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "nv-uefi-unlocker은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2026-12-31-m-7",
+      "project": "dkaraush/tinyasr",
+      "level": "mid",
+      "english": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "korean": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "url": "https://github.com/dkaraush/tinyasr",
+      "recycledWords": [
+        "lightweight"
+      ],
+      "gloss": {
+        "lightweight": "가벼운, 경량의"
+      },
+      "checkQuestion": {
+        "q": "tinyasr의 설명으로 올바른 것은?",
+        "options": [
+          "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -301,9 +288,9 @@
   },
   "recycledVocab": [
     {
-      "word": "open-source",
-      "count": 5,
-      "ko": "오픈소스의"
+      "word": "agent",
+      "count": 4,
+      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
     },
     {
       "word": "workflows",
@@ -316,9 +303,14 @@
       "ko": "만들다, 구축하다"
     },
     {
-      "word": "agent",
-      "count": 2,
-      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
+      "word": "open-source",
+      "count": 4,
+      "ko": "오픈소스의"
+    },
+    {
+      "word": "skills",
+      "count": 1,
+      "ko": "스킬들"
     },
     {
       "word": "autonomous",
@@ -326,17 +318,17 @@
       "ko": "자율적인 (스스로 판단·실행하는)"
     },
     {
-      "word": "agents",
+      "word": "lightweight",
       "count": 1,
-      "ko": "에이전트들 (자율 AI 프로그램들)"
+      "ko": "가벼운, 경량의"
     }
   ],
   "counts": {
-    "github": 10,
+    "github": 15,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 43,
-    "multi": 11
+    "unique": 51,
+    "multi": 9
   }
 }
