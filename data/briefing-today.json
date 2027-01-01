@@ -1,57 +1,67 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "multi": [
     {
-      "fullName": "0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "descriptionKo": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "sources": [
-        "github",
-        "gittrend"
-      ]
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "descriptionKo": "Autonomous Hacking Agent for Red Team",
-      "sources": [
-        "github",
-        "gittrend"
-      ]
-    },
-    {
-      "fullName": "thisnick/agent-wechat",
-      "description": "Paused. Updates: thisnick.me/updates",
-      "descriptionKo": "Paused. Updates: thisnick.me/updates",
-      "sources": [
-        "github",
-        "gittrend"
-      ]
-    },
-    {
       "fullName": "physicsdolphin/nv-uefi-unlocker",
-      "description": "",
-      "descriptionKo": "nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "descriptionKo": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "sources": [
         "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "togg53192-cmd/jailbreaks",
-      "description": "",
-      "descriptionKo": "jailbreaks",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "dkaraush/tinyasr",
-      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
-      "descriptionKo": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
-      "sources": [
         "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
+      "sources": [
+        "github",
+        "gittrend"
+      ]
+    },
+    {
+      "fullName": "opendatalab/MinerU",
+      "description": "",
+      "descriptionKo": "MinerU",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "soxoj/maigret",
+      "description": "",
+      "descriptionKo": "maigret",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "firecrawl/firecrawl",
+      "description": "",
+      "descriptionKo": "firecrawl",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "shinyobjectz/raea",
+      "description": "",
+      "descriptionKo": "raea",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "bytedance/deer-flow",
+      "description": "",
+      "descriptionKo": "deer-flow",
+      "sources": [
+        "github",
         "trendshift"
       ]
     },
@@ -65,18 +75,18 @@
       ]
     },
     {
-      "fullName": "cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "descriptionKo": "Cursor 플러그인 스펙 및 공식 플러그인",
+      "fullName": "dkaraush/tinyasr",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "descriptionKo": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "Koimsurai/Arke",
-      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "descriptionKo": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "fullName": "poteto/noodle",
+      "description": "Orchestrate agents using skills",
+      "descriptionKo": "Orchestrate agents using skills",
       "sources": [
         "gittrend",
         "trendshift"
@@ -85,159 +95,11 @@
   ],
   "morning": [
     {
-      "id": "m-2026-12-31-e-0",
-      "project": "0x0funky/agent-sprite-forge",
-      "level": "easy",
-      "english": "agent-sprite-forge is a trending open-source tool that helps developers build better workflows.",
-      "korean": "agent-sprite-forge은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.).",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "recycledWords": [
-        "agent",
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "agent-sprite-forge은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-31-m-1",
-      "project": "0x0funky/agent-sprite-forge",
-      "level": "mid",
-      "english": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "korean": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "recycledWords": [
-        "agent",
-        "skills"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "skills": "스킬들"
-      },
-      "checkQuestion": {
-        "q": "agent-sprite-forge의 설명으로 올바른 것은?",
-        "options": [
-          "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-31-e-2",
-      "project": "BitterSecurity/Decepticon",
-      "level": "easy",
-      "english": "Decepticon is a trending open-source tool that helps developers build better workflows.",
-      "korean": "Decepticon은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Autonomous Hacking Agent for Red Team).",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "Decepticon은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-31-m-3",
-      "project": "BitterSecurity/Decepticon",
-      "level": "mid",
-      "english": "Autonomous Hacking Agent for Red Team",
-      "korean": "Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "recycledWords": [
-        "agent",
-        "autonomous"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "autonomous": "자율적인 (스스로 판단·실행하는)"
-      },
-      "checkQuestion": {
-        "q": "Decepticon의 설명으로 올바른 것은?",
-        "options": [
-          "Autonomous Hacking Agent for Red Team",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-31-e-4",
-      "project": "thisnick/agent-wechat",
-      "level": "easy",
-      "english": "agent-wechat is a trending open-source tool that helps developers build better workflows.",
-      "korean": "agent-wechat은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Paused. Updates: thisnick.me/updates).",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "recycledWords": [
-        "agent",
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "agent": "에이전트 (스스로 행동하는 AI 프로그램)",
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "agent-wechat은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-31-m-5",
-      "project": "thisnick/agent-wechat",
-      "level": "mid",
-      "english": "Paused.",
-      "korean": "Paused. Updates: thisnick.me/updates",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "agent-wechat의 설명으로 올바른 것은?",
-        "options": [
-          "Paused. Updates: thisnick.me/updates",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2026-12-31-e-6",
+      "id": "m-2027-01-01-e-0",
       "project": "physicsdolphin/nv-uefi-unlocker",
       "level": "easy",
       "english": "nv-uefi-unlocker is a trending open-source tool that helps developers build better workflows.",
-      "korean": "nv-uefi-unlocker은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (nv-uefi-unlocker).",
+      "korean": "nv-uefi-unlocker은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.).",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "recycledWords": [
         "workflows",
@@ -259,7 +121,145 @@
       }
     },
     {
-      "id": "m-2026-12-31-m-7",
+      "id": "m-2027-01-01-m-1",
+      "project": "physicsdolphin/nv-uefi-unlocker",
+      "level": "mid",
+      "english": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload.",
+      "korean": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "nv-uefi-unlocker의 설명으로 올바른 것은?",
+        "options": [
+          "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-01-e-2",
+      "project": "mattpocock/skills",
+      "level": "easy",
+      "english": "skills is a trending open-source tool that helps developers build better workflows.",
+      "korean": "skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Skills for Real Engineers. Straight from my .agents directory.).",
+      "url": "https://github.com/mattpocock/skills",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source",
+        "skills"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의",
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "skills은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-01-m-3",
+      "project": "mattpocock/skills",
+      "level": "mid",
+      "english": "Skills for Real Engineers.",
+      "korean": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "recycledWords": [
+        "skills"
+      ],
+      "gloss": {
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "skills의 설명으로 올바른 것은?",
+        "options": [
+          "Skills for Real Engineers. Straight from my .agents directory.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-01-e-4",
+      "project": "opendatalab/MinerU",
+      "level": "easy",
+      "english": "MinerU is a trending open-source tool that helps developers build better workflows.",
+      "korean": "MinerU은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (MinerU).",
+      "url": "https://github.com/opendatalab/MinerU",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "MinerU은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-01-e-5",
+      "project": "soxoj/maigret",
+      "level": "easy",
+      "english": "maigret is a trending open-source tool that helps developers build better workflows.",
+      "korean": "maigret은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (maigret).",
+      "url": "https://github.com/soxoj/maigret",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "maigret은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-01-m-6",
+      "project": "anomalyco/blood",
+      "level": "mid",
+      "english": "A stupidly fast language for building anything.",
+      "korean": "A stupidly fast language for building anything.",
+      "url": "https://github.com/anomalyco/blood",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "blood의 설명으로 올바른 것은?",
+        "options": [
+          "A stupidly fast language for building anything.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-01-m-7",
       "project": "dkaraush/tinyasr",
       "level": "mid",
       "english": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
@@ -288,11 +288,6 @@
   },
   "recycledVocab": [
     {
-      "word": "agent",
-      "count": 4,
-      "ko": "에이전트 (스스로 행동하는 AI 프로그램)"
-    },
-    {
       "word": "workflows",
       "count": 4,
       "ko": "워크플로들 (작업 절차들)"
@@ -309,13 +304,8 @@
     },
     {
       "word": "skills",
-      "count": 1,
+      "count": 2,
       "ko": "스킬들"
-    },
-    {
-      "word": "autonomous",
-      "count": 1,
-      "ko": "자율적인 (스스로 판단·실행하는)"
     },
     {
       "word": "lightweight",
@@ -324,11 +314,11 @@
     }
   ],
   "counts": {
-    "github": 15,
+    "github": 10,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 51,
-    "multi": 9
+    "unique": 44,
+    "multi": 10
   }
 }
