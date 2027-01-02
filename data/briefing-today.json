@@ -1,10 +1,10 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "multi": [
     {
-      "fullName": "physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "descriptionKo": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
       "sources": [
         "github",
         "gittrend",
@@ -12,54 +12,9 @@
       ]
     },
     {
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
-      "sources": [
-        "github",
-        "gittrend"
-      ]
-    },
-    {
-      "fullName": "opendatalab/MinerU",
+      "fullName": "NVIDIA/SkillEvaluator",
       "description": "",
-      "descriptionKo": "MinerU",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "soxoj/maigret",
-      "description": "",
-      "descriptionKo": "maigret",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "firecrawl/firecrawl",
-      "description": "",
-      "descriptionKo": "firecrawl",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "shinyobjectz/raea",
-      "description": "",
-      "descriptionKo": "raea",
-      "sources": [
-        "github",
-        "trendshift"
-      ]
-    },
-    {
-      "fullName": "bytedance/deer-flow",
-      "description": "",
-      "descriptionKo": "deer-flow",
+      "descriptionKo": "AI 에이전트 스킬·플러그인 품질 평가",
       "sources": [
         "github",
         "trendshift"
@@ -75,18 +30,18 @@
       ]
     },
     {
-      "fullName": "dkaraush/tinyasr",
-      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
-      "descriptionKo": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "descriptionKo": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "sources": [
         "gittrend",
         "trendshift"
       ]
     },
     {
-      "fullName": "poteto/noodle",
-      "description": "Orchestrate agents using skills",
-      "descriptionKo": "Orchestrate agents using skills",
+      "fullName": "poteto/brainmaxxing",
+      "description": "stupid simple persistent memory and skill improvement",
+      "descriptionKo": "stupid simple persistent memory and skill improvement",
       "sources": [
         "gittrend",
         "trendshift"
@@ -95,51 +50,7 @@
   ],
   "morning": [
     {
-      "id": "m-2027-01-01-e-0",
-      "project": "physicsdolphin/nv-uefi-unlocker",
-      "level": "easy",
-      "english": "nv-uefi-unlocker is a trending open-source tool that helps developers build better workflows.",
-      "korean": "nv-uefi-unlocker은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.).",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "recycledWords": [
-        "workflows",
-        "build",
-        "open-source"
-      ],
-      "gloss": {
-        "workflows": "워크플로들 (작업 절차들)",
-        "build": "만들다, 구축하다",
-        "open-source": "오픈소스의"
-      },
-      "checkQuestion": {
-        "q": "nv-uefi-unlocker은(는) 어떤 프로젝트인가요?",
-        "options": [
-          "오늘 주목받는 오픈소스 개발 도구",
-          "하드웨어 장비"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2027-01-01-m-1",
-      "project": "physicsdolphin/nv-uefi-unlocker",
-      "level": "mid",
-      "english": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload.",
-      "korean": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "recycledWords": [],
-      "gloss": {},
-      "checkQuestion": {
-        "q": "nv-uefi-unlocker의 설명으로 올바른 것은?",
-        "options": [
-          "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-          "전혀 다른 프로젝트"
-        ],
-        "answer": 0
-      }
-    },
-    {
-      "id": "m-2027-01-01-e-2",
+      "id": "m-2027-01-02-e-0",
       "project": "mattpocock/skills",
       "level": "easy",
       "english": "skills is a trending open-source tool that helps developers build better workflows.",
@@ -167,7 +78,7 @@
       }
     },
     {
-      "id": "m-2027-01-01-m-3",
+      "id": "m-2027-01-02-m-1",
       "project": "mattpocock/skills",
       "level": "mid",
       "english": "Skills for Real Engineers.",
@@ -189,12 +100,12 @@
       }
     },
     {
-      "id": "m-2027-01-01-e-4",
-      "project": "opendatalab/MinerU",
+      "id": "m-2027-01-02-e-2",
+      "project": "NVIDIA/SkillEvaluator",
       "level": "easy",
-      "english": "MinerU is a trending open-source tool that helps developers build better workflows.",
-      "korean": "MinerU은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (MinerU).",
-      "url": "https://github.com/opendatalab/MinerU",
+      "english": "SkillEvaluator is a trending open-source tool that helps developers build better workflows.",
+      "korean": "SkillEvaluator은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (AI 에이전트 스킬·플러그인 품질 평가).",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
       "recycledWords": [
         "workflows",
         "build",
@@ -206,7 +117,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "MinerU은(는) 어떤 프로젝트인가요?",
+        "q": "SkillEvaluator은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -215,12 +126,12 @@
       }
     },
     {
-      "id": "m-2027-01-01-e-5",
-      "project": "soxoj/maigret",
+      "id": "m-2027-01-02-e-3",
+      "project": "anomalyco/blood",
       "level": "easy",
-      "english": "maigret is a trending open-source tool that helps developers build better workflows.",
-      "korean": "maigret은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (maigret).",
-      "url": "https://github.com/soxoj/maigret",
+      "english": "blood is a trending open-source tool that helps developers build better workflows.",
+      "korean": "blood은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (A stupidly fast language for building anything.).",
+      "url": "https://github.com/anomalyco/blood",
       "recycledWords": [
         "workflows",
         "build",
@@ -232,7 +143,7 @@
         "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "maigret은(는) 어떤 프로젝트인가요?",
+        "q": "blood은(는) 어떤 프로젝트인가요?",
         "options": [
           "오늘 주목받는 오픈소스 개발 도구",
           "하드웨어 장비"
@@ -241,7 +152,7 @@
       }
     },
     {
-      "id": "m-2027-01-01-m-6",
+      "id": "m-2027-01-02-m-4",
       "project": "anomalyco/blood",
       "level": "mid",
       "english": "A stupidly fast language for building anything.",
@@ -259,22 +170,66 @@
       }
     },
     {
-      "id": "m-2027-01-01-m-7",
-      "project": "dkaraush/tinyasr",
-      "level": "mid",
-      "english": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
-      "korean": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
-      "url": "https://github.com/dkaraush/tinyasr",
+      "id": "m-2027-01-02-e-5",
+      "project": "physicsdolphin/nv-uefi-unlocker",
+      "level": "easy",
+      "english": "nv-uefi-unlocker is a trending open-source tool that helps developers build better workflows.",
+      "korean": "nv-uefi-unlocker은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.).",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "recycledWords": [
-        "lightweight"
+        "workflows",
+        "build",
+        "open-source"
       ],
       "gloss": {
-        "lightweight": "가벼운, 경량의"
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
       },
       "checkQuestion": {
-        "q": "tinyasr의 설명으로 올바른 것은?",
+        "q": "nv-uefi-unlocker은(는) 어떤 프로젝트인가요?",
         "options": [
-          "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-02-m-6",
+      "project": "physicsdolphin/nv-uefi-unlocker",
+      "level": "mid",
+      "english": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload.",
+      "korean": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "nv-uefi-unlocker의 설명으로 올바른 것은?",
+        "options": [
+          "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-02-m-7",
+      "project": "poteto/brainmaxxing",
+      "level": "mid",
+      "english": "stupid simple persistent memory and skill improvement",
+      "korean": "stupid simple persistent memory and skill improvement",
+      "url": "https://github.com/poteto/brainmaxxing",
+      "recycledWords": [
+        "skill"
+      ],
+      "gloss": {
+        "skill": "스킬 (에이전트 확장 기능)"
+      },
+      "checkQuestion": {
+        "q": "brainmaxxing의 설명으로 올바른 것은?",
+        "options": [
+          "stupid simple persistent memory and skill improvement",
           "전혀 다른 프로젝트"
         ],
         "answer": 0
@@ -308,17 +263,17 @@
       "ko": "스킬들"
     },
     {
-      "word": "lightweight",
+      "word": "skill",
       "count": 1,
-      "ko": "가벼운, 경량의"
+      "ko": "스킬 (에이전트 확장 기능)"
     }
   ],
   "counts": {
-    "github": 10,
+    "github": 14,
     "gittrend": 20,
     "trendshift": 25,
     "starhistory": 0,
-    "unique": 44,
-    "multi": 10
+    "unique": 53,
+    "multi": 5
   }
 }

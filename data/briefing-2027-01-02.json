@@ -1,0 +1,279 @@
+{
+  "date": "2027-01-02",
+  "multi": [
+    {
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "descriptionKo": "Skills for Real Engineers. Straight from my .agents directory.",
+      "sources": [
+        "github",
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "NVIDIA/SkillEvaluator",
+      "description": "",
+      "descriptionKo": "AI 에이전트 스킬·플러그인 품질 평가",
+      "sources": [
+        "github",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "descriptionKo": "A stupidly fast language for building anything.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "descriptionKo": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    },
+    {
+      "fullName": "poteto/brainmaxxing",
+      "description": "stupid simple persistent memory and skill improvement",
+      "descriptionKo": "stupid simple persistent memory and skill improvement",
+      "sources": [
+        "gittrend",
+        "trendshift"
+      ]
+    }
+  ],
+  "morning": [
+    {
+      "id": "m-2027-01-02-e-0",
+      "project": "mattpocock/skills",
+      "level": "easy",
+      "english": "skills is a trending open-source tool that helps developers build better workflows.",
+      "korean": "skills은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (Skills for Real Engineers. Straight from my .agents directory.).",
+      "url": "https://github.com/mattpocock/skills",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source",
+        "skills"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의",
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "skills은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-02-m-1",
+      "project": "mattpocock/skills",
+      "level": "mid",
+      "english": "Skills for Real Engineers.",
+      "korean": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "recycledWords": [
+        "skills"
+      ],
+      "gloss": {
+        "skills": "스킬들"
+      },
+      "checkQuestion": {
+        "q": "skills의 설명으로 올바른 것은?",
+        "options": [
+          "Skills for Real Engineers. Straight from my .agents directory.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-02-e-2",
+      "project": "NVIDIA/SkillEvaluator",
+      "level": "easy",
+      "english": "SkillEvaluator is a trending open-source tool that helps developers build better workflows.",
+      "korean": "SkillEvaluator은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (AI 에이전트 스킬·플러그인 품질 평가).",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "SkillEvaluator은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-02-e-3",
+      "project": "anomalyco/blood",
+      "level": "easy",
+      "english": "blood is a trending open-source tool that helps developers build better workflows.",
+      "korean": "blood은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (A stupidly fast language for building anything.).",
+      "url": "https://github.com/anomalyco/blood",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "blood은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-02-m-4",
+      "project": "anomalyco/blood",
+      "level": "mid",
+      "english": "A stupidly fast language for building anything.",
+      "korean": "A stupidly fast language for building anything.",
+      "url": "https://github.com/anomalyco/blood",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "blood의 설명으로 올바른 것은?",
+        "options": [
+          "A stupidly fast language for building anything.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-02-e-5",
+      "project": "physicsdolphin/nv-uefi-unlocker",
+      "level": "easy",
+      "english": "nv-uefi-unlocker is a trending open-source tool that helps developers build better workflows.",
+      "korean": "nv-uefi-unlocker은(는) 개발자의 워크플로를 돕는 오픈소스 도구입니다 (UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.).",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "recycledWords": [
+        "workflows",
+        "build",
+        "open-source"
+      ],
+      "gloss": {
+        "workflows": "워크플로들 (작업 절차들)",
+        "build": "만들다, 구축하다",
+        "open-source": "오픈소스의"
+      },
+      "checkQuestion": {
+        "q": "nv-uefi-unlocker은(는) 어떤 프로젝트인가요?",
+        "options": [
+          "오늘 주목받는 오픈소스 개발 도구",
+          "하드웨어 장비"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-02-m-6",
+      "project": "physicsdolphin/nv-uefi-unlocker",
+      "level": "mid",
+      "english": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload.",
+      "korean": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "recycledWords": [],
+      "gloss": {},
+      "checkQuestion": {
+        "q": "nv-uefi-unlocker의 설명으로 올바른 것은?",
+        "options": [
+          "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "m-2027-01-02-m-7",
+      "project": "poteto/brainmaxxing",
+      "level": "mid",
+      "english": "stupid simple persistent memory and skill improvement",
+      "korean": "stupid simple persistent memory and skill improvement",
+      "url": "https://github.com/poteto/brainmaxxing",
+      "recycledWords": [
+        "skill"
+      ],
+      "gloss": {
+        "skill": "스킬 (에이전트 확장 기능)"
+      },
+      "checkQuestion": {
+        "q": "brainmaxxing의 설명으로 올바른 것은?",
+        "options": [
+          "stupid simple persistent memory and skill improvement",
+          "전혀 다른 프로젝트"
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "passage": {
+    "title": "Today's OSS Story: Coding Agents & Autonomous Workflows",
+    "text": "Today's trending repositories focus on autonomous coding agents and extensible developer workflows. PaperOrchestra provides a multi-agent framework to write research papers, while LoopForge orchestrates agent delivery with human approval gates. With Univer and Orca, developers can build AI office suites and run agent runtimes across desktop and mobile.",
+    "korean": "오늘의 트렌딩 저장소들은 자율 코딩 에이전트와 확장 가능한 개발자 워크플로에 집중하고 있습니다. PaperOrchestra는 연구 논문을 작성하는 멀티 에이전트 프레임워크를 제공하며, LoopForge는 사람의 승인 게이트와 함께 에이전트 전달을 조율합니다. Univer와 Orca를 통해 개발자는 AI 오피스 스위트를 구축하고 데스크톱과 모바일 전반에서 에이전트 런타임을 실행할 수 있습니다."
+  },
+  "recycledVocab": [
+    {
+      "word": "workflows",
+      "count": 4,
+      "ko": "워크플로들 (작업 절차들)"
+    },
+    {
+      "word": "build",
+      "count": 4,
+      "ko": "만들다, 구축하다"
+    },
+    {
+      "word": "open-source",
+      "count": 4,
+      "ko": "오픈소스의"
+    },
+    {
+      "word": "skills",
+      "count": 2,
+      "ko": "스킬들"
+    },
+    {
+      "word": "skill",
+      "count": 1,
+      "ko": "스킬 (에이전트 확장 기능)"
+    }
+  ],
+  "counts": {
+    "github": 14,
+    "gittrend": 20,
+    "trendshift": 25,
+    "starhistory": 0,
+    "unique": 53,
+    "multi": 5
+  }
+}
